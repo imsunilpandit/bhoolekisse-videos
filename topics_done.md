@@ -96,4 +96,6 @@ Note 2026-11-27 ~18:15 UK: 4 shorts fully re-rendered — objects stand on a rea
 | Shani Shingnapur | eViAGNLjS_M | 2026-12-03T14:14Z | 19:44 |
 | Virupaksha ulti parchhai | Y-kCywXg5Pg | 2026-12-04T07:08Z | 12:38 |
 | Jatinga bird mystery | xAQFruQfVgQ | 2026-12-04T14:12Z | 19:42 |
-All set containsSyntheticMedia=true, made for kids = No. Pending (daily cap hit 28 Nov): Roopkund 2026-12-05T07:05Z, Solapur 2026-12-05T14:16Z — retry 29 Nov 14:07Z.
+| Roopkund skeleton lake | 2LwQeEeE1sg | 2026-12-05T07:05Z | 12:35 |
+| Solapur labyrinth | 10ijhMPAN3I | 2026-12-05T14:16Z | 19:46 |
+All set containsSyntheticMedia=true, made for kids = No. All 13 pending videos now uploaded (Roopkund/Solapur on 29 Nov 05:24Z) — 29 Nov 14:07Z retry reminder has nothing left to do.
