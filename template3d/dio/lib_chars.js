@@ -29,11 +29,15 @@ function person(o={}){const [c,g]=mk(420,640);const sk=o.skin||'#d9a074',gold='#
   if(o.itemL)o.itemL(g,armL==='down'?112:100,armL==='down'?430:186);
   if(o.itemR)o.itemR(g,armR==='up'?318:308,armR==='up'?186:430);
   // side heads (Brahma)
-  if(o.heads==='brahma'){[[118,190,-1],[302,190,1]].forEach(([hx,hy,d])=>{paper(g,gg=>{gg.beginPath();gg.ellipse(hx,hy,56,62,0,0,6.28)},sk,{rim:5});g.fillStyle='#fff';g.beginPath();g.ellipse(hx+d*8,hy+44,40,26,0,0,3.14);g.fill();g.strokeStyle='#14223a';g.lineWidth=4;g.beginPath();g.arc(hx+d*18,hy-6,8,3.5,5.9);g.stroke()})}
+  if(o.heads==='brahma'){[[112,196,-1],[308,196,1]].forEach(([hx,hy,d])=>{paper(g,gg=>{gg.beginPath();gg.ellipse(hx,hy,58,64,0,0,6.28)},sk,{rim:5});
+    paper(g,gg=>{gg.beginPath();gg.moveTo(hx-46,hy+10);gg.quadraticCurveTo(hx+d*10,hy+120,hx+46,hy+10);gg.quadraticCurveTo(hx+d*6,hy+44,hx-46,hy+10);gg.closePath()},'#f4f1ea',{rim:3});
+    g.fillStyle='#fff';g.beginPath();g.ellipse(hx+d*16,hy-6,11,11,0,0,6.28);g.fill();g.fillStyle='#14223a';g.beginPath();g.arc(hx+d*20,hy-5,5.5,0,6.28);g.fill();
+    g.strokeStyle='#14223a';g.lineWidth=4;g.beginPath();g.moveTo(hx+d*30,hy+2);g.lineTo(hx+d*40,hy+16);g.lineTo(hx+d*30,hy+20);g.stroke();
+    paper(g,gg=>{gg.beginPath();gg.moveTo(hx-40,hy-44);gg.lineTo(hx-30,hy-92);gg.lineTo(hx,hy-66);gg.lineTo(hx+30,hy-92);gg.lineTo(hx+40,hy-44);gg.quadraticCurveTo(hx,hy-58,hx-40,hy-44);gg.closePath()},'#f2c14e',{rim:3})})}
   // head
   paper(g,gg=>{gg.beginPath();gg.arc(cx,180,80,0,6.28)},sk,{rim:7,inner:g2=>{const s=g2.createRadialGradient(cx-25,150,10,cx,180,95);s.addColorStop(0,'rgba(255,255,255,.22)');s.addColorStop(1,'rgba(0,0,0,0)');g2.fillStyle=s;g2.fillRect(100,80,220,220)}});
   // beard / moustache
-  if(o.beard)paper(g,gg=>{gg.beginPath();gg.moveTo(140,200);gg.quadraticCurveTo(cx,330,280,200);gg.quadraticCurveTo(cx,250,140,200);gg.closePath()},o.beard,{rim:4});
+  if(o.beard){paper(g,gg=>{gg.beginPath();gg.moveTo(146,214);gg.quadraticCurveTo(cx,320,274,214);gg.quadraticCurveTo(cx,262,146,214);gg.closePath()},o.beard,{rim:4});g.save();g.strokeStyle='#7a2e2e';g.lineWidth=6;g.lineCap='round';g.beginPath();g.arc(cx,214,16,.5,2.64);g.stroke();g.restore()}
   if(o.moustache){g.save();g.fillStyle=o.moustacheCol||'#1d1a24';g.beginPath();g.moveTo(cx,212);g.quadraticCurveTo(cx-40,200,cx-62,222);g.quadraticCurveTo(cx-40,214,cx,222);g.quadraticCurveTo(cx+40,214,cx+62,222);g.quadraticCurveTo(cx+40,200,cx,212);g.fill();g.restore()}
   // hair / crown
   const cr=o.crown||'none';

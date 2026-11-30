@@ -51,7 +51,7 @@ function S2(lt,t){valley2D();const T=k=>P[k]-P[3];const p=eio(cl((lt-.2)/(T(5)-.
   roots(x,140,940,800,90,p,.15+.85*cl((lt-T(5))/2.6),5);
   const yrs=Math.round(30*p);chip('📅 '+yrs+' साल',540,520,64,(lt-.1)/.3,'#111','#fff',-.03);
   tape('15 से 30 साल में तैयार',470,250,62,cl((lt-T(4))/.3),{seed:5});
-  if(lt>T(6)){const s=cl((lt-T(6))/2);x.fillStyle='rgba(0,0,0,.15)';rr(240,1450,600,50,25);x.fill();x.fillStyle='#4f8f55';rr(240,1450,600*s,50,25);x.fill();chip('💪 हर साल ज़्यादा मज़बूत',540,1400,46,(lt-T(6))/.3,'#7fe08a','#111',.02)}
+  if(lt>T(6)){const s=cl((lt-T(6))/2);x.fillStyle='rgba(0,0,0,.15)';rr(240,1475,600,44,22);x.fill();x.fillStyle='#4f8f55';rr(240,1475,600*s,44,22);x.fill();chip('💪 हर साल ज़्यादा मज़बूत',540,1580,46,(lt-T(6))/.3,'#7fe08a','#111',.02)}
   rain(t,30,.35);
 }
 function S3(lt,t){const T=k=>P[k]-P[8];const bl=1.0+lt*1.3,k=eio(lt/5.2);
@@ -66,20 +66,20 @@ function S4(lt,t){dots('#2f6f40','#eef3e6');
   {const p=back((lt-.35)/.4);if(p>0){const kw=300*p,kh=kw*640/420,bob=Math.sin(lt*3.2)*10;x.save();x.translate(810,1180+bob);x.rotate(.06*Math.sin(lt*1.7));x.shadowColor='rgba(0,0,0,.3)';x.shadowBlur=18;x.shadowOffsetY=10;x.drawImage(IMG.kid,-kw/2,-kh,kw,kh);x.restore();if(lt>1.2)chip('🤔 सोचो!',810,700,40,(lt-1.2)/.3,'#fff','#111',.04)}}
   tape('कमेंट में लिखो! ✍️',470,1300,54,cl((lt-(P[14]-P[12]))/.3),{fill:'#fff',seed:23,rot:.03});
   const a=P[16]-P[12]-.35,b=P[17]-P[12];if(lt>a&&lt<b+.2)subCTA(lt-a,470,1180);
-  chip('जवाब: एक खोखले तने में 👇',600,1180,44,(lt-b)/.3,'#FFD43B','#111',-.02);
+  chip('जवाब: एक खोखले तने में 👇',600,1180,48,(lt-b-.3)/.3,'#FFD43B','#111',-.02);
 }
 function S5(lt,t){valley2D();const T=k=>P[k]-P[19];numSticker('1',880,330,(lt-.1)/.3);
   trunk(x,110,1360,760,78);
   // aerial roots hanging
   x.save();x.strokeStyle='#7a5a3e';x.lineWidth=6;for(let i=0;i<6;i++){const sx=150+i*22,len=200+i*30+Math.sin(t*2+i)*8;x.beginPath();x.moveTo(sx,640);x.quadraticCurveTo(sx+20,640+len/2,sx+10,640+len);x.stroke()}x.restore();
-  if(lt>T(20))chip('🌿 रबर के पेड़ की हवाई जड़ें',560,520,42,(lt-T(20))/.3,'#fff','#111',-.02);
+  if(lt>T(20))chip('🌿 रबर के पेड़ की हवाई जड़ें',600,520,46,(lt-T(20))/.3,'#fff','#111',-.02);
   // areca hollow trunk + bamboo scaffold across river
-  const ap=eio(cl((lt-T(22))/.8));if(ap>0){x.save();x.translate(170,1000);x.fillStyle='#b89a6a';x.fillRect(0,-30,800*ap,60);x.fillStyle='#5a4330';x.fillRect(0,-12,800*ap,24);x.restore();
-    x.save();x.strokeStyle='#c9b25a';x.lineWidth=12;for(let i=0;i<5;i++){const bx=260+i*160;if(bx-170<800*ap){x.beginPath();x.moveTo(bx,1000);x.lineTo(bx-40,1250);x.moveTo(bx,1000);x.lineTo(bx+40,1250);x.stroke()}}x.restore();
-    chip('🪵 सुपारी का खोखला तना',560,1290,42,(lt-T(22))/.3,'#b89a6a','#fff',.02);chip('🎋 बाँस का सहारा',780,880,40,(lt-T(22)-.6)/.3,'#c9b25a','#111',-.03)}
+  const ap=eio(cl((lt-T(22))/.8));if(ap>0){x.save();x.translate(170,880);x.fillStyle='#b89a6a';x.fillRect(0,-30,800*ap,60);x.fillStyle='#5a4330';x.fillRect(0,-12,800*ap,24);x.restore();
+    x.save();x.strokeStyle='#c9b25a';x.lineWidth=12;for(let i=0;i<5;i++){const bx=420+i*130;if(bx-170<800*ap){x.beginPath();x.moveTo(bx,880);x.lineTo(bx-40,1250);x.moveTo(bx,880);x.lineTo(bx+40,1250);x.stroke()}}x.restore();
+    chip('🪵 सुपारी का खोखला तना',600,800,46,(lt-T(22))/.3,'#b89a6a','#fff',.02);chip('🎋 बाँस का सहारा',760,1300,46,(lt-T(22)-.6)/.3,'#c9b25a','#111',-.03)}
   // root growing through the tube
-  const gp=eio(cl((lt-T(23)+.6)/1.4));if(gp>0){x.save();x.strokeStyle='#7a5a3e';x.lineWidth=10;x.lineCap='round';x.beginPath();x.moveTo(170,1000);x.lineTo(170+800*gp,1000+Math.sin(gp*8)*3);x.stroke();x.restore();if(gp>.95)chip('➡️ नदी के पार!',800,1100,46,(lt-T(23)-.6)/.3,'#7fe08a','#111',.03)}
-  const dp=back((lt-T(21))/.4);if(dp>0){x.save();x.translate(330,1340);x.scale(.62*dp,.62*dp);x.drawImage(IMG.dada,-210,-640);x.restore();chip('खासी + जयंतिया लोग',330,860,40,(lt-T(21))/.3,'#111','#fff',.03)}
+  const gp=eio(cl((lt-T(23)+.6)/1.4));if(gp>0){x.save();x.strokeStyle='#7a5a3e';x.lineWidth=10;x.lineCap='round';x.beginPath();x.moveTo(170,880);x.lineTo(170+800*gp,880+Math.sin(gp*8)*3);x.stroke();x.restore();if(gp>.95)chip('➡️ नदी के पार!',800,1020,50,(lt-T(23)-.6)/.3,'#7fe08a','#111',.03)}
+  const dp=back((lt-T(21))/.4);if(dp>0){x.save();x.translate(250,1350);x.scale(.5*dp,.5*dp);x.drawImage(IMG.dada,-210,-640);x.restore();chip('खासी + जयंतिया लोग',300,1550,46,(lt-T(21))/.3,'#111','#fff',.03)}
   tape('राज़: हवाई जड़ें!',470,215,70,cl(lt/.3),{seed:31});
 }
 function S6(lt,t){valley2D();const T=k=>P[k]-P[24];numSticker('2',880,330,(lt-.1)/.3);tape('जड़ें आपस में जुड़ती हैं',470,215,62,cl(lt/.3),{seed:41});
@@ -90,7 +90,7 @@ function S6(lt,t){valley2D();const T=k=>P[k]-P[24];numSticker('2',880,330,(lt-.1
 }
 function S7(lt,t){const T=k=>P[k]-P[27];numSticker('3',880,330,(lt-.1)/.3);
   x.fillStyle='#8aa9a8';x.fillRect(0,0,W,H);rain(t,90,.6);
-  x.fillStyle='#4f8fa5';x.fillRect(0,1150,W,200);x.fillStyle='#4f7a3f';x.fillRect(0,1340,W,600);x.fillStyle='#fff';x.fillRect(536,500,8,1400);
+  x.fillStyle='#4f8fa5';x.fillRect(0,1150,W,200);x.fillStyle='#4f7a3f';x.fillRect(0,1340,W,600);x.fillStyle='#fff';x.fillRect(536,500,8,800);
   // left: wooden plank rotting
   const rot=cl((lt-T(28)+.2)/1.2);x.save();x.translate(270,1000);x.rotate(rot*.25);x.fillStyle=`rgb(${160-90*rot},${120-80*rot},${80-50*rot})`;x.fillRect(-220,-20,440*(1-rot*.15),40);if(rot>.6){x.fillRect(240-220,10,120,40)}x.restore();
   for(let i=0;i<3;i++){x.fillStyle='#6d5238';x.fillRect(80+i*190,1020,16,200)}

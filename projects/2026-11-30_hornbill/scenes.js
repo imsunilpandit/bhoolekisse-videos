@@ -36,10 +36,10 @@ function cutaway(cx,cy,s,wallP,o={}){x.save();x.translate(cx,cy);x.scale(s,s);
   x.strokeStyle='rgba(120,80,50,.35)';x.lineWidth=4;for(let i=0;i<7;i++){x.beginPath();x.moveTo(-150+i*50,-600);x.bezierCurveTo(-170+i*50,-200,-130+i*50,200,-160+i*50,600);x.stroke()}
   x.fillStyle='#3a2a1c';x.beginPath();x.ellipse(-10,0,130,230,0,0,6.28);x.fill();
   // entrance tunnel to the right
-  x.fillStyle='#3a2a1c';x.fillRect(100,-70,140,140);
+  x.fillStyle='#3a2a1c';x.fillRect(100,-60,78,120);
   if(o.inside)o.inside();
   // mud wall at entrance
-  if(wallP>0){const h=140*cl(wallP);x.fillStyle='#9a7448';x.fillRect(196,70-h,44,h);speckC(196,70-h,44,h,40,['#6a4a2a','#c9a06a'],8);if(wallP>=1){x.fillStyle='#1a120c';x.fillRect(214,-40,8,80)}}
+  if(wallP>0){const h=120*cl(wallP);x.fillStyle='#9a7448';x.fillRect(150,60-h,30,h);speckC(150,60-h,30,h,40,['#6a4a2a','#c9a06a'],8);if(wallP>=1){x.fillStyle='#1a120c';x.fillRect(161,-36,8,72)}}
   x.restore()}
 function S1(lt,t){const sk=x.createLinearGradient(0,0,0,H);sk.addColorStop(0,'#bfe3d6');sk.addColorStop(1,'#e9f2d6');x.fillStyle=sk;x.fillRect(0,0,W,H);
   const k=eio(lt/4.6),s=1+.08*k;cutaway(470,880,s,.55+.45*cl(lt/4.4),{inside:()=>{x.drawImage(IMG.mom,-150,-110,280,194)}});
@@ -79,26 +79,30 @@ function S5(lt,t){dots('#2f6f40','#eef3df');
   {const p=back((lt-.35)/.4);if(p>0){const kw=330*p,kh=kw*360/520,bob=Math.sin(lt*3.2)*8;x.save();x.translate(820,1090+bob);x.scale(-1,1);x.rotate(.06*Math.sin(lt*1.7));x.drawImage(IMG.dad,-kw/2,-kh,kw,kh);x.restore();if(lt>1.2)chip('🤔 पिता भी सोच में!',820,860,38,(lt-1.2)/.3,'#fff','#111',.04)}}
   tape('कमेंट में लिखो! ✍️',470,1300,54,cl((lt-(P[16]-P[14]))/.3),{fill:'#fff',seed:23,rot:.03});
   const a=P[18]-P[14]-.35,b=P[19]-P[14];if(lt>a&&lt<b+.2)subCTA(lt-a,470,1180);
-  chip('जवाब: उस पतली दरार में 👇',600,1180,44,(lt-b)/.3,'#FFD43B','#111',-.02);
+  chip('जवाब: उस पतली दरार में 👇',600,1180,48,(lt-b-.3)/.3,'#FFD43B','#111',-.02);
 }
 function kraft(){x.fillStyle='#e6d3ad';x.fillRect(0,0,W,H);speckC(0,0,W,H,900,['#b89a6a','#fff6e0'],12);x.strokeStyle='rgba(120,90,50,.2)';x.lineWidth=2;for(let y=300;y<H;y+=60){x.beginPath();x.moveTo(0,y);x.lineTo(W,y);x.stroke()}}
 function S6(lt,t){kraft();const T=k=>P[k]-P[21];
   cutaway(380,960,1.0,1,{inside:()=>{const e=cl((lt-T(23))/.4);if(e>0){x.globalAlpha=e;x.drawImage(IMG.egg,-90,100,100,80);x.drawImage(IMG.chick,0,60,140,128);x.globalAlpha=1}x.drawImage(IMG.mom,-150,-170,250,174)}});
   numSticker('1',880,330,(lt-.1)/.3);tape('राज़: सुरक्षा! 🛡️',470,215,70,cl((lt-T(22))/.3),{seed:31});
   if(lt>T(23))chip('🥚 अंडे + बच्चे',300,420,44,(lt-T(23))/.3,'#fff','#111',-.03);
-  const sn=lt-T(25)+.4;if(sn>0){const p=eio(cl(sn/1.0));const sx=1100-p*290,bonk=sn>1.0?Math.sin((sn-1)*30)*6*Math.max(0,1-(sn-1)*2):0;x.drawImage(IMG.snake,sx+bonk,900,300,143);
-    if(sn>1.0){chip('❌ अंदर नहीं घुस सकता',760,1100,44,(sn-1)/.3,'#E23B3B','#fff',.03);redCircle(612,960,56,84,(sn-1)/.5)}}
+  const sn=lt-T(25)+.4;if(sn>0){const p=eio(cl(sn/1.0));const sx=1100-p*330,bonk=sn>1.0?Math.sin((sn-1)*30)*6*Math.max(0,1-(sn-1)*2):0;x.drawImage(IMG.snake,sx+bonk,900,300,143);
+    if(sn>1.0){chip('❌ अंदर नहीं घुस सकता',760,1100,44,(sn-1)/.3,'#E23B3B','#fff',.03);redCircle(380+165,960,50,80,(sn-1)/.5)}}
   chip('दरार = सिर्फ़ चोंच जितनी',470,1260,46,(lt-T(24))/.3,'#FFD43B','#111',-.02);
 }
 function S7(lt,t){kraft();const T=k=>P[k]-P[26];numSticker('2',880,330,(lt-.1)/.3);tape('दीवार की रेसिपी 🧱',470,215,66,cl(lt/.3),{seed:41});
   const items=[['🟫 मिट्टी','#9a7448',0],['🍒 फलों का गूदा','#d6402e',T(27)],['💩 बीट','#6b5a3a',T(27)+.6]];
-  items.forEach(([lb,col,at],i)=>{const p=cl((lt-at)/.6);if(p<=0)return;const yy=430+i*150+eo(p)*0;chip(lb,300,yy+i*0,46,p/.5,col,'#fff',-.03+i*.03);if(p>=1){x.save();x.globalAlpha=.6;x.fillStyle=col;x.beginPath();x.arc(560+i*20,880+((lt-at-.6)*400%300),14,0,6.28);x.fill();x.restore()}});
+  items.forEach(([lb,col,at],i)=>{const p=cl((lt-at)/.6);if(p<=0)return;const yy=430+i*150+eo(p)*0;chip(lb,300,yy+i*0,48,p/.5,col,'#fff',-.03+i*.03);if(p>=1&&p<3){const ph=((lt-at)*1.2)%1;x.save();x.globalAlpha=.8;x.fillStyle=col;x.beginPath();x.arc(560+ph*200,1000-ph*100,14,0,6.28);x.fill();x.restore()}});
   // bowl / wall forming
-  paper(x,gg=>{gg.beginPath();gg.moveTo(120,1070);gg.lineTo(980,1050);gg.lineTo(980,1100);gg.lineTo(120,1115);gg.closePath()},'#6d5238',{rim:5});
-  const wl=cl((lt-T(28)+.3)/1.2);x.save();x.translate(700,1058);x.fillStyle='#9a7448';x.fillRect(-140,-wl*320,280,wl*320);speckC(-140,-wl*320,280,wl*320,200,['#6a4a2a','#c9a06a'],9);x.restore();
-  x.drawImage(IMG.mom,230,815,380,263);
-  chip('✓ माँ ख़ुद बनाती है',470,1180,48,(lt-T(28))/.3,'#7fe08a','#111',-.02);
-  if(lt>T(29)){chip('कोई मजबूर नहीं करता',470,1300,48,(lt-T(29))/.3,'#111','#fff',.02)}
+  // close-up of the nest hole in the trunk being sealed
+  x.save();x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=18;x.fillStyle='#7a5a3e';x.fillRect(560,500,420,1000);x.restore();x.strokeStyle='rgba(40,25,15,.35)';x.lineWidth=5;for(let i=0;i<7;i++){x.beginPath();x.moveTo(580+i*60,500);x.lineTo(570+i*62,1500);x.stroke()}
+  x.fillStyle='#2a1c12';x.beginPath();x.ellipse(770,900,110,170,0,0,6.28);x.fill();
+  const wl=cl((lt-T(26)+.2)/(T(28)-T(26)+.8));x.save();x.beginPath();x.ellipse(770,900,110,170,0,0,6.28);x.clip();x.fillStyle='#9a7448';x.fillRect(640,1080-wl*360,260,wl*360);speckC(640,700,260,380,300,['#6a4a2a','#c9a06a'],9);x.fillStyle='#e6d3ad';x.fillRect(640,0,260,1080-wl*360);x.restore();
+  x.fillStyle='#2a1c12';x.beginPath();x.ellipse(770,900,110,170,0,0,6.28);x.lineWidth=6;x.strokeStyle='#5a4030';x.stroke();if(wl>=1){x.fillStyle='#1a120c';x.fillRect(764,820,12,160)}
+  paper(x,gg=>{gg.beginPath();gg.moveTo(100,1120);gg.lineTo(580,1100);gg.lineTo(580,1150);gg.lineTo(100,1165);gg.closePath()},'#6d5238',{rim:5});
+  x.drawImage(IMG.mom,190,880,380,263);
+  chip('✓ माँ ख़ुद बनाती है',470,1550,50,(lt-T(28))/.3,'#7fe08a','#111',-.02);
+  if(lt>T(29)){chip('कोई मजबूर नहीं करता',470,1640,50,(lt-T(29))/.3,'#111','#fff',.02)}
 }
 function S8(lt,t){kraft();
   const T=k=>P[k]-P[30];const br=lt-T(31);
@@ -117,7 +121,7 @@ function S9(lt,t){const sk=x.createLinearGradient(0,0,0,H);sk.addColorStop(0,'#f
   chip('💪 ताक़त',260,820,52,(lt-(P[34]-P[33]))/.3,'#FFD43B','#111',-.04);chip('👀 सतर्कता',820,820,52,(lt-(P[34]-P[33])-.5)/.3,'#fff','#111',.04);
 }
 const OAT=P[35]-.1,OC={c:P[36]-OAT,n:P[37]-OAT,s:P[38]-OAT-.3,e:P[40]-OAT,cmt:'हॉर्नबिल'};
-function S10(lt,t){outroCTA(lt,t,f=>d3f(99,t,{el:.06,dist:.92-.04*eo(lt/1.2),az:-.06+.07*Math.sin(lt*.3),ly:0},{}),OC)}
+function S10(lt,t){outroCTA(lt,t,f=>{d3f(99,t,{el:.06,dist:.92-.04*eo(lt/1.2),az:-.06+.07*Math.sin(lt*.3),ly:0},{});const p=back((lt-.3)/.5);if(p>0){x.save();x.translate(840,1612);x.scale(1.25*p,1.25*p);x.fillStyle='rgba(0,0,0,.22)';x.beginPath();x.ellipse(-10,62,150,18,0,0,6.28);x.fill();x.rotate(.03*Math.sin(lt*2.5));x.drawImage(IMG.mom,-190,-180,380,263);x.restore()}},OC)}
 const SCN=[{at:0,f:S1},{at:P[3]-.1,f:S2,tr:'slide',d:.4},{at:P[6]-.1,f:S3,tr:'iris',d:.5},{at:P[9]-.1,f:S4,tr:'flash',d:.3},{at:P[14]-.1,f:S5,tr:'page'},
   {at:P[21]-.1,f:S6,tr:'tear',d:.6},{at:P[26]-.1,f:S7,tr:'blinds',d:.6},{at:P[30]-.1,f:S8,tr:'slide',d:.4},{at:P[33]-.1,f:S9,tr:'iris',d:.5},{at:P[35]-.1,f:S10,tr:'flash',d:.4}];
 function events(){
