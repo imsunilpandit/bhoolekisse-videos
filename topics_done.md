@@ -99,4 +99,4 @@ Note 2026-11-27 ~18:15 UK: 4 shorts fully re-rendered — objects stand on a rea
 | Roopkund skeleton lake | 2LwQeEeE1sg | 2026-12-05T07:05Z | 12:35 |
 | Solapur labyrinth | 10ijhMPAN3I | 2026-12-05T14:16Z | 19:46 |
 All set containsSyntheticMedia=true, made for kids = No. All 13 pending videos now uploaded (Roopkund/Solapur on 29 Nov 05:24Z) — 29 Nov 14:07Z retry reminder has nothing left to do.
-| Dakshineswar train — 11,000V tar (cinematic night 3D, Blender; electric SFX pack) | n4VA_tTPG7A | 2026-11-30T14:13Z | 19:43 |
+| Dakshineswar train — 11,000V tar (cinematic night 3D, Blender; electric SFX pack) | n4VA_tTPG7A | published now 2026-11-30T06:37Z (user asked) | 12:07 |
