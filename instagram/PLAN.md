@@ -1,0 +1,90 @@
+# Instagram (@bhoolekisse) posting plan — Buffer
+
+Rule from the user (30 Nov 2026): videos already PUBLIC on YouTube go on Instagram first; a new video goes on Instagram only after it is public on YouTube.
+Instagram versions say "फॉलो" (voice, captions, button) instead of "सब्सक्राइब" and have no YouTube end card. Files: instagram/ on branch `instagram`.
+Buffer free plan: max 10 scheduled posts at a time. Slots: 2 a day, ~09:0x and ~19:4x IST, odd minutes. Buffer channel id 6b0dd9c48541f09ecbfc045a (org 6b0daa08083da5a59dd68174).
+Post settings: Instagram reel, shouldShareToFeed true, isAiGenerated true, schedulingType automatic, mode customScheduled.
+
+Already scheduled (30 Nov): 1 Dec Lonar + Magnetic Hill; 2 Dec Konark + Rani ki Vav; 3 Dec Hampi + Kedarnath; 4 Dec Karni Mata + Brihadeeswarar; 5 Dec Jatinga + Roopkund.
+
+## Queue to add as slots free up (in order)
+```json
+[
+ {
+  "key": "shani-shingnapur",
+  "file": "2026-11-27_shani-shingnapur_IG.mp4",
+  "youtube_public": "2026-12-03T14:14Z",
+  "ig_slot": "2026-12-06T03:37:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_shani-shingnapur_IG.mp4",
+  "caption": "इस गाँव में किसी घर में दरवाज़ा नहीं… बैंक में भी ताला नहीं! 🙏 शनि शिंगणापुर का राज़ वीडियो में 👆\nकमेंट में \"जय शनिदेव\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#ShaniShingnapur #शनिशिंगणापुर #Shanidev #Maharashtra #TempleMystery #भूलेकिस्से #BhooleKisse #HindiReels #IncredibleIndia #KyaAapJanteHain"
+ },
+ {
+  "key": "virupaksha-ulti-parchhai",
+  "file": "2026-11-27_virupaksha-ulti-parchhai_IG.mp4",
+  "youtube_public": "2026-12-04T07:08Z",
+  "ig_slot": "2026-12-06T14:13:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_virupaksha-ulti-parchhai_IG.mp4",
+  "caption": "हम्पी के मंदिर में दीवार पर गोपुरम की उल्टी परछाई! 🙏 न बल्ब, न शीशा… तो ये आती कहाँ से है? राज़ वीडियो में 👆\nकमेंट में \"हर हर महादेव\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Virupaksha #Hampi #हम्पी #PinholeCamera #TempleMystery #भूलेकिस्से #BhooleKisse #HindiReels #ScienceFacts #IncredibleIndia"
+ },
+ {
+  "key": "solapur-bhoolbhulaiya",
+  "file": "2026-11-27_solapur-bhoolbhulaiya_IG.mp4",
+  "youtube_public": "2026-12-05T14:16Z",
+  "ig_slot": "2026-12-07T03:41:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_solapur-bhoolbhulaiya_IG.mp4",
+  "caption": "महाराष्ट्र के मैदान में 2000 साल पुरानी भूलभुलैया किसने बनाई? 🌀 सोलापुर का राज़ वीडियो में 👆\nकमेंट में \"सोलापुर\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Solapur #सोलापुर #Labyrinth #Maharashtra #Archaeology #भूलेकिस्से #BhooleKisse #HindiReels #IndianHistory #IncredibleIndia"
+ },
+ {
+  "key": "bhairav",
+  "file": "2026-11-30_bhairav_IG.mp4",
+  "youtube_public": "2026-12-06T14:13Z",
+  "ig_slot": "2026-12-07T14:09:00+00:00",
+  "buffer_post_id": "6b0de84c5e19fb965a2135f1",
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_bhairav_IG.mp4",
+  "caption": "काशी का कोतवाल कौन? 🔱 जिसकी इजाज़त के बिना देवता भी नहीं रहते! ब्रह्मा जी के पाँचवें सिर की कथा 👆\nकमेंट में \"जय काल भैरव\" लिखिए 🙏 और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें\n\n#KaalBhairav #Kashi #Varanasi #भूलेकिस्से #BhooleKisse #Mahadev #HindiReels #Pauranik #Shiv #Bhairav"
+ },
+ {
+  "key": "hornbill",
+  "file": "2026-11-30_hornbill_IG.mp4",
+  "youtube_public": "2026-12-07T07:07Z",
+  "ig_slot": "2026-12-08T03:34:00+00:00",
+  "buffer_post_id": "6b0de5d05e19fb965a1ffd91",
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_hornbill_IG.mp4",
+  "caption": "ये माँ ख़ुद को पेड़ के अंदर महीनों के लिए क़ैद कर लेती है! 🐦 राज़ वीडियो में 👆\nकमेंट में \"हॉर्नबिल\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Hornbill #HornbillFestival #Nagaland #भूलेकिस्से #BhooleKisse #Wildlife #BirdFacts #HindiReels #NatureIndia #IncredibleIndia"
+ },
+ {
+  "key": "kumbhal",
+  "file": "2026-11-30_kumbhal_IG.mp4",
+  "youtube_public": "2026-12-07T14:17Z",
+  "ig_slot": "2026-12-08T14:17:00+00:00",
+  "buffer_post_id": "6b0deacb45b218e42c429912",
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_kumbhal_IG.mp4",
+  "caption": "भारत की \"ग्रेट वॉल\" — 36 km लंबी, 8 घोड़े एक साथ! 🏰 फिर भी ये क़िला एक बार गिरा… कैसे? 👆 कमेंट में \"जय महाराणा प्रताप\" लिखिए 🚩\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Kumbhalgarh #GreatWallOfIndia #Rajasthan #MaharanaPratap #भूलेकिस्से #BhooleKisse #History #HindiReels #Forts #IncredibleIndia"
+ },
+ {
+  "key": "rootbridge",
+  "file": "2026-11-30_rootbridge_IG.mp4",
+  "youtube_public": "planned 2026-12-08 12:33 IST (was PENDING upload on 30 Nov - check it is public first)",
+  "ig_slot": "2026-12-09T03:39:00+00:00",
+  "buffer_post_id": "6b0dee6db4503e6f6486de40",
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_rootbridge_IG.mp4",
+  "caption": "ये पुल किसी ने बनाया नहीं… उगाया गया है! 🌱 15-30 साल, और हर साल ज़्यादा मज़बूत 👆 कमेंट में \"मेघालय\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#LivingRootBridge #Meghalaya #Nongriat #भूलेकिस्से #BhooleKisse #NortheastIndia #Nature #HindiReels #IncredibleIndia #Travel"
+ },
+ {
+  "key": "krishna-butter-ball",
+  "file": "2026-11-30_krishna-butter-ball_IG.mp4",
+  "youtube_public": "NOT uploaded to YouTube as of 30 Nov - schedule on Instagram only 1+ day after it is public on YouTube",
+  "ig_slot": null,
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_krishna-butter-ball_IG.mp4",
+  "caption": "250 टन का पत्थर… ढलान पर… 1200 साल से एक इंच नहीं खिसका! 😱 1908 में 7 हाथी भी फेल। राज़ वीडियो में 👆\nकमेंट में \"जय श्री कृष्ण\" लिखिए 🙏 और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें\n\n#KrishnasButterBall #Mahabalipuram #भूलेकिस्से #BhooleKisse #IndiaMystery #TamilNadu #HindiReels #Rahasya #ScienceFacts #IncredibleIndia"
+ }
+]
+```
+If buffer_post_id is set, that post already exists in Buffer as a draft: edit it (mode customScheduled, dueAt = ig_slot, saveToDraft false) instead of creating a new one.
+
+## Not done yet (published on YouTube, no Instagram version yet)
+Stambheshwar Mahadev, Kailasa, Hasanamba, Ramappa (YT 2 Dec) — different older layouts, need manual work. Iron Pillar, Modhera, Jantar Mantar — files are only on the user's PC (Downloads\bhoolekisse).
