@@ -105,3 +105,10 @@ All set containsSyntheticMedia=true, made for kids = No. All 13 pending videos n
 - 2026-11-30 | Hornbill mother seals herself in (Hornbill Festival 1-10 Dec) — recipe "rainforest papercraft" (tree cut-away, kraft notebook explainer); characters mother/father hornbill, chick, snake, Naga dancer | videos/2026-11-30_hornbill_FINAL.mp4 | credits 808 | PENDING UPLOAD
 - 2026-11-30 | Kumbhalgarh, India's Great Wall (fell once — water shortage) — recipe "Rajasthan golden-hour" (parchment map, 13 peaks/7 gates, bar chart); characters Rana Kumbha, Maharana Pratap, neutral soldiers, 8 horses | videos/2026-11-30_kumbhal_FINAL.mp4 | credits 783 | PENDING UPLOAD
 - 2026-11-30 | Meghalaya living root bridges — recipe "monsoon misty valley" (growth time-lapse, wood-vs-roots split, double decker); characters Khasi grandfather + grandson | videos/2026-11-30_rootbridge_FINAL.mp4 | credits 797 | PENDING UPLOAD
+
+
+## 2026-11-30 uploads (after big-frame fix review)
+- Kaal Bhairav: kOCdREfOosA, scheduled 6 Dec 19:43 IST
+- Hornbill: IvQbXtjgnnw, scheduled 7 Dec 12:37 IST
+- Kumbhalgarh: YNZkygEvxo8, scheduled 7 Dec 19:47 IST
+- Root Bridges: PENDING (daily upload cap hit), retry 1 Dec, slot 8 Dec 12:33 IST
