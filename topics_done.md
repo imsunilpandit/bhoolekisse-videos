@@ -131,3 +131,8 @@ Engine additions: template3d/dio/audio2.py (new lead instruments + cfgs jj/fa/tg
 | Similipal Black Tiger | jq612R35uS0 | 2026-12-10T07:09Z | 10 Dec 12:39 |
 | Assam Stone Jars | JjRCsdKnVCI | 2026-12-10T14:17Z | 10 Dec 19:47 |
 Root Bridges still PENDING (slot 8 Dec 12:33 IST kept free for it) — not tried today (5 uploads = daily cap).
+
+## 2026-12-01 (extra) — Deepfake explainer (user request, replaces declined celebrity topic)
+- File: videos/2026-12-01_deepfake_FINAL.mp4 (63.0 s) · recipe: paper phone-screen + glitch · new adult character lib template3d/dio/chars2.js (user: "kids cartoon na lage")
+- Voice 773 credits · static-gain mix (mix_lin.sh) to avoid loudnorm ramp at start
+- Not uploaded yet (upload only on request)
