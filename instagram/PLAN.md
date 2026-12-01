@@ -5,7 +5,7 @@ Instagram versions say "फॉलो" (voice, captions, button) instead of "स�
 Buffer free plan: max 10 scheduled posts at a time. Slots: 2 a day, ~09:0x and ~19:4x IST, odd minutes. Buffer channel id 6b0dd9c48541f09ecbfc045a (org 6b0daa08083da5a59dd68174).
 Post settings: Instagram reel, shouldShareToFeed true, isAiGenerated true, schedulingType automatic, mode customScheduled.
 
-Already scheduled (30 Nov): 1 Dec Lonar + Magnetic Hill; 2 Dec Konark + Rani ki Vav; 3 Dec Hampi + Kedarnath; 4 Dec Karni Mata + Brihadeeswarar; 5 Dec Jatinga + Roopkund.
+Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + Rani ki Vav; 3 Dec Hampi + Kedarnath; 4 Dec Karni Mata + Brihadeeswarar; 5 Dec Jatinga + Roopkund.
 
 ## Queue to add as slots free up (in order)
 ```json
@@ -15,7 +15,7 @@ Already scheduled (30 Nov): 1 Dec Lonar + Magnetic Hill; 2 Dec Konark + Rani ki 
   "file": "2026-11-27_shani-shingnapur_IG.mp4",
   "youtube_public": "2026-12-03T14:14Z",
   "ig_slot": "2026-12-06T03:37:00+00:00",
-  "buffer_post_id": null,
+  "buffer_post_id": "6b0e64da0da1630b29cba9d2 (SCHEDULED 6 Dec 03:37 UTC)",
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_shani-shingnapur_IG.mp4",
   "caption": "इस गाँव में किसी घर में दरवाज़ा नहीं… बैंक में भी ताला नहीं! 🙏 शनि शिंगणापुर का राज़ वीडियो में 👆\nकमेंट में \"जय शनिदेव\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#ShaniShingnapur #शनिशिंगणापुर #Shanidev #Maharashtra #TempleMystery #भूलेकिस्से #BhooleKisse #HindiReels #IncredibleIndia #KyaAapJanteHain"
  },
@@ -81,6 +81,51 @@ Already scheduled (30 Nov): 1 Dec Lonar + Magnetic Hill; 2 Dec Konark + Rani ki 
   "buffer_post_id": null,
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-30_krishna-butter-ball_IG.mp4",
   "caption": "250 टन का पत्थर… ढलान पर… 1200 साल से एक इंच नहीं खिसका! 😱 1908 में 7 हाथी भी फेल। राज़ वीडियो में 👆\nकमेंट में \"जय श्री कृष्ण\" लिखिए 🙏 और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें\n\n#KrishnasButterBall #Mahabalipuram #भूलेकिस्से #BhooleKisse #IndiaMystery #TamilNadu #HindiReels #Rahasya #ScienceFacts #IncredibleIndia"
+ },
+ {
+  "key": "jejuri",
+  "file": "2026-12-01_jejuri-sonyachi_IG.mp4",
+  "youtube_public": "2026-12-08T14:13Z",
+  "ig_slot": "2026-12-09T14:13:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_jejuri-sonyachi_IG.mp4",
+  "caption": "पूरा शहर सोने जैसा पीला! 💛 सोन्याची जेजुरी का भंडारा राज़ 👆 कमेंट में \"येळकोट येळकोट जय मल्हार\" लिखिए 🙏\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Jejuri #Khandoba #ChampaShashti #भूलेकिस्से #BhooleKisse #Maharashtra #HindiReels #YelkotJaiMalhar #Bhandara #Pune"
+ },
+ {
+  "key": "rann-of-kutch",
+  "file": "2026-12-01_rann-of-kutch_IG.mp4",
+  "youtube_public": "2026-12-09T07:07Z",
+  "ig_slot": "2026-12-10T03:37:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_rann-of-kutch_IG.mp4",
+  "caption": "भारत का रेगिस्तान जो हर साल समंदर बनता है! 🌊🤍 सफ़ेद रण का राज़ = नमक 🧂 कमेंट में \"सफ़ेद रण\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#RannOfKutch #RannUtsav #Gujarat #WhiteDesert #भूलेकिस्से #BhooleKisse #HindiReels #Travel #NatureFacts #India"
+ },
+ {
+  "key": "amur-falcon",
+  "file": "2026-12-01_amur-falcon-apapang_IG.mp4",
+  "youtube_public": "2026-12-09T14:11Z",
+  "ig_slot": "2026-12-10T14:13:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_amur-falcon-apapang_IG.mp4",
+  "caption": "एक छोटा सा बाज़… बिना रुके 3,000 km समंदर पार! 🦅 आपापांग का राज़ है — दीमक 🐜 कमेंट में \"आपापांग\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#AmurFalcon #Manipur #Nagaland #BirdMigration #भूलेकिस्से #BhooleKisse #HindiReels #Wildlife #NatureFacts #India"
+ },
+ {
+  "key": "black-tiger",
+  "file": "2026-12-01_similipal-black-tiger_IG.mp4",
+  "youtube_public": "2026-12-10T07:09Z",
+  "ig_slot": "2026-12-11T03:41:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_similipal-black-tiger_IG.mp4",
+  "caption": "भारत का वो जंगल जहाँ काले बाघ घूमते हैं! 🐅 सिमलीपाल का जीन वाला राज़ 👆 कमेंट में \"काला बाघ\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#BlackTiger #Similipal #Odisha #भूलेकिस्से #BhooleKisse #Wildlife #HindiReels #Tiger #Science #India"
+ },
+ {
+  "key": "assam-stone-jars",
+  "file": "2026-12-01_assam-stone-jars_IG.mp4",
+  "youtube_public": "2026-12-10T14:17Z",
+  "ig_slot": "2026-12-11T14:09:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_assam-stone-jars_IG.mp4",
+  "caption": "घने जंगल में 800 पत्थर के घड़े! 🏺 असम का रहस्य 👆 कमेंट में \"रहस्य\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#AssamStoneJars #DimaHasao #Assam #भूलेकिस्से #BhooleKisse #Mystery #HindiReels #Archaeology #NortheastIndia #India"
  }
 ]
 ```
