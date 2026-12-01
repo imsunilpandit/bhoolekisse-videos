@@ -111,7 +111,7 @@ All set containsSyntheticMedia=true, made for kids = No. All 13 pending videos n
 - Kaal Bhairav: kOCdREfOosA, scheduled 6 Dec 19:43 IST
 - Hornbill: IvQbXtjgnnw, scheduled 7 Dec 12:37 IST
 - Kumbhalgarh: YNZkygEvxo8, scheduled 7 Dec 19:47 IST
-- Root Bridges: PENDING (daily upload cap hit), retry 1 Dec, slot 8 Dec 12:33 IST
+- Root Bridges: zSJPZ40mXsA, scheduled 8 Dec 12:33 IST (uploaded 1 Dec 19:36 UTC via Windsor after Zapier throttle)
 
 ## 2026-12-01 — 5 videos (all art in code, papercraft/2.5D, no images) — PENDING UPLOAD (user approved all 5 in chat)
 - 2026-12-01 | Sonyachi Jejuri — Khandoba bhandara (Champa Shashti 15 Dec) — recipe "turmeric kinetic pop" (saffron stripes, haldi bursts, Maharashtra folk-line legend panel, six-day calendar, sun→gold); chars Khandoba on white horse + Mhalsa + dog, Mani & Malla (no gore), sages, Shiva, devotees; music cfg 'jj' (dhol + shehnai-like); transitions flash/wave/slide/tear/iris/blinds | videos/2026-12-01_jejuri-sonyachi_FINAL.mp4 (66.2 s) | credits 808 | PENDING UPLOAD
@@ -130,7 +130,7 @@ Engine additions: template3d/dio/audio2.py (new lead instruments + cfgs jj/fa/tg
 | Amur Falcon Apapang | dYRuaRWvF44 | 2026-12-09T14:11Z | 9 Dec 19:41 |
 | Similipal Black Tiger | jq612R35uS0 | 2026-12-10T07:09Z | 10 Dec 12:39 |
 | Assam Stone Jars | JjRCsdKnVCI | 2026-12-10T14:17Z | 10 Dec 19:47 |
-Root Bridges still PENDING (slot 8 Dec 12:33 IST kept free for it) — not tried today (5 uploads = daily cap).
+Root Bridges uploaded later on 1 Dec via Windsor: zSJPZ40mXsA (8 Dec 12:33 IST).
 
 ## 2026-12-01 (extra) — Deepfake explainer (user request, replaces declined celebrity topic)
 - File: videos/2026-12-01_deepfake_FINAL.mp4 (63.0 s) · recipe: paper phone-screen + glitch · new adult character lib template3d/dio/chars2.js (user: "kids cartoon na lage")
