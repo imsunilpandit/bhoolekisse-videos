@@ -121,3 +121,13 @@ All set containsSyntheticMedia=true, made for kids = No. All 13 pending videos n
 - 2026-12-01 | Rann of Kutch white desert (sea in monsoon, salt crust, ancient sea arm, Flamingo City; Rann Utsav) — recipe "white salt + full moon" (hex salt crust, flood overlay, rain, salt crystal, evaporation cross-section, map morph, flamingo nests); chars camel + rider, salt farmer, folk musician, flamingos; music cfg 'rn' (bell-like) | videos/2026-12-01_rann-of-kutch_FINAL.mp4 (65.8 s) | credits 809 | PENDING UPLOAD
 Credits used today 4,131 (49,412/121,051 used) → 71,639 left. Note: all 5 run 63-72 s (scripts were long; next scripts should target ~110 words so total incl. CTA clips stays ~45-55 s).
 Engine additions: template3d/dio/audio2.py (new lead instruments + cfgs jj/fa/tg/ja/rn), levelsec.py (per-section voice leveling, ALL=1), splice_cta.py <Q> <K>, render2.py (F0/F1 ranges), prender.sh (2 parallel halves).
+
+## 2026-12-01 uploads (Zapier, private + publishAt, category 27, not made for kids, hi, containsSyntheticMedia=true set via videos PUT)
+| Video | ID | publish_at (UTC) | IST |
+|---|---|---|---|
+| Jejuri Khandoba bhandara | douHkPGWx5Y | 2026-12-08T14:13Z | 8 Dec 19:43 |
+| Rann of Kutch | 7iyR2GDGscQ | 2026-12-09T07:07Z | 9 Dec 12:37 |
+| Amur Falcon Apapang | dYRuaRWvF44 | 2026-12-09T14:11Z | 9 Dec 19:41 |
+| Similipal Black Tiger | jq612R35uS0 | 2026-12-10T07:09Z | 10 Dec 12:39 |
+| Assam Stone Jars | JjRCsdKnVCI | 2026-12-10T14:17Z | 10 Dec 19:47 |
+Root Bridges still PENDING (slot 8 Dec 12:33 IST kept free for it) — not tried today (5 uploads = daily cap).
