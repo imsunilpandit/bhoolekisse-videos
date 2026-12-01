@@ -136,3 +136,30 @@ Root Bridges uploaded later on 1 Dec via Windsor: zSJPZ40mXsA (8 Dec 12:33 IST).
 - File: videos/2026-12-01_deepfake_FINAL.mp4 (63.0 s) · recipe: paper phone-screen + glitch · new adult character lib template3d/dio/chars2.js (user: "kids cartoon na lage")
 - Voice 773 credits · static-gain mix (mix_lin.sh) to avoid loudnorm ramp at start
 - Not uploaded yet (upload only on request)
+
+## Weekly analytics report — 2026-12-01 (run 19:45 UTC / 2 Dec 01:15 IST)
+Source: Windsor youtube (account 117962, trial = last 30 days only). YouTube Analytics (avg viewed %, engaged views, subs) only reaches 28 Nov in Windsor, so those columns cover 24–28 Nov; views/likes/comments = lifetime public counts now. "Swiped away" not offered → proxy = 1 − engaged_views/views. Channel: 10 subs (last week 2), 1,657 views (last week 580), 19 public videos.
+| video | id | slot (IST) | style | len s | views | views/h | likes | cmts | avg viewed % | swiped (proxy) | subs |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dakshineswar train 11,000V "घायल क्यों नहीं?" | n4VA_tTPG7A | 30 Nov 12:07 | cinematic night 3D (Blender) | 72 | 487 | 13.1 | 8 | 0 | n/a (after 28 Nov) | n/a | n/a |
+| Brihadeeswarar 80-ton stone | A_U_GO0oKaU | 25 Nov 19:30 | Vox paper + blueprint | 80 | 300 | 2.0 | 7 | 0 | 49.1% (40.5 s) | 62% | 0 |
+| Sarangpur Shani stri roop "क्यों?" | ooIZZb4sKjo | 25 Nov 12:30 | Vox paper + user photos | 73 | 258 | 1.6 | 11 | 0 | 45.4% (35.4 s) | 76% | 1 |
+| Kailasa Ellora | fycbSvUqJOI | 24 Nov 15:00 | 2.5D paper cut-out | 48 | 164 | 0.9 | 2 | 0 | 32.5% | 80% | 0 |
+| Magnetic Hill | Gc6aNc7ATAY | 30 Nov 12:37 | kinetic pop, code-only | 62 | 129 | 3.5 | 3 | 0 | n/a | n/a | n/a |
+| Stambheshwar Mahadev | VJtLyq4YuRo | 29 Nov 19:43 | papercraft + Flow clip | 90 | 105 | 2.0 | 6 | 0 | n/a | n/a | n/a |
+| Lepakshi pillar | sLzo4gw3LcQ | 25 Nov 09:30 | cinematic 3D | 44 | 71 | 0.4 | 1 | 0 | 44.5% | 83% | 0 |
+| Sarangpur part 2 छड़ी | f7toOHAxwww | 1 Dec 12:34 | Vox paper + photos | 63 | 58 (13 h) | 4.6 | 6 | 0 | n/a | n/a | n/a |
+| Lonar crater | SCBLkcsmEGg | 29 Nov 12:30 | night sky, code-only | 63 | 47 | 0.8 | 1 | 0 | 27.9% (n=3) | n/a | 0 |
+| Hasanamba | bZFW422j8Jw | 24 Nov 09:30 | old mascot style | 48 | 32 | 0.2 | 0 | 0 | 37.6% | 63% | 0 |
+| Vaibhav 204(53) | doTh6-XQjUQ | 26 Nov 12:30 | records | 78 | 28 | 0.2 | 1 | 0 | 32.4% | 61% | 0 |
+| Hampi SaReGaMa pillars | 443yeZEYzbQ | 1 Dec 19:47 | Vox paper + synth notes | 55 | 21 (5 h) | 3.9 | 3 | 2 | n/a | n/a | n/a |
+| Modhera | 9I8MElCsV6s | 28 Nov 12:30 | Vox paper | 63 | 17 | 0.2 | 1 | 0 | 57.6% | 50% | 0 |
+| Rani ki Vav | 8A7hqFWGK1E | 26 Nov 19:30 | Vox paper + ChatGPT imgs | 57 | 15 | 0.1 | 0 | 0 | 28.2% | 67% | 0 |
+| Iron Pillar | 0QILlQ3ZdE0 | 27 Nov 12:30 | Vox paper | 56 | 10 | 0.1 | 0 | 0 | 75.0% | 60% | 0 |
+| Loktak | cuJd18XLrgM | 27 Nov 19:30 | misty lake, code + photo | 74 | 7 | 0.1 | 1 | 0 | 77.0% (n=6) | 33% | 1 |
+| Jantar Mantar | QAx1kYO6r9E | 28 Nov 19:30 | Vox paper | 53 | 5 | 0.1 | 0 | 0 | 35.3% | 50% | 0 |
+| Khatu Shyam (long 9:35) | PvEn-e6-Lp8 | 28 Nov | long-form | 575 | 4 | 0.0 | 0 | 1 | 36.1% | — | 0 |
+| Konark wheel | d6PgDc0Nfbk | 30 Nov 19:30 | Vox paper + ChatGPT imgs | 63 | 3 | 0.1 | 0 | 0 | n/a | n/a | n/a |
+Takeaways: best = Dakshineswar (real viral incident + "क्यों नहीं?" danger hook + cinematic 3D; 13 views/h, 6x anything else). Devotional Hanuman series strong (Sarangpur part 2: 4.6 views/h, 10% like rate). Worst = heritage-science explainers with ₹-note / "कैसे बताता है" hooks (Konark 3, Jantar 5, Loktak 7, Iron Pillar 10, Rani ki Vav 15) — YouTube stopped testing them after the first swipes. No video reached 80% viewed; swipe proxy 50–83% (target <30%). Best avg view duration only 35–40 s while videos run 63–90 s. Slot: 12:30 vs 19:30 no clear winner (topic matters far more); 09:30 stays dropped. Comments: first ones arrived (Hampi 2, Khatu 1) — poll CTA starting to work. vs last week: subs 2→10, views 580→1,657.
+Recommendations: (1) Hook in 0–2 s = the shocking visual + stake question (danger/miracle), no "क्या आपको पता है" preamble before it. (2) Length 45–50 s (~100 words), cut the kissa middle, faster cuts every 1.5–2 s. (3) Topic mix: devotional miracle/"क्यों" + real-incident/news-viral; pause pure monument-science explainers. Style: cinematic 3D or real-photo Vox paper; avoid ChatGPT-image Vox. Titles: "X हुआ, फिर भी Y क्यों?" contradiction format.
+Next topic ideas: Mehandipur Balaji (prasad ghar kyun nahi le jaate?), Hanuman Dhara Chitrakoot (pahaad se paani seedha Hanuman ji par kyun girta hai?), Salasar Balaji (Hanuman ji ki daadhi-moonchh kyun?), train ke last dabbe par X kyun hota hai?, Pamban bridge (pul beech se upar kyun uthta hai?).
