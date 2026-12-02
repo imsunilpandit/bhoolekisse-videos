@@ -183,3 +183,13 @@ Videos not built yet (waiting for user OK). Scripts: projects/daily/2026-12-02/*
 - 2026-12-02 | Dattatreya janma katha (Datta Jayanti 23 Dec) — recipe "pastel cradle lullaby + paithani border" (pastel ashram, magenta-gold border, cradles, sadhu->baby morph, 3D ashram pop-up; lotus-bloom + page-turn); chars Anasuya, Atri, Brahma/Vishnu/Shiva + sadhu + baby forms, Saraswati/Lakshmi/Parvati, Dattatreya + cow + dogs; music 'dt' (flute-like) | videos/2026-12-02_datta_FINAL.mp4 (58.9 s) | credits 957 | NOT UPLOADED (best publish before 23 Dec)
 QA (all 5, final files): -14.3/-14.4 LUFS, TP -1.4…-1.5 dB, ducked music 21–24 LU under voice, voice line spread ≤1.3 LU (question line −2 LU on purpose), caption onset mean 0.03–0.05 s, no silence >1.2 s, >6 kHz −39…−40 dB, 1080x1920 30 fps. Big-frame review at 1 fps on every final: fixed before render — field figures too small/over captions, murti hidden behind ox, scientist face covered by lens + chip, card bridge off-centre, lift inset in YouTube UI zone, hatchlings/loop turtle floating in sky (→ ocean bg), Datta figures too small, outro date chip (moved off captions, re-rendered tail).
 Engine additions: template3d/dio/levellines.py (per-line voice leveling), qa_lines.py, bld_v.sh; page_tpl outroCTA accepts t1/t2/f1/f2/ch; audio2 cfgs sl/rr/pb/or/dt + leads harm/santoor.
+
+## 2026-12-02 uploads (Zapier, private + publishAt, category 27, not made for kids, hi, custom thumbnail set on upload, containsSyntheticMedia=true via videos PUT)
+| Video | ID | publish_at (UTC) | IST | thumbnail |
+|---|---|---|---|---|
+| Salasar Balaji दाढ़ी-मूँछ | lgfYQFeSNeA | 2026-12-11T07:05Z | 11 Dec 12:35 | thumbs/2026-12-02_salasar.jpg |
+| Kerala red rain | P_x-cB5su7M | 2026-12-11T14:15Z | 11 Dec 19:45 | thumbs/2026-12-02_red-rain.jpg |
+| Pamban bridge | ogrrHjpxjDk | 2026-12-12T07:11Z | 12 Dec 12:41 | thumbs/2026-12-02_pamban.jpg |
+| Olive Ridley | izmR0TMY0Yo | 2026-12-12T14:19Z | 12 Dec 19:49 | thumbs/2026-12-02_olive-ridley.jpg |
+| Datta Jayanti katha | 4tqjeAlrjO8 | 2026-12-13T07:13Z | 13 Dec 12:43 | thumbs/2026-12-02_datta.jpg |
+Thumbnails: made with template3d/dio/thumb_scene.py (scene frame without captions + 2-line Baloo headline). Zapier upload_video 'thumbnail' param (raw GitHub URL) set them in the same call (thumbnailSetResponse). Next free slot: 13 Dec ~19:45 IST.
