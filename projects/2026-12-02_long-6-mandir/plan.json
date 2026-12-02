@@ -1,0 +1,86 @@
+[
+ {
+  "n": "banke",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-12-02_banke-bihari_FINAL.mp4",
+  "segs": [
+   [
+    0,
+    23.187
+   ],
+   [
+    28.04,
+    44.171
+   ]
+  ]
+ },
+ {
+  "n": "sarangpur",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-11-24_sarangpur-hanuman-vox.mp4",
+  "segs": [
+   [
+    0,
+    27.407
+   ],
+   [
+    29.403,
+    63.052
+   ]
+  ]
+ },
+ {
+  "n": "salasar",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-12-02_salasar_FINAL.mp4",
+  "segs": [
+   [
+    0,
+    19.848
+   ],
+   [
+    24.5,
+    44.5
+   ]
+  ]
+ },
+ {
+  "n": "karni",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-11-27_karni-mata_FINAL.mp4",
+  "segs": [
+   [
+    0,
+    29.958
+   ],
+   [
+    36.466,
+    69.11
+   ]
+  ]
+ },
+ {
+  "n": "shani",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-11-27_shani-shingnapur_FINAL.mp4",
+  "segs": [
+   [
+    0,
+    17.962
+   ],
+   [
+    25.125,
+    60.894
+   ]
+  ]
+ },
+ {
+  "n": "datta",
+  "f": "/home/claude/bhoolekisse-videos/videos/2026-12-02_datta_FINAL.mp4",
+  "segs": [
+   [
+    0,
+    22.837
+   ],
+   [
+    27.358,
+    46.812
+   ]
+  ]
+ }
+]
