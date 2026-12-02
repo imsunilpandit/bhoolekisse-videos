@@ -7,7 +7,7 @@ CFG={'1':dict(roots=(57,60,62),bpm=(80,92,86),seed=3,bed=0,tab=1.0),
      '4':dict(roots=(50,53,55),bpm=(78,90,86),seed=11,bed=.6,tab=1.1),
      'j':dict(roots=(53,56,58),bpm=(72,84,80),seed=13,bed=.8,tab=.7),
      'r':dict(roots=(49,52,54),bpm=(66,78,74),seed=17,bed=1,tab=.5),
-     'l':dict(roots=(58,61,63),bpm=(86,96,90),seed=19,bed=.3,tab=1.25),'k':dict(roots=(51,54,56),bpm=(76,90,84),seed=23,bed=.5,tab=.9),'jj':dict(roots=(55,57,60),bpm=(90,100,96),seed=29,bed=0,tab=1.35,lead='shehnai'),'fa':dict(roots=(50,53,57),bpm=(74,86,82),seed=31,bed=.7,tab=.6,lead='flute'),'tg':dict(roots=(48,51,53),bpm=(68,80,78),seed=37,bed=.4,tab=.8,lead='pizz'),'ja':dict(roots=(47,50,52),bpm=(64,76,74),seed=41,bed=.9,tab=.5,lead='log'),'rn':dict(roots=(54,57,59),bpm=(80,92,88),seed=43,bed=.6,tab=.9,lead='bell')}[V]
+     'l':dict(roots=(58,61,63),bpm=(86,96,90),seed=19,bed=.3,tab=1.25),'k':dict(roots=(51,54,56),bpm=(76,90,84),seed=23,bed=.5,tab=.9),'jj':dict(roots=(55,57,60),bpm=(90,100,96),seed=29,bed=0,tab=1.35,lead='shehnai'),'fa':dict(roots=(50,53,57),bpm=(74,86,82),seed=31,bed=.7,tab=.6,lead='flute'),'tg':dict(roots=(48,51,53),bpm=(68,80,78),seed=37,bed=.4,tab=.8,lead='pizz'),'ja':dict(roots=(47,50,52),bpm=(64,76,74),seed=41,bed=.9,tab=.5,lead='log'),'rn':dict(roots=(54,57,59),bpm=(80,92,88),seed=43,bed=.6,tab=.9,lead='bell'),'sl':dict(roots=(52,55,57),bpm=(84,96,92),seed=47,bed=0,tab=1.2,lead='harm'),'rr':dict(roots=(48,50,53),bpm=(70,82,78),seed=53,bed=1.1,tab=.6,lead='pizz'),'pb':dict(roots=(55,57,60),bpm=(88,100,96),seed=59,bed=.5,tab=.9),'or':dict(roots=(53,55,58),bpm=(76,88,84),seed=61,bed=.8,tab=.6,lead='santoor'),'dt':dict(roots=(50,52,55),bpm=(72,84,80),seed=67,bed=0,tab=.7,lead='flute')}[V]
 N=int(SR*DUR);rng=np.random.default_rng(CFG['seed'])
 M=np.zeros((N,2));S=np.zeros((N,2))
 def add(buf,s,t,g=1.,pan=0.):
@@ -44,7 +44,13 @@ def logdrum(f,d=.45):
     n=int(d*SR);tt=np.arange(n)/SR;return (np.sin(2*np.pi*f*.5*tt)+.4*np.sin(2*np.pi*f*1.5*tt)*np.exp(-tt*20))*np.exp(-tt/.12)
 def bellt(f,d=.9):
     n=int(d*SR);tt=np.arange(n)/SR;return (np.sin(2*np.pi*f*tt)+.4*np.sin(2*np.pi*f*2.76*tt)*np.exp(-tt*6)+.2*np.sin(2*np.pi*f*5.4*tt)*np.exp(-tt*12))*np.exp(-tt/.35)*.6
-LEADS={'shehnai':(shehnai,.075),'flute':(flute,.07),'pizz':(None,.09),'log':(logdrum,.10),'bell':(bellt,.06)}
+def harm(f,d=.45):
+    n=int(d*SR);tt=np.arange(n)/SR;s=sum(np.sign(np.sin(2*np.pi*f*k*tt*(1+.002*j)))*(.5/k) for k in (1,2,3) for j in (0,1));e=np.clip(tt/.05,0,1)*np.clip((d-tt)/.12,0,1)
+    return bp(s,250,2600)*e*.35
+def santoor(f,d=.7):
+    n=int(d*SR);tt=np.arange(n)/SR;s=sum(np.sin(2*np.pi*f*k*tt*(1+.0015*k))*np.exp(-tt*(4+k*3))/k for k in range(1,6))
+    return (s+np.sin(2*np.pi*f*1.004*tt)*np.exp(-tt*4)*.5)*np.clip(tt/.002,0,1)*.7
+LEADS={'harm':(harm,.08),'santoor':(santoor,.08),'shehnai':(shehnai,.075),'flute':(flute,.07),'pizz':(None,.09),'log':(logdrum,.10),'bell':(bellt,.06)}
 def tabla_dha():
     n=int(.3*SR);tt=np.arange(n)/SR;return np.sin(2*np.pi*(80+70*np.exp(-tt*20))*tt)*np.exp(-tt/.1)
 def tabla_na():
