@@ -165,7 +165,7 @@ Recommendations: (1) Hook in 0–2 s = the shocking visual + stake question (dan
 Next topic ideas: Mehandipur Balaji (prasad ghar kyun nahi le jaate?), Hanuman Dhara Chitrakoot (pahaad se paani seedha Hanuman ji par kyun girta hai?), Salasar Balaji (Hanuman ji ki daadhi-moonchh kyun?), train ke last dabbe par X kyun hota hai?, Pamban bridge (pul beech se upar kyun uthta hai?).
 
 ## 2026-12-02 — voices only (user OK in chat: all 5, NEW story-specific CTA in all 5, no saved CTA clips)
-Credits: 890 + 866 + 980 + 954 + 957 = 4,647 (54,832/121,051 used) -> 66,219 left. Raw mp3s in audio_vault/2026-12-02_*; tightened (prep_voice, atempo 1.07) + per-line leveled (new template3d/dio/levellines.py, question line -2 LU) in projects/2026-12-02_voices/<id>/ (cues.json, *_voice_preview.mp3; voice_tight.wav not committed — rebuild with prep_voice + levellines).
+Credits: 890 + 866 + 980 + 954 + 957 = 4,647 (54,832/121,051 used) -> 66,219 left. Raw mp3s in audio_vault/2026-12-02_*; tightened (prep_voice, atempo 1.07) + per-line leveled (new template3d/dio/levellines.py, question line -2 LU) in projects/2026-12-02_voices/<id>/ (cues.json, *_voice_preview.mp3; voice_tight.wav (leveled, ready for build) committed too).
 | id | tight len | place name at | question at |
 |---|---|---|---|
 | s1_salasar | 52.7 s | 10.8 s | 15.8 s |
