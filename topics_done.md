@@ -193,3 +193,6 @@ Engine additions: template3d/dio/levellines.py (per-line voice leveling), qa_lin
 | Olive Ridley | izmR0TMY0Yo | 2026-12-12T14:19Z | 12 Dec 19:49 | thumbs/2026-12-02_olive-ridley.jpg |
 | Datta Jayanti katha | 4tqjeAlrjO8 | 2026-12-13T07:13Z | 13 Dec 12:43 | thumbs/2026-12-02_datta.jpg |
 Thumbnails: made with template3d/dio/thumb_scene.py (scene frame without captions + 2-line Baloo headline). Zapier upload_video 'thumbnail' param (raw GitHub URL) set them in the same call (thumbnailSetResponse). Next free slot: 13 Dec ~19:45 IST.
+
+## RULE (user, 2 Dec 2026): story-specific CTA in every script
+From now on every daily script carries its own new mid CTA, "पता था/सुना था?" line and end subscribe line from the start, generated in the same TTS take; the saved clips in audio_vault/cta are no longer used. Credit estimates always include the CTA lines. Step B: prep_voice.py -> levellines.py (no splice), qa_lines.py for per-line loudness.
