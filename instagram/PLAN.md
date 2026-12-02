@@ -7,6 +7,8 @@ Post settings: Instagram reel, shouldShareToFeed true, isAiGenerated true, sched
 
 Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + Rani ki Vav; 3 Dec Hampi + Kedarnath; 4 Dec Karni Mata + Brihadeeswarar; 5 Dec Jatinga + Roopkund.
 
+Also in Buffer (scheduled by another session, not in this plan): Banke Bihari reel, 13 Dec 14:15 UTC — keep other posts away from that slot.
+
 ## Queue to add as slots free up (in order)
 ```json
 [
@@ -158,7 +160,7 @@ Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + R
   "key": "olive-ridley",
   "file": "2026-12-02_olive-ridley_IG.mp4",
   "youtube_public": "2026-12-12T14:19Z",
-  "ig_slot": "2026-12-13T14:09:00+00:00",
+  "ig_slot": "2026-12-14T14:11:00+00:00",
   "buffer_post_id": null,
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_olive-ridley_IG.mp4",
   "caption": "एक तट पर 6.82 लाख कछुए! 🐢 राज़ = धरती का चुंबकीय नक़्शा 🧲 कमेंट में \"कछुआ\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#OliveRidley #Odisha #Turtles #NatureFacts #भूलेकिस्से #BhooleKisse #HindiReels #Wildlife"
