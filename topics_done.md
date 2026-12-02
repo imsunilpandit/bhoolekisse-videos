@@ -163,3 +163,14 @@ Source: Windsor youtube (account 117962, trial = last 30 days only). YouTube Ana
 Takeaways: best = Dakshineswar (real viral incident + "क्यों नहीं?" danger hook + cinematic 3D; 13 views/h, 6x anything else). Devotional Hanuman series strong (Sarangpur part 2: 4.6 views/h, 10% like rate). Worst = heritage-science explainers with ₹-note / "कैसे बताता है" hooks (Konark 3, Jantar 5, Loktak 7, Iron Pillar 10, Rani ki Vav 15) — YouTube stopped testing them after the first swipes. No video reached 80% viewed; swipe proxy 50–83% (target <30%). Best avg view duration only 35–40 s while videos run 63–90 s. Slot: 12:30 vs 19:30 no clear winner (topic matters far more); 09:30 stays dropped. Comments: first ones arrived (Hampi 2, Khatu 1) — poll CTA starting to work. vs last week: subs 2→10, views 580→1,657.
 Recommendations: (1) Hook in 0–2 s = the shocking visual + stake question (danger/miracle), no "क्या आपको पता है" preamble before it. (2) Length 45–50 s (~100 words), cut the kissa middle, faster cuts every 1.5–2 s. (3) Topic mix: devotional miracle/"क्यों" + real-incident/news-viral; pause pure monument-science explainers. Style: cinematic 3D or real-photo Vox paper; avoid ChatGPT-image Vox. Titles: "X हुआ, फिर भी Y क्यों?" contradiction format.
 Next topic ideas: Mehandipur Balaji (prasad ghar kyun nahi le jaate?), Hanuman Dhara Chitrakoot (pahaad se paani seedha Hanuman ji par kyun girta hai?), Salasar Balaji (Hanuman ji ki daadhi-moonchh kyun?), train ke last dabbe par X kyun hota hai?, Pamban bridge (pul beech se upar kyun uthta hai?).
+
+## 2026-12-02 — voices only (user OK in chat: all 5, NEW story-specific CTA in all 5, no saved CTA clips)
+Credits: 890 + 866 + 980 + 954 + 957 = 4,647 (54,832/121,051 used) -> 66,219 left. Raw mp3s in audio_vault/2026-12-02_*; tightened (prep_voice, atempo 1.07) + per-line leveled (new template3d/dio/levellines.py, question line -2 LU) in projects/2026-12-02_voices/<id>/ (cues.json, *_voice_preview.mp3; voice_tight.wav not committed — rebuild with prep_voice + levellines).
+| id | tight len | place name at | question at |
+|---|---|---|---|
+| s1_salasar | 52.7 s | 10.8 s | 15.8 s |
+| s2_red-rain | 51.7 s | 11.1 s | 16.4 s |
+| s3_pamban | 58.6 s | 15.2 s | 21.8 s |
+| s4_olive-ridley | 56.3 s | 13.5 s | 19.6 s |
+| s5_datta | 58.0 s | 14.2 s | 19.1 s |
+Videos not built yet (waiting for user OK). Scripts: projects/daily/2026-12-02/*_full.txt
