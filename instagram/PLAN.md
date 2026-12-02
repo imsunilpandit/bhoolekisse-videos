@@ -24,7 +24,7 @@ Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + R
   "file": "2026-11-27_virupaksha-ulti-parchhai_IG.mp4",
   "youtube_public": "2026-12-04T07:08Z",
   "ig_slot": "2026-12-06T14:13:00+00:00",
-  "buffer_post_id": null,
+  "buffer_post_id": "6b0ed8ff982df3dcd078272f (SCHEDULED)",
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_virupaksha-ulti-parchhai_IG.mp4",
   "caption": "हम्पी के मंदिर में दीवार पर गोपुरम की उल्टी परछाई! 🙏 न बल्ब, न शीशा… तो ये आती कहाँ से है? राज़ वीडियो में 👆\nकमेंट में \"हर हर महादेव\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Virupaksha #Hampi #हम्पी #PinholeCamera #TempleMystery #भूलेकिस्से #BhooleKisse #HindiReels #ScienceFacts #IncredibleIndia"
  },
@@ -33,7 +33,7 @@ Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + R
   "file": "2026-11-27_solapur-bhoolbhulaiya_IG.mp4",
   "youtube_public": "2026-12-05T14:16Z",
   "ig_slot": "2026-12-07T03:41:00+00:00",
-  "buffer_post_id": null,
+  "buffer_post_id": "6b0f970d667b9591ec0a0c7b (SCHEDULED)",
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-11-27_solapur-bhoolbhulaiya_IG.mp4",
   "caption": "महाराष्ट्र के मैदान में 2000 साल पुरानी भूलभुलैया किसने बनाई? 🌀 सोलापुर का राज़ वीडियो में 👆\nकमेंट में \"सोलापुर\" लिखिए और ऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#Solapur #सोलापुर #Labyrinth #Maharashtra #Archaeology #भूलेकिस्से #BhooleKisse #HindiReels #IndianHistory #IncredibleIndia"
  },
@@ -126,6 +126,51 @@ Already scheduled (30 Nov): 1 Dec Lonar (sent) + Magnetic Hill; 2 Dec Konark + R
   "buffer_post_id": null,
   "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-01_assam-stone-jars_IG.mp4",
   "caption": "घने जंगल में 800 पत्थर के घड़े! 🏺 असम का रहस्य 👆 कमेंट में \"रहस्य\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#AssamStoneJars #DimaHasao #Assam #भूलेकिस्से #BhooleKisse #Mystery #HindiReels #Archaeology #NortheastIndia #India"
+ },
+ {
+  "key": "salasar",
+  "file": "2026-12-02_salasar_IG.mp4",
+  "youtube_public": "2026-12-11T07:05Z",
+  "ig_slot": "2026-12-12T03:37:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_salasar_IG.mp4",
+  "caption": "दाढ़ी-मूँछ वाले हनुमान जी! 🙏 सालासर बालाजी का राज़ — संत मोहनदास जी की विनती। कमेंट में \"जय सालासर बालाजी\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#SalasarBalaji #Hanuman #Balaji #Rajasthan #भूलेकिस्से #BhooleKisse #HindiReels #Bhakti #Mandir"
+ },
+ {
+  "key": "red-rain",
+  "file": "2026-12-02_red-rain_IG.mp4",
+  "youtube_public": "2026-12-11T14:15Z",
+  "ig_slot": "2026-12-12T14:13:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_red-rain_IG.mp4",
+  "caption": "केरल में 2 महीने लाल बारिश! 🌧️ राज़ = पेड़ों पर उगने वाला शैवाल। कमेंट में \"लाल बारिश\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#RedRain #Kerala #ScienceFacts #Mystery #भूलेकिस्से #BhooleKisse #HindiReels #India"
+ },
+ {
+  "key": "pamban",
+  "file": "2026-12-02_pamban_IG.mp4",
+  "youtube_public": "2026-12-12T07:11Z",
+  "ig_slot": "2026-12-13T03:41:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_pamban_IG.mp4",
+  "caption": "समंदर में 17 मीटर ऊपर उठता रेल पुल! 🌉 राज़ = काउंटरवेट (लिफ़्ट जैसा)। कमेंट में \"पम्बन\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#PambanBridge #Rameswaram #Engineering #IndianRailways #भूलेकिस्से #BhooleKisse #HindiReels"
+ },
+ {
+  "key": "olive-ridley",
+  "file": "2026-12-02_olive-ridley_IG.mp4",
+  "youtube_public": "2026-12-12T14:19Z",
+  "ig_slot": "2026-12-13T14:09:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_olive-ridley_IG.mp4",
+  "caption": "एक तट पर 6.82 लाख कछुए! 🐢 राज़ = धरती का चुंबकीय नक़्शा 🧲 कमेंट में \"कछुआ\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#OliveRidley #Odisha #Turtles #NatureFacts #भूलेकिस्से #BhooleKisse #HindiReels #Wildlife"
+ },
+ {
+  "key": "datta",
+  "file": "2026-12-02_datta_IG.mp4",
+  "youtube_public": "2026-12-13T07:13Z",
+  "ig_slot": "2026-12-14T03:39:00+00:00",
+  "buffer_post_id": null,
+  "url": "https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/instagram/instagram/2026-12-02_datta_IG.mp4",
+  "caption": "जब ब्रह्मा, विष्णु, महेश बने बच्चे 👶 दत्तात्रेय जन्म कथा 🙏 दत्त जयंती 23 दिसंबर। कमेंट में \"जय गुरुदेव दत्त\" लिखिए\nऐसे और भूले किस्सों के लिए @bhoolekisse को फॉलो करें 🔔\n\n#DattaJayanti #Dattatreya #Anasuya #भूलेकिस्से #BhooleKisse #HindiReels #Bhakti"
  }
 ]
 ```
