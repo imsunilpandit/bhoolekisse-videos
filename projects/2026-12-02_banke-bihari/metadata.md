@@ -33,3 +33,6 @@ Sources: Wikipedia – Banke Bihari Temple; Krishnabhumi – Banke Bihari Temple
 | Logo / watermark | Channel own | Own | ✅ |
 
 YouTube policy check: OK. Recipe is 'velvet curtain darshan': a sanctum with a curtain transition, the Nidhivan Radha-Krishna merge, a lotus-eyes close-up and an outro arch with Radha and Krishna. It is respectful and devotional, with no real people, no controversy and no claims presented as fact (legends are phrased "कहते हैं"). Outro: date chip 14 दिसंबर, tape बिहार पंचमी, and a comment of 'राधे राधे 🙏'. The original reference request (Premanand Ji controversy + support CTA) was declined; this is an independent story.
+
+## Instagram edit (videos/2026-12-02_banke-bihari_IG.mp4)
+The YouTube red "सब्सक्राइब" pills are swapped for blue "➕ फॉलो करें" / "✓ फॉलोइंग" pills (mid CTA and outro), and the bell is removed. Voice and captions are unchanged.
