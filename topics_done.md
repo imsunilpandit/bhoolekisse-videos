@@ -198,3 +198,29 @@ Thumbnails: made with template3d/dio/thumb_scene.py (scene frame without caption
 From now on every daily script carries its own new mid CTA, "पता था/सुना था?" line and end subscribe line from the start, generated in the same TTS take; the saved clips in audio_vault/cta are no longer used. Credit estimates always include the CTA lines. Step B: prep_voice.py -> levellines.py (no splice), qa_lines.py for per-line loudness.
 - 2026-12-02 | Banke Bihari ke saamne parda kyon (Vrindavan, Bihar Panchami 14 Dec) | voice: Kanika (female, Rich Mythological Narrator), 793 credits | video done 52.0s, not uploaded yet
 - 2026-12-02 | Banke Bihari Instagram Reel scheduled via Buffer (post 6b1027180601ddd966fe8706, IG edit with blue follow pills, AI label on) for 13 Dec 19:45 IST (14:15 UTC). YouTube upload via Zapier FAILED 3x: "throttled without retry" (nothing was created; checked with search forMine). Still pending, same slot 13 Dec 14:15 UTC.
+
+## Weekly analytics report — 2026-12-03 (run 09:50 UTC / 15:20 IST)
+Source: Windsor youtube (account 117962, trial = last 30 days). YouTube Analytics (avg viewed %, engaged views, subs) only reaches 30 Nov in Windsor → those columns = 24–30 Nov; "views" column = lifetime public count now. "Swiped away" not offered by Windsor → proxy = 1 − engaged_views/views. Channel: 10 subs (1 Dec: 10, 26 Nov: 2), 1,860 views (1 Dec: 1,657), 22 public videos. Daily views (Analytics): 26 Nov 205 · 27 Nov 54 · 28 Nov 34 · 29 Nov 120 · 30 Nov 602.
+| video | id | slot (IST) | style | len s | views | views/h | likes | avg viewed % | swiped (proxy) | subs |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Dakshineswar 11,000V "घायल क्यों नहीं?" | n4VA_tTPG7A | 30 Nov 12:07 | cinematic night 3D (Blender) | 72 | 494 | 6.6 | 8 | 41.7% (30 s) | 30% | 2 |
+| Brihadeeswarar 80-ton | A_U_GO0oKaU | 25 Nov 19:30 | Vox paper + blueprint | 80 | 300 | 1.6 | 7 | 49.1% | 62% | 0 |
+| Sarangpur Shani stri roop | ooIZZb4sKjo | 25 Nov 12:30 | Vox paper + photos | 73 | 258 | 1.3 | 11 | 45.4% | 76% | 1 |
+| Magnetic Hill | Gc6aNc7ATAY | 30 Nov 12:37 | kinetic pop, code-only | 62 | 146 | 2.0 | 3 | 43.3% | 41% | 0 |
+| Stambheshwar Mahadev | VJtLyq4YuRo | 29 Nov 19:43 | papercraft + Flow clip | 90 | 105 | 1.2 | 6 | 44.7% (40 s) | 30% | 3 |
+| Sarangpur part 2 छड़ी | f7toOHAxwww | 1 Dec 12:34 | Vox paper + photos | 63 | 95 | 1.9 | – | n/a (after 30 Nov) | n/a | n/a |
+| Lonar crater | SCBLkcsmEGg | 29 Nov 12:30 | night sky, code-only | 63 | 47 | 0.5 | 1 | 45.3% | 43% | 0 |
+| Hampi SaReGaMa | 443yeZEYzbQ | 1 Dec 19:47 | Vox paper | 55 | 29 | 0.7 | – | n/a | n/a | n/a |
+| Kedarnath Bhim Shila | rtv2phJsqbQ | 2 Dec 19:41 | papercraft 3D (dio) | 79 | 19 | 1.0 | – | n/a | n/a | n/a |
+| Modhera | 9I8MElCsV6s | 28 Nov 12:30 | Vox paper | 63 | 18 | 0.2 | 1 | 61.6% | 53% | 0 |
+| Ramappa floating bricks | DuXthyd8XWg | 2 Dec 12:39 | papercraft 3D (dio) | 78 | 15 | 0.6 | – | n/a | n/a | n/a |
+| Rani ki Vav | 8A7hqFWGK1E | 26 Nov 19:30 | Vox + ChatGPT imgs | 57 | 15 | 0.1 | 0 | 28.2% | 67% | 0 |
+| Iron Pillar | 0QILlQ3ZdE0 | 27 Nov 12:30 | Vox paper | 56 | 10 | 0.1 | 0 | 75.0% | 60% | 0 |
+| Loktak | cuJd18XLrgM | 27 Nov 19:30 | misty lake | 74 | 7 | 0.1 | 1 | 80.0% (n=7) | 29% | 1 |
+| Jantar Mantar | QAx1kYO6r9E | 28 Nov 19:30 | Vox paper | 53 | 5 | 0.1 | 0 | 77.9% (n=5) | 40% | 0 |
+| Karni Mata | Wo5hvuwYAKM | 3 Dec 12:36 | papercraft 3D (dio) | 83 | 5 (3 h) | – | – | n/a | n/a | n/a |
+| Konark wheel | d6PgDc0Nfbk | 30 Nov 19:30 | Vox + ChatGPT imgs | 63 | 3 | 0.04 | 0 | 36.0% | 50% | 0 |
+(older: Kailasa 164 / 32% / 80%, Lepakshi 71 / 45% / 83%, Hasanamba 32 / 31% / 72%, Vaibhav 28 / 32% / 61%, Khatu Shyam long 4 views.)
+Takeaways: best = Dakshineswar again (real danger incident + "फिर भी क्यों?" + cinematic 3D), but it plateaued (487→494 since 1 Dec) — normal Shorts test end. Hook-first edit is working: swipe proxy on 29–30 Nov uploads 30–43% vs 60–83% on 24–26 Nov uploads (target <30% nearly hit). Problem now = middle: avg view duration stuck at 26–40 s whatever the length, so 62–90 s videos sit at 41–45% viewed (target 80%); only ≤56 s ones with tiny samples cross 75%. Worst = monument-science "कैसे बताता है/तैरती हैं" (Konark 3, Rani ki Vav 15, Ramappa 15 in 27 h). Devotional miracle keeps steady (Sarangpur 2: 1.9 views/h, Stambheshwar 3 subs = best sub converter). Slot: top 3 by views/h all at ~12:30–12:40 (Dakshineswar, Magnetic Hill, Sarangpur 2); 19:30–19:47 ones 0.7–1.2 views/h — slight edge to 12:30, topic still matters more. Comments still ~0. vs 1 Dec report: subs 10→10, views +203 in 2 days; daily views 30 Nov 602 = best day so far.
+Recommendations: (1) Hard cap 45–48 s (~95 words): raaz reveal by 25–30 s, cut the kissa middle; the 2 Dec builds were still 52–59 s and the dio ones 78–83 s. (2) Topic: 60% real danger/incident "X हुआ, फिर भी Y क्यों?" with a physics/science reveal (Dakshineswar formula), 40% devotional miracle "क्यों"; pause pure monument-engineering explainers. (3) Style: cinematic 3D / real-footage feel for incident topics, papercraft only for devotional; cut every 1.5–2 s; put the strongest video at 12:3x. Pin a haan/naa comment on every upload (poll in description alone not getting comments).
+Next topic ideas: हवाई जहाज़ पर बिजली गिरती है, फिर भी यात्री सुरक्षित क्यों? (Faraday cage, Dakshineswar formula) · 2004 सुनामी में अंडमान की ओंगे जनजाति सब कैसे बच गई? · बिजली महादेव (कुल्लू): हर 12 साल बिजली शिवलिंग तोड़ती है, फिर भी वो जुड़ कैसे जाता है? · जगन्नाथ पुरी का झंडा हवा की उल्टी दिशा में क्यों लहराता है? · ट्रेन की पटरी पर पत्थर (गिट्टी) क्यों बिछाए जाते हैं — हटा दें तो क्या होगा?
