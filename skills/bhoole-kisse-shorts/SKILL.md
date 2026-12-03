@@ -5,15 +5,16 @@ description: "Use when making, checking, fixing or uploading a Bhoole Kisse (भ
 
 # Bhoole Kisse Shorts
 
-## WEEKLY ANALYTICS RULES (user, 2026-12-01) — top priority, override older length/hook/topic/style lines below
-Data (Windsor, 24 Nov – 1 Dec): best = Dakshineswar train "11,000 वोल्ट का तार गिरा, फिर भी कोई घायल क्यों नहीं?" (cinematic 3D, 13 views/h, 6x any other video). Devotional Hanuman series strong (Sarangpur 258 views; part 2 10% like rate). Monument-science explainers flopped (Konark 3, Jantar Mantar 5, Loktak 7, Iron Pillar 10, Rani ki Vav 15 views). No video reached 80% viewed; swipe proxy 50–83% (target < 30%). Best avg view duration only 35–40 s while videos ran 63–90 s.
-1. HOOK IN 0–2 s: frame 0 = the most shocking visual (the danger / miracle moment itself) + a big stake question on screen, spoken as line 1. No "क्या आपको पता है…" / poll / place-history preamble before it. The haan/naa poll line comes right AFTER the hook (~3–6 s), not instead of it.
-2. LENGTH 45–50 s total (~100–110 spoken words incl. CTA). Cut the kissa middle first, never the raaz. Cut or new motion every 1.5–2 s; something new on screen at least every 2 s for the whole video, not only the first 15 s. Raaz reveal by ~35–40 s.
-3. TOPIC MIX: prefer (a) devotional miracle / "क्यों" stories (Hanuman, Balaji, Shani, Bhairav, temple customs) and (b) real-life incidents or mysteries with a "how did nobody get hurt / how is this possible" science answer (like Dakshineswar). Pause pure monument-architecture/science explainers (sundial, stepwell, observatory, rust-free pillar type) unless they have a human/danger/miracle angle. Still no breaking news, politics, sports-record or celebrity topics (YouTube rules section stays in force).
-4. STYLE: cinematic 3D (night/dramatic, Blender or Three.js) or Vox paper with the user's real photos performed best. Avoid Vox paper built from ChatGPT stock-like images (Konark, Rani ki Vav flopped). Still rotate recipes (EDITING MUST CHANGE).
-5. TITLES: lead with the contradiction/stake. Good formula: "X हुआ, फिर भी Y क्यों?" (danger + surprising outcome). Keep rotating formulas (inauthentic-content rule), but every title must carry a stake, not a flat fact like "समय कैसे बताता है".
-6. SLOTS: 12:30 vs 19:30 IST showed no clear difference — topic matters more. Keep both (odd-minute times ok), never 09:30.
-7. Comments started (Hampi 2) — keep the haan/naa poll as description line 1 and in the video.
+## WEEKLY ANALYTICS RULES (user, updated 2026-12-03) — top priority, override older length/hook/topic/style lines below
+Data (Windsor, 24–30 Nov analytics + lifetime views on 3 Dec): best = Dakshineswar train "11,000 वोल्ट का तार गिरा, फिर भी कोई घायल क्यों नहीं?" (cinematic 3D, 494 views, 6.6 views/h, swipe proxy 30%). Hook-first edit WORKS: swipe proxy fell to 30–43% on 29–30 Nov uploads (was 60–83%). The new problem is the MIDDLE: avg view duration stays 26–40 s whatever the length, so 62–90 s videos sit at 41–45% viewed (target 80%). Monument-engineering explainers flop (Konark 3, Rani ki Vav 15, Ramappa 15 views). Stambheshwar (devotional miracle) = best sub converter (3 subs). Comments still ~0.
+1. HOOK IN 0–2 s (keep — it works): frame 0 = the most shocking visual (the danger / miracle moment itself) + a big stake question on screen, spoken as line 1. No "क्या आपको पता है…" / poll / place-history preamble before it. The haan/naa poll line comes right AFTER the hook (~3–6 s).
+2. LENGTH HARD CAP 45–48 s total (~95 spoken words incl. CTA). Raaz reveal by 25–30 s. Cut the kissa middle first, never the raaz. If a voice comes out longer than 48 s, cut lines and re-voice — do not ship 52–83 s videos (2 Dec builds were 52–59 s, dio builds 78–83 s: too long). Cut or new motion every 1.5–2 s for the whole video.
+3. TOPIC MIX ~60/40: 60% real danger/incident or "how is this possible" mysteries with a physics/science raaz (Dakshineswar formula: "X हुआ, फिर भी Y क्यों?"), 40% devotional miracle / "क्यों" stories (Hanuman, Balaji, Shani, Shiva temples, customs). PAUSE pure monument-engineering/science explainers (sundial, stepwell, floating bricks, observatory, rust-free pillar type) unless they carry a human/danger/miracle stake. Still no breaking news, politics, sports-record or celebrity topics (YouTube rules section stays in force).
+4. STYLE: incident/danger topics = cinematic 3D (night/dramatic, Blender or Three.js) or a real-footage feel. Papercraft / Vox paper with the user's real photos only for devotional stories. Avoid Vox paper built from ChatGPT stock-like images. Still rotate recipes (EDITING MUST CHANGE).
+5. TITLES: lead with the contradiction/stake. Best formula: "X हुआ, फिर भी Y क्यों?". Keep rotating formulas (inauthentic-content rule), but every title must carry a stake, never a flat fact like "समय कैसे बताता है" / "ईंटें कैसे तैरती हैं".
+6. SLOTS: keep 12:30 and 19:30 IST (odd-minute times ok), never 09:30. Top 3 videos by views/h were all at ~12:30–12:40, so put the strongest video of the day in the 12:3x slot.
+7. COMMENTS: keep the haan/naa poll as description line 1 and in the video, AND post + pin a haan/naa comment on every upload (description poll alone gets ~0 comments).
+8. Topic ideas from the 3 Dec report: हवाई जहाज़ पर बिजली गिरी, फिर भी यात्री सुरक्षित क्यों? · 2004 सुनामी में ओंगे जनजाति सब कैसे बची? · बिजली महादेव का शिवलिंग टूटकर फिर कैसे जुड़ता है? · पुरी का झंडा हवा की उल्टी दिशा में क्यों? · पटरी पर गिट्टी क्यों बिछाते हैं?
 
 ## STORY CHARACTERS + HOOK RULES (user, 2026-11-30) — top priority
 - STORY CHARACTERS: design and show the characters of the story itself, matching that story (a Krishna story must show Krishna; a king's story shows the king; a saint's legend shows the saint). The Butter Ball video first came out with no Krishna at all and the user complained. Before building, list the story's characters and decide where each appears (at least: the line that names them, the question/explainer screen, and the outro). Deities and legends are original, respectful papercraft figures drawn in code or made in ChatGPT (no copied artwork, no real-person likeness, no faces of real people). Characters can also give motion to slow screens (e.g. Bal Krishna peeking and scratching his head on the question screen).
@@ -114,7 +115,7 @@ Build every video from REAL PHOTOS (the user's own photos, or ones they send) so
 
 ## One-command flow (only when the user asks in chat)
 When the user says "video banao", do everything end to end: pick topic -> research -> script -> voice -> 2.5D video -> music -> self-QA + fixes -> SEO title/description/tags -> thumbnail frame -> host file -> upload to YouTube scheduled at the next peak slot -> report the link and schedule. Target: 2 videos per day.
-- Peak slots (audience is India, IST): 12:30 IST and 19:30 IST (weekly report 1 Dec: no clear winner between them, keep both; never 09:30). Each video is uploaded as private with publish_at set to the next free slot, so YouTube makes it public at that time. Once Windsor analytics show different peak hours, use those instead.
+- Peak slots (audience is India, IST): 12:30 IST and 19:30 IST (weekly report 3 Dec: slight edge to 12:3x — strongest video there; never 09:30). Each video is uploaded as private with publish_at set to the next free slot, so YouTube makes it public at that time. Once Windsor analytics show different peak hours, use those instead.
 - Keep a log file topics_done.md (topic, date, slot, video id, views later) so topics never repeat and styles/moods rotate.
 - Credits: about 450-650 per voice; 2 per day is about 36k/month on the Creator plan.
 
@@ -135,7 +136,7 @@ This is now ONE of the rotating recipes (see EDITING MUST CHANGE EVERY VIDEO), n
 - Viral editing: hook visual + headline at frame 0, punch-in zoom on keywords, counting numbers with ticks, whoosh on section changes, music drop + riser + soft boom at the twist, loop ending back to the first framing.
 - Overlay: word-by-word Hindi captions in the lower third, small भूले किस्से watermark, comment box + SUBSCRIBE at the end, end card.
 - NEVER: diya mascot or any talking character, voice-waveform bubble, terminal tag line, UI card panels, any text naming the style. Real photos are used only when the user supplied them (see PHOTO-BASED VISUALS); never pull random web photos or news graphics into the video.
-- Voice: suspenseful storytelling tone, 45–50 s total (see WEEKLY ANALYTICS RULES) (eleven_v4 tags like [mysterious], [suspenseful], [dramatic], [whispering] for the twist, [excited] for the CTA).
+- Voice: suspenseful storytelling tone, 45–48 s total, hard cap (see WEEKLY ANALYTICS RULES) (eleven_v4 tags like [mysterious], [suspenseful], [dramatic], [whispering] for the twist, [excited] for the CTA).
 Secondary styles: the 10 illustrated styles (template/styles/, remove style labels) are used 1-2 times per video where they fit (see EDITING MUST CHANGE EVERY VIDEO). Three.js 3D objects are now part of the main look (see 3D WITH THREE.JS).
 
 ## 0b. Topic research like viral channels
@@ -145,7 +146,7 @@ Before writing: check vidIQ pages (vidiq.com/youtube-stats/channel/@<handle>/vid
 - Random pan-India mix; first frame must be a strong curiosity hook. Check analytics (Windsor youtube connector) when available and lean toward what retained best.
 - Research with web search; every fact needs a source. Legends phrased "कहते हैं". Avoid unverifiable claims, politics, communal angles, gore, medical claims.
 
-## 2. Script (Hindi, Devanagari, ~100-110 words, total video 45-50 s incl. CTA)
+## 2. Script (Hindi, Devanagari, ~95 words, total video 45-48 s incl. CTA, raaz by 25-30 s)
 - Line 1 = shock hook with a stake (danger/miracle + "क्यों/कैसे"), spoken in the first 2 s, no slow intro or poll before it. Add an open loop mid-way ("पर ऐसा क्यों?...") and a twist question near the end.
 - Mid CTA (after the question): "कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए... क्योंकि जवाब, <short hint>।"
 - End: "क्या आपको ये पता था? कमेंट में \"जय ...\" लिखिए... और अगला राज़ वाला वीडियो देखने के लिए, अभी सब्सक्राइब कीजिए... क्योंकि अगला किस्सा, इससे भी ज़्यादा हैरान करने वाला है!" (the fixed parts come from audio_vault/cta, see LATEST RULES).

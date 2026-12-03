@@ -22,10 +22,10 @@ This skill only adds the LOOK. Every channel rule in `bhoole-kisse-shorts` still
 ## 1b. Story characters (user 2026-11-30)
 Every papercraft video shows the story's own characters as paper figures in the same style (a Krishna story shows Bal Krishna with mor pankh, pitambar, makhan matki, bansuri; a king's story shows the king, etc.). Put them as grounded 'card' layers that pop in on the word that names them, keep them in the outro, and use them on the question/explainer screens. In the hook, the main mystery object comes first; the flat-to-built pop-up build goes in the reveal scene, never on frame 0 (retention drops 5-12 s in if the start is slow).
 
-## 2. Script structure (45-50 s total, ~100-110 words, Hindi) — weekly analytics 2026-12-01
+## 2. Script structure (45-48 s total hard cap, ~95 words, Hindi) — weekly analytics 2026-12-03
 1. Hook (0-2 s): the most shocking moment already built on frame 0 + stake question ("क्यों/कैसे"). No poll/place preamble before it; haan/naa poll right after (~3-6 s).
-2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Raaz by ~35-40 s.
-Topic + title + style priorities: follow WEEKLY ANALYTICS RULES in bhoole-kisse-shorts (devotional miracle / real-incident "how is this possible" topics, stake titles, no flat monument-science explainers).
+2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Raaz by 25-30 s.
+Topic + title + style priorities: follow WEEKLY ANALYTICS RULES in bhoole-kisse-shorts (papercraft = devotional miracle stories; real-incident/danger topics go cinematic 3D; stake titles; no flat monument-science explainers).
 3. "Kya aapko pata tha? Comment karo" -> pause beat -> raaz explained on the dotted explainer screen.
 4. Pop-up book ending + subscribe line from the main skill.
 
