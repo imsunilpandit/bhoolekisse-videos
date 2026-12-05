@@ -24,7 +24,7 @@ Category 27, made for kids: No, AI/synthetic content: Yes.
 | voice | ElevenLabs paid plan | commercial | OK |
 | music + SFX | synthesized locally (audio.py) | own | OK |
 | fonts | Noto Serif Devanagari, Yatra One, Baloo 2 (Fontsource) | OFL | OK |
-YouTube policy check: OK — one spoken CTA (personal-connection question), no mid CTA, no victims shown, legend labelled "कहानी · पीढ़ियों से", AI visuals labelled "सांकेतिक AI चित्रण".
+YouTube policy check: OK — one spoken CTA (personal-connection question) + silent visual subscribe outro 43–45.6 s (tap, ✓, bell, arrow to YouTube button), no mid CTA, no victims shown, legend labelled "कहानी · पीढ़ियों से", AI visuals labelled "सांकेतिक AI चित्रण".
 
 ## QA (final file)
 1080x1920, 30 fps, 45.6 s, 86 MB. Integrated -14.3 LUFS, true peak -1.5 dB, voice -15.1 / ducked music -36.3 / SFX -28.3 LUFS, first 2 s max -2.3 dB, >6 kHz mean -32.9 dB, no silence >1.2 s, voice lines leveled within 1.4 LU. Per-second frame review done.
