@@ -5,15 +5,49 @@ description: "Use when making, checking, fixing or uploading a Bhoole Kisse (भ
 
 # Bhoole Kisse Shorts
 
+## SCRIPTWRITING GUIDE (user, 5 Dec 2026) — HIGHEST priority for script, hook, CTA and structure
+This replaces the old hook → "क्या आपको पता है" → poll → "तो … क्यों?" → "क्योंकि जवाब …" → mid CTA → raaz → "पता था?" → "कमेंट में जय … लिखिए" → subscribe template. Any older line in this skill (or in topics_done.md, or a task prompt) that asks for those fixed parts is superseded by this section.
+
+**Mission:** write each video as a distinct, immersive micro-story, not an introduction followed by a story. Do not speak a separate hook and then begin the story: the most interesting moment of the story IS the opening. Start in the middle of an action, decision, visual, contradiction, discovery or human consequence. The opening must be truthful to the story and paid off.
+
+**Channel context (3 Dec report; not current verified metrics):** 24 Shorts, 10 subs, 1,860 views; Dakshineswar 494 views / 41.7% avg viewed / 2 subs; Stambheshwar 105 / 44.7% / 3 subs; watch duration ~26–40 s (limited data). The "swiped away" number in our reports is only a proxy (1 − engaged_views/views), NOT YouTube's Stayed to Watch / Viewed vs Swiped Away — never present it as verified.
+
+**Structure (flexible, never a formula):**
+1. 0–2 s: an immediate concrete image / event / decision / consequence. No preamble, greeting, "क्या आपको पता है" or generic mystery sentence.
+2. 2–12 s: new stakes or a meaningful twist; no repetitive shocks, no false suspense.
+3. 12–30 s: advance through cause/evidence; reveal the main answer ideally by 25–30 s. Never hold the answer to the last frame.
+4. 30–45/48 s: consequence, satisfying resolution or a resonant final detail. Target ~85–100 spoken words as a test, then measure the real TTS duration. If facts need more time, cut secondary details, never distort facts.
+5. CTA: at most ONE spoken CTA, or NONE, preferably near the end after the payoff. A pinned comment carries a separate easy question. No poll after the hook by default, never a subscribe request in the middle.
+
+**Hook patterns — pick the one that fits the story, don't cycle mechanically:** mid-action ("लहरें किनारे तक पहुँची भी नहीं थीं... लोग ऊँचाई की तरफ बढ़ चुके थे।"), unusual visual ("पुजारी टूटे शिवलिंग पर मक्खन लगा रहे थे।"), unexpected decision ("मेंढक मिल गया, मगर वैज्ञानिकों ने उसकी जगह गुप्त रखी।"), contradiction ("राम-सीता के विवाह का उत्सव है, फिर भी कुछ परिवार इस दिन शादी नहीं करते।"), what-if experiment (labelled hypothetical: "अगर रेल पटरी के नीचे गोल कंकड़ भर दिए जाएँ तो?"), result-first ("छियानवे लोग बच गए—उनकी तैयारी एक पीढ़ियों पुरानी सीख थी।"), number-led discovery ("चार सौ चौबीस घंटे की खोज में सिर्फ दो मेंढक मिले।"), close-up mechanism ("ये नुकीले पत्थर रेल की पटरी को अपनी जगह पकड़े रखते हैं।"), belief meets science, human stakes (illustrative scene only; never present invented characters as real witnesses).
+
+**CTA options (never a fixed phrase; zero or one per video):** opinion ("आप होते तो इस दुर्लभ जीव की जगह बताते या छिपाते?"), choice ("इस कहानी में आपको आस्था ज़्यादा छूती है या विज्ञान?"), personal connection ("आपके परिवार में भी ऐसी कोई पुरानी सीख है?"), next-topic vote ("अगला राज़ समुद्र का या पहाड़ का?"), occasional meaningful subscribe ("ऐसी सच्ची अनसुनी कहानियों के लिए भूले किस्से से जुड़िए।"), or NO CTA — end on the most memorable, fully resolved sentence. Pinned comment = a separate yes/no, one-word or two-choice prompt. Avoid forced "कमेंट में X लिखिए" on every video. Don't claim YouTube automatically flags identical CTA wording; the reason to vary is viewer experience and originality.
+
+**Avoid:** "क्या आपको पता है", "ये है …", "तो … क्यों?", "क्योंकि जवाब … में छिपा है", "असली राज़", "अंदाज़ा कमेंट करिए", "ऐसी कहानियों के लिए अभी सब्सक्राइब" (unless exceptionally natural and not repeated); three artificial shocks in a row; redundant summaries; multiple comment/subscribe asks; withholding the reveal only to force completion; unverified sensationalism, false numbers, fabricated dialogue as fact, beliefs/traditions presented as proven science.
+
+**Truth, respect, TTS:** keep verified facts; label documented event vs legend vs belief vs hypothesis vs illustrative reconstruction. Onge: respectful, no stereotypes, no fabricated quotes, no victim spectacle. Bijli Mahadev: legend as legend; lightning is probabilistic, not a guaranteed "easiest path". Vivah Panchami: a custom in some families, not a universal scriptural ban; verify the date. Frog: never reveal protected locations; tadpole anatomy doesn't prove why it went unseen. Ballast: not every track uses ballast; don't say weeds can never grow. Devanagari, numbers in Hindi words; emotion tags only if the model supports them (eleven_v4 does); don't put ellipses in every sentence.
+
+**Measurement:** judge with real YouTube Studio metrics — Stayed to Watch / Viewed vs Swiped Away, first 1–3 s retention and the curve, average % viewed, average view duration, rewatches, subs per 100 views, genuine comments; compare videos at the same age (48 h, 7 days). Run 10–14 organic Shorts that deliberately vary opening style, topic and length; test 30–35 s vs 40–48 s on comparable topics; don't infer causes from tiny samples. No need to pay for promotion to chase subs; promotion doesn't guarantee organic reach.
+
+**For every topic/draft, deliver:**
+1. Factual core, key reveal, strongest on-screen moment; flag unsupported claims / missing sources (never invent facts).
+2. 3 genuinely different openings (not rewordings), 1–2 sentences each; mark the strongest with a reason.
+3. One full Hindi script, 40–48 s, the strongest opening as the first line of the actual story, reveal by ~25–30 s, one sentence per line with blank lines between.
+4. Zero or one spoken CTA (say why it fits, or why none is better) + one separate pinned comment if useful.
+5. Exact word count, estimated duration at a stated rate (excluding tags), and a note that real TTS length must be measured.
+6. Visual for the first 2 s + a retention beat map (0–3, 3–12, 12–30, 30–end).
+7. Self-check: no template phrases, no false suspense, no factual distortion, no mid-story engagement interruption.
+8. If a draft is too long, rewrite the whole story (not only hook and CTA), keeping facts and answer intact.
+
 ## WEEKLY ANALYTICS RULES (user, updated 2026-12-03) — top priority, override older length/hook/topic/style lines below
 Data (Windsor, 24–30 Nov analytics + lifetime views on 3 Dec): best = Dakshineswar train "11,000 वोल्ट का तार गिरा, फिर भी कोई घायल क्यों नहीं?" (cinematic 3D, 494 views, 6.6 views/h, swipe proxy 30%). Hook-first edit WORKS: swipe proxy fell to 30–43% on 29–30 Nov uploads (was 60–83%). The new problem is the MIDDLE: avg view duration stays 26–40 s whatever the length, so 62–90 s videos sit at 41–45% viewed (target 80%). Monument-engineering explainers flop (Konark 3, Rani ki Vav 15, Ramappa 15 views). Stambheshwar (devotional miracle) = best sub converter (3 subs). Comments still ~0.
-1. HOOK IN 0–2 s (keep — it works): frame 0 = the most shocking visual (the danger / miracle moment itself) + a big stake question on screen, spoken as line 1. No "क्या आपको पता है…" / poll / place-history preamble before it. The haan/naa poll line comes right AFTER the hook (~3–6 s).
+1. HOOK IN 0–2 s (keep — it works): frame 0 = the most shocking visual (the danger / miracle moment itself) + a big stake question on screen, spoken as line 1. No "क्या आपको पता है…" / poll / place-history preamble before it, and no poll right after it (SCRIPTWRITING GUIDE: the opening is the story's own strongest moment).
 2. LENGTH HARD CAP 45–48 s total (~95 spoken words incl. CTA). Raaz reveal by 25–30 s. Cut the kissa middle first, never the raaz. If a voice comes out longer than 48 s, cut lines and re-voice — do not ship 52–83 s videos (2 Dec builds were 52–59 s, dio builds 78–83 s: too long). Cut or new motion every 1.5–2 s for the whole video.
 3. TOPIC MIX ~60/40: 60% real danger/incident or "how is this possible" mysteries with a physics/science raaz (Dakshineswar formula: "X हुआ, फिर भी Y क्यों?"), 40% devotional miracle / "क्यों" stories (Hanuman, Balaji, Shani, Shiva temples, customs). PAUSE pure monument-engineering/science explainers (sundial, stepwell, floating bricks, observatory, rust-free pillar type) unless they carry a human/danger/miracle stake. Still no breaking news, politics, sports-record or celebrity topics (YouTube rules section stays in force).
 4. STYLE: incident/danger topics = cinematic 3D (night/dramatic, Blender or Three.js) or a real-footage feel. Papercraft / Vox paper with the user's real photos only for devotional stories. Avoid Vox paper built from ChatGPT stock-like images. Still rotate recipes (EDITING MUST CHANGE).
 5. TITLES: lead with the contradiction/stake. Best formula: "X हुआ, फिर भी Y क्यों?". Keep rotating formulas (inauthentic-content rule), but every title must carry a stake, never a flat fact like "समय कैसे बताता है" / "ईंटें कैसे तैरती हैं".
 6. SLOTS: keep 12:30 and 19:30 IST (odd-minute times ok), never 09:30. Top 3 videos by views/h were all at ~12:30–12:40, so put the strongest video of the day in the 12:3x slot.
-7. COMMENTS: keep the haan/naa poll as description line 1 and in the video, AND post + pin a haan/naa comment on every upload (description poll alone gets ~0 comments).
+7. COMMENTS: zero or one spoken CTA per video (SCRIPTWRITING GUIDE); the easy haan/naa / one-word / two-choice question goes in a pinned comment on every upload (and may be the description's first line).
 8. Topic ideas from the 3 Dec report: हवाई जहाज़ पर बिजली गिरी, फिर भी यात्री सुरक्षित क्यों? · 2004 सुनामी में ओंगे जनजाति सब कैसे बची? · बिजली महादेव का शिवलिंग टूटकर फिर कैसे जुड़ता है? · पुरी का झंडा हवा की उल्टी दिशा में क्यों? · पटरी पर गिट्टी क्यों बिछाते हैं?
 
 ## STORY CHARACTERS + HOOK RULES (user, 2026-11-30) — top priority
@@ -40,8 +74,8 @@ Before each upload, add a line "YouTube policy check: OK" in metadata.md, with t
 
 ## LATEST RULES (user, 2026-11-27) — these override anything older below
 - NO END CARD at the end of videos any more. The video itself asks to subscribe twice, so the final file = main video only (duration = voice + ~0.9 s). The old 2.5 s end card was low quality; a crisp coded one exists (template/common/BhooleKisse_Endcard_v2.mp4 + scene.html) but only use it if the user asks.
-- Subscribe CTA happens twice INSIDE the video: (1) mid-video after the question: red subscribe pill + arrow; (2) bright tap-to-subscribe outro (never darken the scene): diorama re-pops, YouTube-style comment bubble types "जय ..." + ❤️, tape "अगला राज़ 🔒", red pill with channel logo, a hand taps it -> "✓ सब्सक्राइब्ड", hand taps 🔔 (wiggle + sparkles), paper confetti, then arrow to YouTube's real Subscribe button. Code: template3d/dio/page_tpl.html outroCTA() + outroEv().
-- REUSABLE CTA VOICE (saves ElevenLabs credits): repo audio_vault/cta/ has Vikas clips (already tightened, atempo 1.07): cta_mid_comment_subscribe ("कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए..."), cta_kya_aapko_pata_tha ("क्या आपको ये पता था?"), cta_end_next_raaz_subscribe ("और अगला राज़ वाला वीडियो देखने के लिए, अभी सब्सक्राइब कीजिए... क्योंकि अगला किस्सा, इससे भी ज़्यादा हैरान करने वाला है!"). Do NOT send these lines to ElevenLabs; generate only the video-specific text (incl. the "क्योंकि जवाब, ..." hint and the "कमेंट में \"जय ...\" लिखिए" line), then splice the clips into voice_tight.wav after tightening with 0.34 s gaps and add their phrases to cues.json. Estimate credits on the shortened text. If the narration voice ever changes (not Vikas), ASK the user before regenerating these clips.
+- (5 Dec: superseded by SCRIPTWRITING GUIDE — no mid-video subscribe pill or spoken mid CTA; the visual outro below may stay as animation, voiced only if the one spoken CTA is a subscribe line.) Subscribe CTA happens twice INSIDE the video: (1) mid-video after the question: red subscribe pill + arrow; (2) bright tap-to-subscribe outro (never darken the scene): diorama re-pops, YouTube-style comment bubble types "जय ..." + ❤️, tape "अगला राज़ 🔒", red pill with channel logo, a hand taps it -> "✓ सब्सक्राइब्ड", hand taps 🔔 (wiggle + sparkles), paper confetti, then arrow to YouTube's real Subscribe button. Code: template3d/dio/page_tpl.html outroCTA() + outroEv().
+- (Retired since 2 Dec, never used now.) REUSABLE CTA VOICE (saves ElevenLabs credits): repo audio_vault/cta/ has Vikas clips (already tightened, atempo 1.07): cta_mid_comment_subscribe ("कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए..."), cta_kya_aapko_pata_tha ("क्या आपको ये पता था?"), cta_end_next_raaz_subscribe ("और अगला राज़ वाला वीडियो देखने के लिए, अभी सब्सक्राइब कीजिए... क्योंकि अगला किस्सा, इससे भी ज़्यादा हैरान करने वाला है!"). Do NOT send these lines to ElevenLabs; generate only the video-specific text (incl. the "क्योंकि जवाब, ..." hint and the "कमेंट में \"जय ...\" लिखिए" line), then splice the clips into voice_tight.wav after tightening with 0.34 s gaps and add their phrases to cues.json. Estimate credits on the shortened text. If the narration voice ever changes (not Vikas), ASK the user before regenerating these clips.
 - Voice alignment: tools/prep_voice.py (repo template3d/dio/). Align phrases on FINE silence chunks (d 0.13), tighten on COARSE chunks (d 0.25) with gaps 0.17 / 0.34 s and atempo 1.07. Coarse-only alignment made captions drift by 1-2 s at the end.
 - Mix: alimiter must use level=0 (default level=1 adds makeup gain -> -12 LUFS and 0 dB peaks). Music volume 1.0 into sidechain; drop to ~0.6 for tabla-heavy beds; always measure ducked music 20-24 LU under voice.
 - Canvas state leaks across frames (only the transform is reset): set textAlign/textBaseline inside save/restore everywhere; watermark sets its own alignment (a leaked textAlign='center' once pushed the watermark text under the logo). card() must return when lt<=0 (img() resets globalAlpha, so children showed early).
@@ -146,16 +180,14 @@ Before writing: check vidIQ pages (vidiq.com/youtube-stats/channel/@<handle>/vid
 - Random pan-India mix; first frame must be a strong curiosity hook. Check analytics (Windsor youtube connector) when available and lean toward what retained best.
 - Research with web search; every fact needs a source. Legends phrased "कहते हैं". Avoid unverifiable claims, politics, communal angles, gore, medical claims.
 
-## 2. Script (Hindi, Devanagari, ~95 words, total video 45-48 s incl. CTA, raaz by 25-30 s)
-- Line 1 = shock hook with a stake (danger/miracle + "क्यों/कैसे"), spoken in the first 2 s, no slow intro or poll before it. Add an open loop mid-way ("पर ऐसा क्यों?...") and a twist question near the end.
-- Mid CTA (after the question): "कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए... क्योंकि जवाब, <short hint>।"
-- End: "क्या आपको ये पता था? कमेंट में \"जय ...\" लिखिए... और अगला राज़ वाला वीडियो देखने के लिए, अभी सब्सक्राइब कीजिए... क्योंकि अगला किस्सा, इससे भी ज़्यादा हैरान करने वाला है!" (the fixed parts come from audio_vault/cta, see LATEST RULES).
+## 2. Script (Hindi, Devanagari, ~85–100 words as a test, 40–48 s, reveal by 25–30 s)
+- Follow the SCRIPTWRITING GUIDE at the top: the story's strongest moment is line 1, 3 different opening options, zero or one spoken CTA near the end, pinned-comment question separate, deliverables 1–8.
 - Numbers in words for TTS. Blank line between script lines.
 
 ## 3. Voice
 - creative_list_voices languages ["hi"]; default "Vikas - Cinematic Documentary Narrator" (voice_id RKDbtFhfwlGmWOOvIXyK), model eleven_v4, generations_count 1.
 - Wait ~25 s, one creative_get_flow_run_status call, curl the content_url.
-- Tighten + align with tools/prep_voice.py (fine chunks d 0.13 for alignment, coarse d 0.25 for cutting, gaps 0.17/0.34 s, atempo 1.07). Record each phrase's start time; these drive scene cuts and captions. Then splice in the saved CTA clips.
+- Tighten + align with tools/prep_voice.py (fine chunks d 0.13 for alignment, coarse d 0.25 for cutting, gaps 0.17/0.34 s, atempo 1.07). Record each phrase's start time; these drive scene cuts and captions. (No CTA clip splicing; levellines.py per line.)
 
 ## 4. Visuals: 2.5D paper cut-out details (secondary style, see section 0)
 - One HTML canvas 1080x1920, deterministic render(t). Fonts via npm pack: @fontsource/baloo-2 (devanagari 800, headlines), @fontsource/noto-sans-devanagari (700), @fontsource/rozha-one.

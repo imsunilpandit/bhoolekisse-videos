@@ -22,12 +22,12 @@ This skill only adds the LOOK. Every channel rule in `bhoole-kisse-shorts` still
 ## 1b. Story characters (user 2026-11-30)
 Every papercraft video shows the story's own characters as paper figures in the same style (a Krishna story shows Bal Krishna with mor pankh, pitambar, makhan matki, bansuri; a king's story shows the king, etc.). Put them as grounded 'card' layers that pop in on the word that names them, keep them in the outro, and use them on the question/explainer screens. In the hook, the main mystery object comes first; the flat-to-built pop-up build goes in the reveal scene, never on frame 0 (retention drops 5-12 s in if the start is slow).
 
-## 2. Script structure (45-48 s total hard cap, ~95 words, Hindi) — weekly analytics 2026-12-03
-1. Hook (0-2 s): the most shocking moment already built on frame 0 + stake question ("क्यों/कैसे"). No poll/place preamble before it; haan/naa poll right after (~3-6 s).
-2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Raaz by 25-30 s.
-Topic + title + style priorities: follow WEEKLY ANALYTICS RULES in bhoole-kisse-shorts (papercraft = devotional miracle stories; real-incident/danger topics go cinematic 3D; stake titles; no flat monument-science explainers).
-3. "Kya aapko pata tha? Comment karo" -> pause beat -> raaz explained on the dotted explainer screen.
-4. Pop-up book ending + subscribe line from the main skill.
+## 2. Script structure (40-48 s, ~85-100 words, Hindi) — SCRIPTWRITING GUIDE 5 Dec 2026
+Follow the SCRIPTWRITING GUIDE at the top of bhoole-kisse-shorts (it overrides older lines here):
+1. Frame 0 = the story's strongest moment, already built and moving; the spoken first line IS that moment (no separate hook, no poll after it).
+2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Answer/reveal by 25-30 s on the dotted explainer screen.
+3. Consequence / resolved final detail; zero or one spoken CTA near the end. Pop-up book ending stays as visuals; pinned comment carries the easy question.
+Papercraft = devotional stories; real-incident/danger topics go cinematic 3D.
 
 ## 3. Images (made by the user in ChatGPT, or Claude driving ChatGPT in his Chrome)
 For each scene ask for SEPARATE images (never a collage). Two routes - ask the user which one before starting:
@@ -74,7 +74,7 @@ Small 0.5 s thumbnails missed many errors. Before delivering, ALWAYS review the 
 Checklist of the errors found on 2026-11-30 (check each one every time):
 - Outro: the character's FACE must stay visible below the CTA UI (comment bubble ~y 260-330, "अगला राज़" tape ~y 600, subscribe pill ~y 800). If the 3D camera puts the face behind it, hide that layer (`over:{id:{hide:true}}`) and draw the character in 2D lower down (feet ~y 1700) with a contact shadow on the ground, never floating in the air.
 - Captions sit at about y 1355-1445 and the outro/mid arrow at y 1550-1700. No chip, label or progress bar inside the caption band: put chips at y ≤ 1300 or ≥ 1540.
-- The "जवाब: ..." chip must appear only after the mid red subscribe pill has gone (they share y ~1180).
+- The "जवाब: ..." chip shares y ~1180 with the old mid subscribe pill (pill no longer used since 5 Dec).
 - No chip, stamp, red circle or arrow on a character's face, crown or body; no tape covering another chip; red arrows must not cross labels or characters.
 - Characters must read clearly: every head has a face (eyes, nose, mouth). Brahma's side heads need full faces + beard + crown, not ear shapes. A beard must not hide the mouth like a mask (draw a smile line). The main god of the scene (e.g. Shiva) stands big and in front, not small behind.
 - Diagrams must make physical sense: a tunnel/nest drawn INSIDE the trunk, not sticking out; a "wall" being built must look like the hole being sealed, not a box on a branch; a bird faces what it works on.
