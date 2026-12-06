@@ -1,5 +1,5 @@
 import os,re,subprocess,json,sys
-vid,script,raw,out=sys.argv[1:5];TEMPO=1.07
+vid,script,raw,out=sys.argv[1:5];TEMPO=float(os.environ.get("TEMPO","1.07"))
 txt=open(script).read()
 lines=[re.sub(r'\[[^\]]+\]','',l).strip() for l in txt.split('\n') if l.strip()]
 ph=[];lend=[]

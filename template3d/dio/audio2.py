@@ -7,7 +7,7 @@ CFG={'1':dict(roots=(57,60,62),bpm=(80,92,86),seed=3,bed=0,tab=1.0),
      '4':dict(roots=(50,53,55),bpm=(78,90,86),seed=11,bed=.6,tab=1.1),
      'j':dict(roots=(53,56,58),bpm=(72,84,80),seed=13,bed=.8,tab=.7),
      'r':dict(roots=(49,52,54),bpm=(66,78,74),seed=17,bed=1,tab=.5),
-     'l':dict(roots=(58,61,63),bpm=(86,96,90),seed=19,bed=.3,tab=1.25),'k':dict(roots=(51,54,56),bpm=(76,90,84),seed=23,bed=.5,tab=.9),'jj':dict(roots=(55,57,60),bpm=(90,100,96),seed=29,bed=0,tab=1.35,lead='shehnai'),'fa':dict(roots=(50,53,57),bpm=(74,86,82),seed=31,bed=.7,tab=.6,lead='flute'),'tg':dict(roots=(48,51,53),bpm=(68,80,78),seed=37,bed=.4,tab=.8,lead='pizz'),'ja':dict(roots=(47,50,52),bpm=(64,76,74),seed=41,bed=.9,tab=.5,lead='log'),'rn':dict(roots=(54,57,59),bpm=(80,92,88),seed=43,bed=.6,tab=.9,lead='bell'),'sl':dict(roots=(52,55,57),bpm=(84,96,92),seed=47,bed=0,tab=1.2,lead='harm'),'rr':dict(roots=(48,50,53),bpm=(70,82,78),seed=53,bed=1.1,tab=.6,lead='pizz'),'pb':dict(roots=(55,57,60),bpm=(88,100,96),seed=59,bed=.5,tab=.9),'or':dict(roots=(53,55,58),bpm=(76,88,84),seed=61,bed=.8,tab=.6,lead='santoor'),'dt':dict(roots=(50,52,55),bpm=(72,84,80),seed=67,bed=0,tab=.7,lead='flute'),'bb':dict(roots=(55,58,60),bpm=(78,90,86),seed=71,bed=0,tab=.85,lead='santoor')}[V]
+     'l':dict(roots=(58,61,63),bpm=(86,96,90),seed=19,bed=.3,tab=1.25),'k':dict(roots=(51,54,56),bpm=(76,90,84),seed=23,bed=.5,tab=.9),'jj':dict(roots=(55,57,60),bpm=(90,100,96),seed=29,bed=0,tab=1.35,lead='shehnai'),'fa':dict(roots=(50,53,57),bpm=(74,86,82),seed=31,bed=.7,tab=.6,lead='flute'),'tg':dict(roots=(48,51,53),bpm=(68,80,78),seed=37,bed=.4,tab=.8,lead='pizz'),'ja':dict(roots=(47,50,52),bpm=(64,76,74),seed=41,bed=.9,tab=.5,lead='log'),'rn':dict(roots=(54,57,59),bpm=(80,92,88),seed=43,bed=.6,tab=.9,lead='bell'),'sl':dict(roots=(52,55,57),bpm=(84,96,92),seed=47,bed=0,tab=1.2,lead='harm'),'rr':dict(roots=(48,50,53),bpm=(70,82,78),seed=53,bed=1.1,tab=.6,lead='pizz'),'pb':dict(roots=(55,57,60),bpm=(88,100,96),seed=59,bed=.5,tab=.9),'or':dict(roots=(53,55,58),bpm=(76,88,84),seed=61,bed=.8,tab=.6,lead='santoor'),'dt':dict(roots=(50,52,55),bpm=(72,84,80),seed=67,bed=0,tab=.7,lead='flute'),'bb':dict(roots=(55,58,60),bpm=(78,90,86),seed=71,bed=0,tab=.85,lead='santoor'),'dk':dict(roots=(51,55,58),bpm=(74,88,84),seed=73,bed=.7,tab=.75,lead='bell')}[V]
 N=int(SR*DUR);rng=np.random.default_rng(CFG['seed'])
 M=np.zeros((N,2));S=np.zeros((N,2))
 def add(buf,s,t,g=1.,pan=0.):
@@ -162,7 +162,20 @@ def s_trumpet():
 def s_strain():
     n=int(1.6*SR);tt=np.arange(n)/SR;f=55+20*tt;cr=bp(noise(n),200,900)*(.5+.5*np.sin(2*np.pi*11*tt))*.5
     return (np.sin(2*np.pi*np.cumsum(f)/SR)*.4+cr)*np.clip(tt/.4,0,1)*np.clip((1.6-tt)/.3,0,1)
-FX={'trumpet':(s_trumpet,.4),'strain':(s_strain,.5),'wave':(s_wave,.5),'rewind':(s_rewind,.45),'shankh':(s_shankh,.5),'boom':(s_boom,.6),'pull':(s_pull,.45),'swell':(s_swell,.5),'click':(s_click,.45),'flap':(s_flap,.42),'stone':(s_stone,.5),'pop':(s_pop,.45),'slap':(s_slap,.38),'tick':(s_tick,.16),'tape':(s_tape,.4),'rip':(s_rip,.4),'page':(s_page,.5),'whoosh':(s_whoosh,.4),
+def s_clap():
+    n=int(.22*SR);tt=np.arange(n)/SR;s=np.zeros(n)
+    for k,d in enumerate((0,.006,.013)):
+        m=tt>=d;s[m]+=bp(noise(m.sum()),900,5200)*np.exp(-(tt[m]-d)/.018)*(1-.2*k)
+    return s*1.1+np.sin(2*np.pi*190*tt)*np.exp(-tt/.03)*.3
+def s_bubble():
+    n=int(.9*SR);tt=np.arange(n)/SR;s=np.zeros(n)
+    for k in range(9):
+        st=k*.085+rng.uniform(0,.04);f=320+rng.uniform(0,520);m=tt>=st;u=tt[m]-st;s[m]+=np.sin(2*np.pi*f*(1+u*14)*u)*np.exp(-u/.045)*.35
+    return s+bp(noise(n),200,1200)*np.exp(-tt/.4)*.12
+def s_fizz():
+    n=int(1.6*SR);tt=np.arange(n)/SR;cr=(rng.uniform(0,1,n)>.992)*rng.uniform(.2,1,n);e=np.clip(tt/.08,0,1)*np.exp(-tt/.7)
+    return (bp(noise(n),3000,9000)*.35+bp(cr,1500,7000)*2.2)*e
+FX={'clap':(s_clap,.55),'bubble':(s_bubble,.5),'fizz':(s_fizz,.35),'trumpet':(s_trumpet,.4),'strain':(s_strain,.5),'wave':(s_wave,.5),'rewind':(s_rewind,.45),'shankh':(s_shankh,.5),'boom':(s_boom,.6),'pull':(s_pull,.45),'swell':(s_swell,.5),'click':(s_click,.45),'flap':(s_flap,.42),'stone':(s_stone,.5),'pop':(s_pop,.45),'slap':(s_slap,.38),'tick':(s_tick,.16),'tape':(s_tape,.4),'rip':(s_rip,.4),'page':(s_page,.5),'whoosh':(s_whoosh,.4),
  'splash':(s_splash,.5),'scribble':(s_scribble,.4),'riser':(s_riser,.4),'rumble':(s_rumble,.55),'stamp':(s_stamp,.55),'fold':(s_fold,.4),
  'flip':(s_flip,.45),'fire':(s_fire,.35),'sparkle':(s_sparkle,.45),'book':(s_book,.5),'bell':(s_bell,.25)}
 for i,e in enumerate(E['ev']):
