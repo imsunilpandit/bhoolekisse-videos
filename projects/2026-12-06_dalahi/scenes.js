@@ -99,23 +99,6 @@ function stove(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='
   x.fillStyle='#2a1a12';x.beginPath();x.ellipse(0,-60,40,44,0,0,6.28);x.fill();x.fillStyle='#ff9d2e';x.beginPath();x.moveTo(0,-110-8*Math.sin(t*9));x.quadraticCurveTo(34,-60,0,-30);x.quadraticCurveTo(-34,-60,0,-110);x.fill();x.restore()}
 function thermo(cx,cy,s,lvl){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#fff';x.strokeStyle='#14223a';x.lineWidth=6;rr(-26,-240,52,250,26);x.fill();x.stroke();x.beginPath();x.arc(0,30,46,0,6.28);x.fill();x.stroke();
   x.fillStyle='#4fa3e0';x.beginPath();x.arc(0,30,34,0,6.28);x.fill();x.fillRect(-12,-200*lvl,24,200*lvl+30);x.restore()}
-function S2(lt,t){const T=k=>R(k)-R(3);x.fillStyle='#e9f4f1';x.fillRect(0,0,W,H);dots('rgba(47,143,138,.25)','#eef7f4');
-  card(lt,(x0,y0,w,h)=>{x.fillStyle='#b5502f';x.fillRect(x0,y0,w,h);x.fillStyle=TEAL;x.beginPath();x.ellipse(x0+w/2,y0+h*.55,w*.46,h*.22,0,0,6.28);x.fill();x.strokeStyle='#9a8f80';x.lineWidth=18;x.stroke();
-    spots(x0+w/2,y0+h*.55,.55,1,t)},330,700,300,700);
-  stove(270,700,1.1,t);crossOut(270,620,120,(lt-.05)/.35);
-  thermo(270,1210,.9,.35+.02*Math.sin(t*2));if(lt>T(5)-.6)chip('भाप नहीं, गर्मी नहीं',270,1290,40,(lt-T(5)+.6)/.3,'#fff','#111',-.03);
-  tape('न आग 🔥 न चूल्हा',520,250,70,cl(lt/.25),{seed:5,fill:'#fff'});
-  if(lt>T(5)-.1)slam('फिर भी खलबली!',640,1080,78,lt-T(5)+.1,'#fff',-.04)}
-function S3(lt,t){const T=k=>R(k)-R(6);x.fillStyle='#fbf3e6';x.fillRect(0,0,W,H);dots('rgba(181,80,47,.22)','#fbf3e6');
-  // top-down kund
-  x.save();x.translate(560,820);x.fillStyle='#9a8f80';x.beginPath();x.ellipse(0,0,400,300,0,0,6.28);x.fill();x.fillStyle=TEAL;x.beginPath();x.ellipse(0,0,360,262,0,0,6.28);x.fill();
-  x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=4;for(let i=1;i<6;i++){x.beginPath();x.ellipse(0,0,60*i,44*i,0,0,6.28);x.stroke()}x.restore();
-  const sounds=[['📢 चीख़',190,340,T(6)],['🥁 ढोल',470,340,T(6)+.35],['👏 ताली',740,340,T(7)-.1]];
-  sounds.forEach(([s,sx,sy,at],i)=>{if(lt<at)return;chip(s,sx,sy,46,(lt-at)/.3,i<2?'#fff':'#FFD43B','#111',(i-1)*.04);if(i<2){if(lt>at+.5)crossOut(sx,sy,70,(lt-at-.5)/.3)}else if(lt>at+.3)chip('✓',sx+125,sy-50,46,(lt-at-.3)/.3,'#2f8f4a','#fff',0)});
-  const ca=cl((lt-T(7))/.3);if(ca>0){[[-180,-60],[60,80],[220,-90]].forEach(([dx,dy],i)=>boil(560+dx,820+dy,110,ca,t,i*3))}
-  if(lt>T(8)){[[-180,-60],[60,80],[220,-90]].forEach(([dx,dy],i)=>redCircle(560+dx,820+dy-20,95,70,(lt-T(8)-i*.25)/.4))}
-  tape('सिर्फ़ ताली पर!',500,190,70,cl(lt/.25),{seed:7,fill:'#fff'});
-  if(lt>T(8)+.3)chip('कुछ ख़ास जगहें 📍',560,1240,52,(lt-T(8)-.3)/.3,RED,'#fff',-.02)}
 function jhMap(cx,cy,s,l){if(l<=0)return;x.save();x.translate(cx,cy);x.scale(s*back(l/.4),s*back(l/.4));x.fillStyle='#fbf7ee';x.strokeStyle='#14223a';x.lineWidth=5;
   const pts=[[-120,-150],[-20,-170],[60,-140],[150,-150],[170,-40],[120,40],[160,120],[60,170],[-40,140],[-150,150],[-170,40],[-110,-40]];x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fill();x.stroke();
   x.fillStyle='#E23B3B';x.beginPath();x.arc(70,40,16,0,6.28);x.fill();x.fillStyle='#14223a';x.font=F(800,34);x.textAlign='center';x.fillText('झारखंड',-10,-40);x.restore()}
@@ -123,17 +106,63 @@ function S4(lt,t){const T=k=>R(k)-R(9);const k=eio(lt/2.6);d3f(lt*.95,t,{el:.12-
   fg(t,cl((lt-1.6)/.3));jhMap(860,520,.85,lt-.2);if(lt>.6)chip('बोकारो',900,680,44,(lt-.6)/.3,'#E23B3B','#fff',.03);
   if(lt>T(10)-.1)tape('दलाही कुंड',500,260,96,cl((lt-T(10)+.1)/.3),{seed:9,fill:'#FFD43B'});
   if(lt>1.8){const [kx,ky]=kundPos();spots(kx,ky,.8,cl((lt-1.8)/.4)*.6,t)}}
-function S5(lt,t){const T=k=>R(k)-R(11);dots('rgba(47,143,138,.32)','#eef7f4');
-  card(lt,(x0,y0,w,h)=>{const g=x.createLinearGradient(0,y0,0,y0+h);g.addColorStop(0,'#7fb3d8');g.addColorStop(.5,'#f3d9b0');g.addColorStop(.5,'#b5502f');g.addColorStop(1,'#8a3a22');x.fillStyle=g;x.fillRect(x0,y0,w,h);
-    x.fillStyle=TEAL;x.beginPath();x.ellipse(x0+w/2,y0+h*.6,w*.44,h*.1,0,0,6.28);x.fill();boil(x0+w/2,y0+h*.6,110,.8,t,2);
-    const sc=1+.03*Math.sin(lt*3);x.drawImage(IMG.boyQ,x0+w*.5-130*sc,y0+h-470*sc,260*sc,396*sc)},330,860,54,560);
-  tape('ये पानी क्यों उछला? 🤔',480,215,64,cl(lt/.3),{seed:21});
-  if(lt<T(17)-.1)qmarks(lt,[[730,470,.2],[960,560,-.25],[975,800,.1]]);
-  if(lt>T(13)-.1)chip('जवाब: नन्हे बुलबुले 🫧',480,1290,46,(lt-T(13)+.1)/.3,'#FFD43B','#111',-.02);
-  if(lt>T(16)-.1)tape('कहीं जाइएगा नहीं ⏳',780,1000,46,cl((lt-T(16)+.1)/.3),{fill:'#fff',seed:23,rot:.04});
-  if(lt>T(17)-.1){numSticker('1',700,640,(lt-T(17)+.1)/.3);chip('कहानी 📜',860,640,44,(lt-T(17)+.1)/.3,'#fff','#111',0)}
-  if(lt>T(18)-.1){numSticker('2',700,820,(lt-T(18)+.1)/.3);chip('विज्ञान 🔬',860,820,44,(lt-T(18)+.1)/.3,'#fff','#111',0)}
-  if(lt>T(19)-.1)chip('अपना तुक्का कमेंट करो ✍️',540,1580,48,(lt-T(19)+.1)/.3,'#fff','#111',.02)}
+// ---- full-screen water macro (replaces card screens in the 5-13 s swipe zone) ----
+function waterFull(t,zoom=1,cx=540,cy=900,shake=0){const sx=shake*(Math.sin(t*61)+Math.sin(t*37))*6,sy=shake*Math.sin(t*53)*5;x.save();x.translate(cx+sx,cy+sy);x.scale(zoom,zoom);x.translate(-cx,-cy);
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#5fc0b4');g.addColorStop(.55,'#2f8f8a');g.addColorStop(1,'#1f6a68');x.fillStyle=g;x.fillRect(-200,-200,W+400,H+400);
+  x.strokeStyle='rgba(255,255,255,.22)';x.lineWidth=5;for(let j=0;j<16;j++){x.beginPath();for(let i=0;i<=24;i++){const px=-100+i*55,py=120+j*120+Math.sin(i*.7+t*1.4+j)*14;i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke()}
+  for(let i=0;i<10;i++){x.fillStyle='rgba(255,255,255,.12)';x.beginPath();x.ellipse((hash(i)*W+t*20)%W,hash(i+3)*H,60+hash(i)*80,10,0,0,6.28);x.fill()}x.restore()}
+function bigFlame(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#fbf4e4';x.beginPath();x.arc(0,0,120,0,6.28);x.fill();
+  x.fillStyle='#ff8c1a';x.beginPath();x.moveTo(0,-80-8*Math.sin(t*9));x.quadraticCurveTo(60,-10,34,40);x.quadraticCurveTo(0,70,-34,40);x.quadraticCurveTo(-60,-10,0,-80);x.fill();x.fillStyle='#ffe066';x.beginPath();x.ellipse(0,26,18,30,0,0,6.28);x.fill();x.restore()}
+function stamp(txt,cx,cy,size,l,col='#E23B3B',rot=-.12){if(l<=0)return;const s=l<.14?2.2-1.2*(l/.14):1;x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.globalAlpha=cl(l/.08)*.95;
+  x.font=F(800,size);x.textAlign='center';x.textBaseline='middle';const w=x.measureText(txt).width+size*.8;x.fillStyle='#fff';rr(-w/2,-size*.75,w,size*1.5,16);x.fill();x.strokeStyle=col;x.lineWidth=10;x.stroke();x.fillStyle=col;x.fillText(txt,0,size*.06);x.restore()}
+function S2(lt,t){const T=k=>R(k)-R(3);const kick=T(5);const sh=lt>kick?cl((kick+.6-lt)/.6):0;
+  waterFull(t,1.05+lt*.03,540,900,sh);
+  const a=lt<kick?.55:1;[[230,1050],[560,820],[860,1110],[420,1260],[760,560]].forEach(([px,py],i)=>boil(px,py,i<3?320:200,a*(i<3?1:lt>kick?1:0),t,i*4));
+  if(lt>kick){x.save();for(let i=0;i<40;i++){const ph=((lt-kick)*.9+hash(i))%1,bx=hash(i+2)*W+Math.sin(t*3+i)*12,by=1500-ph*1300,r=10+hash(i+5)*34;x.globalAlpha=.85*(1-ph*.6);x.fillStyle='rgba(235,255,252,.55)';x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.arc(bx,by,r,0,6.28);x.fill();x.stroke()}x.restore()}
+  bigFlame(270,560,1.2,t);if(lt>.15)crossOut(270,560,150,(lt-.15)/.3);
+  if(lt>T(4)-.1){stove(800,700,1.5,t);crossOut(800,600,170,(lt-T(4)+.1)/.3)}
+  tape('न आग, न चूल्हा',540,250,76,cl(lt/.2+.6),{seed:5,fill:'#fff'});
+  if(lt>kick-.05)slam('फिर भी खलबली!',540,1090,104,lt-kick+.05,'#fff',-.04,'#0f3a38')}
+function soundIcon(ch,label,sx,lt,at,good,t){const l=lt-at;if(l<=0)return;const land=.45,p=cl(l/land);const y=lerp(-120,780,eio(p)),xx=lerp(sx,sx+(540-sx)*.35,eio(p));
+  x.save();x.translate(xx,y);const s=l<land?1:1+.15*Math.sin(cl((l-land)/.25)*3.14);x.scale(s,s);x.fillStyle=good?'#FFD43B':'#fff';x.strokeStyle='#111';x.lineWidth=6;x.beginPath();x.arc(0,0,92,0,6.28);x.fill();x.stroke();
+  x.font=F(800,84);x.textAlign='center';x.textBaseline='middle';x.fillText(ch,0,8);x.restore();chip(label,xx,y+122,44,(l-.1)/.3,good?'#FFD43B':'#fff','#111',0);
+  if(!good&&l>land)stamp('✗ कुछ नहीं',xx,y+210,46,l-land-.05);return [xx,y]}
+function S3(lt,t){const T=k=>R(k)-R(6);const zt=T(8)+.8,z=lt>zt?1+.35*eio((lt-zt)/1.2):1;
+  x.save();x.translate(540,980);x.scale(z,z);x.translate(-540,-980);
+  x.fillStyle='#b5502f';x.fillRect(-300,-300,W+600,H+600);speckC(0,0,W,H,500,['#8a3a22','#d98a5a'],8);
+  x.fillStyle='#9a8f80';x.beginPath();x.ellipse(540,980,640,760,0,0,6.28);x.fill();x.fillStyle='#2f8f8a';x.beginPath();x.ellipse(540,980,590,710,0,0,6.28);x.fill();
+  x.strokeStyle='rgba(255,255,255,.25)';x.lineWidth=5;for(let i=1;i<8;i++){x.beginPath();x.ellipse(540,980,75*i,90*i,0,0,6.28);x.stroke()}
+  const SP=[[330,1120],[640,880],[760,1220]];const ca=cl((lt-T(7)-.35)/.3);SP.forEach(([px,py],i)=>boil(px,py,260,ca,t,i*3));
+  if(lt>T(8))SP.forEach(([px,py],i)=>redCircle(px,py-20,170,110,(lt-T(8)-i*.2)/.4));x.restore();
+  soundIcon('📢','चीख़',220,lt,0,false,t);soundIcon('🥁','ढोल',860,lt,.6,false,t);
+  const gi=lt-(T(7)-.1);if(gi>0&&gi<.9)soundIcon('👏','ताली',540,lt,T(7)-.1,true,t);
+  if(gi>.45&&gi<.7){x.fillStyle=`rgba(255,255,255,${(1-(gi-.45)/.25)*.7})`;x.fillRect(0,0,W,H)}
+  tape('सिर्फ़ ताली पर!',540,240,80,cl((lt-T(7)+.2)/.3),{seed:7,fill:'#FFD43B'});
+  if(lt>T(8)+.3)chip('बस इन्हीं जगहों पर 📍',540,1250,52,(lt-T(8)-.3)/.3,RED,'#fff',-.02)}
+function hourglass(cx,cy,s,l){if(l<=0)return;const fl=Math.PI*eio(cl((l-.2)/.5));x.save();x.translate(cx,cy);x.rotate(fl);x.scale(s*back(l/.3),s*back(l/.3));x.fillStyle='#fbf4e4';x.strokeStyle='#5a3a22';x.lineWidth=10;
+  x.beginPath();x.moveTo(-70,-110);x.lineTo(70,-110);x.lineTo(10,0);x.lineTo(70,110);x.lineTo(-70,110);x.lineTo(-10,0);x.closePath();x.fill();x.stroke();x.fillStyle='#f2c14e';const q=cl((l-.7)/2.5);
+  x.beginPath();x.moveTo(-60*(1-q),-100+100*q);x.lineTo(60*(1-q),-100+100*q);x.lineTo(0,0);x.closePath();x.fill();x.beginPath();x.moveTo(-60*q,100);x.lineTo(60*q,100);x.lineTo(0,100-90*q);x.closePath();x.fill();x.restore()}
+function sceneBG(t){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#7fb3d8');g.addColorStop(.45,'#f3d9b0');g.addColorStop(.45,'#8fa070');g.addColorStop(.52,'#8fa070');g.addColorStop(.52,'#b5502f');g.addColorStop(1,'#8a3a22');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.drawImage(IMG.far,-260+Math.sin(t*.2)*20,560,1600,460);x.fillStyle='#9a8f80';x.beginPath();x.ellipse(600,1080,620,120,0,0,6.28);x.fill();x.fillStyle=TEAL;x.beginPath();x.ellipse(600,1070,580,96,0,0,6.28);x.fill()}
+function guessBox(lt,t){if(lt<=0)return;const G=['गैस? 🫧','चमत्कार? 🙏','आवाज़ का असर? 🔊'];const i=Math.min(2,Math.floor(lt/.7));const txt=G[i];const n=Math.floor(cl(((lt-i*.7))/.45)*[...txt].length);
+  const p=back(lt/.3);x.save();x.translate(540,560);x.scale(p,p);x.shadowColor='rgba(0,0,0,.3)';x.shadowBlur=18;x.shadowOffsetY=8;x.fillStyle='#fff';rr(-380,-70,760,140,30);x.fill();x.shadowColor='transparent';
+  x.fillStyle='#777';x.font=F(800,28);x.textAlign='left';x.textBaseline='middle';x.fillText('💬 आपका तुक्का...',-340,-34);x.fillStyle='#111';x.font=F(800,54);x.fillText([...txt].slice(0,n).join('')+((t*2|0)%2?'|':''),-340,22);x.restore()}
+function S5(lt,t){const T=k=>R(k)-R(11);const zi=eio(cl((lt-T(13)+.1)/.8))*(1-eio(cl((lt-T(16)+.3)/.6)));const z=1+lt*.012+.55*zi;const fx=lerp(540,640,zi),fy=lerp(1000,1060,zi);x.save();x.translate(fx,fy);x.scale(z,z);x.translate(-fx,-fy);sceneBG(t);
+  [[420,1060],[700,1080],[860,1050]].forEach(([px,py],i)=>boil(px,py,150,.55+.45*Math.max(0,Math.sin(t*1.7+i)),t,i*5));
+  const bob=Math.sin(lt*2.2)*6;if(zi>.3){x.save();x.globalAlpha=zi;for(let i=0;i<24;i++){const ph=(t*.8+hash(i))%1;x.fillStyle='rgba(235,255,252,.7)';x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.arc(420+hash(i+1)*460,1070-ph*160,4+hash(i+3)*10,0,6.28);x.fill();x.stroke()}x.restore()}x.restore();
+  x.save();x.translate(270,1650);x.rotate(Math.sin(lt*2.4)*.035);x.translate(-270,-1650);fig(IMG.boyQ,270-zi*60,1650+bob*.2,480,lt+.4,{});x.restore();
+  if(lt<T(16))qmarks(lt,[[560,640,.2],[700,520,-.25],[470,470,.1]]);
+  slam('ये पानी क्यों उछला?',540,260,92,lt+.2,'#fff',-.03,'#0f3a38');
+  if(lt>T(13)-.1&&lt<T(17)-.1){chip('जवाब: नन्हे बुलबुले 🫧',700,800,54,(lt-T(13)+.1)/.3,'#FFD43B','#111',-.03)}
+  if(lt>T(16)-.1&&lt<T(17)){hourglass(830,560,1.1,lt-T(16)+.1);tape('कहीं जाइएगा नहीं!',700,820,60,cl((lt-T(16)+.1)/.3),{fill:'#fff',seed:23,rot:.03})}
+  // split panels: 1 कहानी (left) + 2 विज्ञान (right)
+  const pl=lt-T(17)+.15,pr=lt-T(18)+.15;
+  if(pl>0){const e=eio(cl(pl/.4));x.save();x.translate(-540*(1-e),0);x.fillStyle='#efe0bf';x.fillRect(0,0,540,H);x.strokeStyle='#8a5a2b';x.lineWidth=12;x.strokeRect(20,170,500,1160);
+    fig(IMG.gosai,270,1180,320,pl,{});numSticker('1',110,330,pl/.3);x.font=F(800,70);x.fillStyle='#5a3a22';x.textAlign='center';x.fillText('कहानी 📜',300,345);x.restore()}
+  if(pr>0){const e=eio(cl(pr/.4));x.save();x.translate(540*(1-e),0);x.fillStyle='#dff3ef';x.fillRect(540,0,540,H);x.strokeStyle=TEAL;x.lineWidth=12;x.strokeRect(560,170,500,1160);
+    bottle(810,900,1.0,.3,1,t);numSticker('2',650,330,pr/.3);x.font=F(800,70);x.fillStyle='#0f3a38';x.textAlign='center';x.fillText('विज्ञान 🔬',850,345);x.restore()}
+  if(lt>T(19)-.1)guessBox(lt-T(19)+.1,t)}
+
 function sepia(){x.fillStyle='#efe0bf';x.fillRect(0,0,W,H);x.strokeStyle='#8a5a2b';x.lineWidth=16;x.strokeRect(40,170,1000,1160);x.strokeStyle='#c9a227';x.lineWidth=5;x.strokeRect(64,194,952,1112);
   for(let i=0;i<30;i++){x.fillStyle=i%2?'#e8742a':'#c9a227';x.beginPath();x.arc(80+i*32,180,6,0,6.28);x.fill();x.beginPath();x.arc(80+i*32,1320,6,0,6.28);x.fill()}}
 function S6(lt,t){const T=k=>R(k)-R(20);sepia();
@@ -194,10 +223,11 @@ const SCN=[{at:0,f:S1},{at:P[3]-.1,f:S2,tr:'ripple',d:.4},{at:P[6]-.1,f:S3,tr:'f
   {at:P[20]-.1,f:S6,tr:'page',d:.5},{at:P[23]-.1,f:S7,tr:'flash',d:.35},{at:P[26]-.1,f:S8,tr:'ripple',d:.45},{at:P[29]-.1,f:S9,tr:'bubble',d:.5},{at:P[34]-.1,f:S10,tr:'ripple',d:.5}];
 function events(){
   ev(.02,'boom',.2);HC.forEach(c=>{ev(c,'clap',.5);ev(c+.12,'bubble',.6)});ev(.05,'tape');
-  ev(R(3)-.3,'splash',.3);ev(R(3)+.1,'scribble');ev(R(3),'tape');ev(R(5),'stamp',.5);
-  ev(R(6)-.2,'pop');ev(R(6),'tape');ev(R(6)+.05,'slap');ev(R(6)+.4,'slap');ev(R(6)+.6,'scribble');ev(R(7)-.1,'clap',.8);ev(R(7)+.1,'bubble',.7);ev(R(8),'scribble');ev(R(8)+.3,'slap');
+  ev(R(3)-.3,'splash',.4);ev(R(3),'tape');ev(R(3)+.2,'scribble');ev(R(4),'pop');ev(R(4)+.1,'scribble');ev(R(5),'boom',.5);ev(R(5)+.05,'bubble',.9);ev(R(5)+.05,'stamp',.4);
+  ev(R(6)-.2,'whoosh',.35);ev(R(6)+.45,'splash',.35);ev(R(6)+.5,'stamp',.55);ev(R(6)+1.05,'splash',.35);ev(R(6)+1.1,'stamp',.55);ev(R(7)-.1,'whoosh',.35);ev(R(7)+.35,'clap',.6);ev(R(7)+.45,'bubble',.9);ev(R(7),'tape');ev(R(8),'scribble');ev(R(8)+.3,'slap');ev(R(8)+.8,'whoosh',.3);
   ev(R(9)-.5,'bubble',.6);buildEv('kund',R(9)-.15,.95);ev(R(9)+.2,'pop');ev(R(10),'tape');
-  ev(R(11)-.4,'whoosh',.4);ev(R(11),'tape');[.4,.6,.8].forEach(d=>ev(R(11)+d,'pop'));ev(R(13),'slap');ev(R(16),'tape');ev(R(17),'pop');ev(R(18),'pop');ev(R(19),'scribble');
+  ev(R(11)-.4,'whoosh',.4);ev(R(11)-.2,'stamp',.45);[.5,.7,.9].forEach(d=>ev(R(11)+d,'pop'));ev(R(13),'slap');ev(R(16)-.1,'pop');ev(R(16)+.2,'flip');ev(R(16)+.1,'tape');
+  ev(R(17)-.15,'whoosh',.4);ev(R(17)+.1,'pop');ev(R(18)-.15,'whoosh',.4);ev(R(18)+.1,'pop');for(let i=0;i<12;i++)ev(R(19)+i*.16,'tick',.35);
   ev(R(20)-.4,'page');ev(R(20),'tape');ev(R(21)+.2,'slap');ev(R(21)+1.8,'clap',.8);ev(R(21)+2.15,'clap',.8);ev(R(21)+2.3,'bubble',.8);ev(R(22)+.1,'stamp',.4);
   ev(R(23)-.3,'flip');ev(R(23),'tape');ev(R(23)+.2,'riser',.5);ev(R(25)-.1,'boom',.6);ev(R(25),'slap');
   ev(R(26)-.4,'splash',.3);ev(R(26),'tape');ev(R(27),'wave',.35);ev(R(27)+.1,'slap');ev(R(28),'fizz',.4);ev(R(28)+.1,'slap');
