@@ -1,0 +1,46 @@
+# Dalahi Kund (Bokaro) — metadata (6 Dec 2026)
+Voice: Viraj – Intimidating and Suspenseful (K24eC7JpUgk8zMtQYrpV), eleven_v4, 1 take, 996 credits, prep_voice tempo 1.12, levellines.
+Recipe: "red-earth sal forest + visible sound ripples + soda fizz" — papercraft 3D diorama (dio engine) for hook / place reveal / outro, 2D paper explainers, ripple-iris + bubble-rise + page + flash transitions, sepia legend frame, night meteor, ground cut-away, soda-bottle inset. Music cfg 'dk' (bell lead, soft tabla, pond-water bed). New SFX: clap, bubble, fizz.
+Characters: boy visitor (clapping), woman visitor, Sant Dalahi Gosai (legend, original figure), geologist with magnifier.
+
+## YouTube
+**Title:** दलाही कुंड: ताली बजाओ, पानी उबलने लगे! 👏 झारखंड का राज़ #shorts
+
+**Description:**
+👇 आपका तुक्का — ताली से पानी क्यों उछलता है? कमेंट में लिखिए!
+सब्सक्राइब करें: https://www.youtube.com/@BhooleKisse?sub_confirmation=1
+
+झारखंड के बोकारो ज़िले (जरीडीह प्रखंड) का दलाही कुंड — यहाँ ताली बजाने पर पानी कुछ ख़ास जगहों पर उबलने जैसा उछलने लगता है, जबकि पानी गरम नहीं होता और उसका रंग भी नहीं बदलता।
+कहते हैं, शिवभक्त दलाही गोसाईं ने यहाँ ताली बजाई और पानी उठ खड़ा हुआ; एक और कहानी कहती है कि ये गड्ढा उल्कापिंड से बना। (ये लोक-कथाएँ हैं।)
+विज्ञान का अंदाज़ा: ज़मीन के नीचे से आने वाले पानी में घुली गैस, ताली की धमक से बुलबुले बनकर निकलती है — पर ये अभी साबित नहीं हुआ।
+मकर संक्रांति पर यहाँ हर साल हज़ारों लोग आते हैं।
+वीडियो के दृश्य कागज़-शैली में बनाए गए सांकेतिक चित्र हैं।
+
+Sources: Outlook Traveller (1 Oct 2023) "This mysterious pond in Bokaro reacts to the sound of clapping"; Savaari blog "Dalahi Kund – the clapping pond of India"; Bokaro district website (bokaro.nic.in, places of interest).
+
+#भूलेकिस्से #BhooleKisse #दलाहीकुंड #बोकारो #झारखंड #रहस्य
+
+**Tags:** dalahi kund, दलाही कुंड, dalahi kund bokaro, clapping pond, ताली से उबलता पानी, bokaro jharkhand, jharkhand rahasya, dalahi gosai, mysterious pond india, makar sankranti mela bokaro, bhoole kisse, भूले किस्से, hindi shorts, rahasya
+**Category:** 27 Education · Made for kids: No · Language: hi · Altered/synthetic: Yes (AI voice)
+**Pinned comment:** आपका तुक्का क्या है — गैस, आवाज़ या चमत्कार? 👇
+**Related video (Studio):** next upload in the chain (set after it exists).
+
+## Instagram
+दलाही कुंड, बोकारो — ताली बजाओ और पानी उबलने लगे! 👏 कहानी भी, विज्ञान भी। आपका तुक्का कमेंट में 👇 
+#दलाहीकुंड #Bokaro #Jharkhand #mystery #भूलेकिस्से #BhooleKisse #reels
+
+## Asset licence check
+| asset | source | licence | OK |
+|---|---|---|---|
+| all visuals (diorama, characters, maps, explainers) | drawn in code (canvas + Three.js) | own | OK |
+| Three.js | npm three@0.170.0 | MIT | OK |
+| font Baloo 2 | Fontsource | OFL | OK |
+| voice | ElevenLabs paid plan (Viraj) | commercial | OK |
+| music + SFX | synthesized locally (audio_dk.py) | own | OK |
+| logo | channel's own | own | OK |
+YouTube policy check: OK — legends as "कहते हैं", theory labelled "अभी साबित नहीं", mid line asks only for a comment, end line announces the next video + subscribe (no fake promise, no named topic), story-specific comment word "जय दलाही गोसाईं", outro with the story's own characters.
+
+## QA (final file videos/2026-12-06_dalahi_FINAL.mp4)
+1080x1920, 30 fps, 59.9 s (voice 59.0 + 0.9), 17.7 MB. Integrated -14.4 LUFS, true peak -1.5 dB; voice -15.2 / ducked music -35.5 (20.3 LU under) / SFX -28.3 LUFS; >6 kHz mean -34.8 dB; no silence >1.2 s; per-line voice spread 1.5 LU (question line -2 LU on purpose); caption onset mean 0.058 s (max 0.21). Waveform + spectrogram: no clipping/dropouts.
+Big-frame review (1 fps, 432x768, all 6 sheets) + 2 fps re-check of 33–41 s after fixes. Fixed before final: clap hands looked like brown blobs (redrawn with fingers/thumb, moved onto the boy's raised hands), boy cut off at frame edge in hook (moved in), big empty floor in hook/outro (paper grass + stones foreground), sound chips/tick outside safe zone, "?" marks colliding with 1/2 stickers, meteor crater tiny at left edge (centred, bigger), "ज़मीन के नीचे का पानी" chip below the YouTube UI line (moved up).
+Known/accepted: length 59.9 s (Viraj reads slower than Vikas; target was 45–50 s); question screen 15–22 s changes only every ~1.5 s.
