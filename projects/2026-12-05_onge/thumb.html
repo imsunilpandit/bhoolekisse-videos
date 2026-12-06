@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BL;src:url(baloo800.woff2);font-weight:800}@font-face{font-family:BL;src:url(baloo800l.woff2);font-weight:800;unicode-range:U+0000-00FF}
+@font-face{font-family:YT;src:url(yatra.woff2)}body{margin:0}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1080,H=1920;
+function load(u){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=u})}
+function txt(s,y,col,max=150,font='BL',w=800){let sz=max;x.font=`${w} ${sz}px ${font}`;while(x.measureText(s).width>980){sz-=6;x.font=`${w} ${sz}px ${font}`}
+ x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.fillStyle='#000';x.fillText(s,548,y+12);x.strokeStyle='#111';x.lineWidth=sz*.17;x.strokeText(s,540,y);x.fillStyle=col;x.fillText(s,540,y);return sz}
+window.make=async(src,variant)=>{await document.fonts.load('800 100px BL','अ');const im=await load(src);
+ x.filter='contrast(1.12) saturate(1.2)';const z=1.08;x.drawImage(im,(W-W*z)/2,(H-H*z)/2,W*z,H*z);x.filter='none';
+ const g=x.createLinearGradient(0,250,0,1000);g.addColorStop(0,'rgba(10,6,20,.0)');g.addColorStop(.3,'rgba(10,6,20,.62)');g.addColorStop(1,'rgba(10,6,20,0)');x.fillStyle=g;x.fillRect(0,250,W,750);
+ const v=x.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,H*.8);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.45)');x.fillStyle=v;x.fillRect(0,0,W,H);
+ // tag
+ x.font='800 54px BL';const tg='2004 सुनामी';const tw=x.measureText(tg).width+70;x.fillStyle='#e62117';x.beginPath();x.roundRect(540-tw/2,330,tw,90,45);x.fill();x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(tg,540,378);
+ txt('लहर से पहले ही',560,'#ffffff',140);txt('96 लोग बचे!',760,'#FFD43B',190);
+ const l=await load('logo.png');x.drawImage(l,64,1500,96,96);x.font='800 46px BL';x.textAlign='left';x.fillStyle='#fff';x.shadowColor='#000';x.shadowBlur=10;x.fillText('भूले किस्से',176,1550);x.shadowBlur=0;
+ return c.toDataURL('image/jpeg',0.9)}
+window.ready=true;
+</script></body></html>
