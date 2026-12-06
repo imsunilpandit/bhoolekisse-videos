@@ -23,9 +23,9 @@ function person(o={}){const [c,g]=mk(420,640);const sk=o.skin||'#d9a074',gold='#
   // arms
   const armL=o.armL||'down',armR=o.armR||'up';
   if(armL==='down')paper(g,gg=>{gg.beginPath();rrG(gg,92,288,40,136,20)},o.sleeve||sk,{rim:5});
-  else paper(g,gg=>{gg.beginPath();gg.moveTo(158,290);gg.quadraticCurveTo(80,260,90,190);gg.lineTo(114,188);gg.quadraticCurveTo(112,240,162,262);gg.closePath()},o.sleeve||sk,{rim:5});
+  else if(armL!=='none')paper(g,gg=>{gg.beginPath();gg.moveTo(158,290);gg.quadraticCurveTo(80,260,90,190);gg.lineTo(114,188);gg.quadraticCurveTo(112,240,162,262);gg.closePath()},o.sleeve||sk,{rim:5});
   if(armR==='up')paper(g,gg=>{gg.beginPath();gg.moveTo(262,290);gg.quadraticCurveTo(340,260,330,190);gg.lineTo(306,188);gg.quadraticCurveTo(308,240,258,262);gg.closePath()},o.sleeve||sk,{rim:5});
-  else paper(g,gg=>{gg.beginPath();rrG(gg,288,288,40,136,20)},o.sleeve||sk,{rim:5});
+  else if(armR!=='none')paper(g,gg=>{gg.beginPath();rrG(gg,288,288,40,136,20)},o.sleeve||sk,{rim:5});
   if(o.itemL)o.itemL(g,armL==='down'?112:100,armL==='down'?430:186);
   if(o.itemR)o.itemR(g,armR==='up'?318:308,armR==='up'?186:430);
   // side heads (Brahma)
