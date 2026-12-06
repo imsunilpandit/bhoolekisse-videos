@@ -203,13 +203,14 @@ function overlays(t){
 }
 function subOutro(t){if(t<43.0)return;const a=sm(43.0,43.35,t);const done=t>44.15;const k=back(sm(43.0,43.45,t));
  X.save();X.globalAlpha=a;X.translate(480,930);X.scale(.8+.2*k,.8+.2*k);const tap=Math.exp(-Math.pow((t-44.1)/.07,2));X.scale(1-.06*tap,1-.06*tap);
- X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;X.fillStyle=done?'#3a3a3a':'#e62117';rr(X,-300,-62,600,124,62);X.fill();X.shadowBlur=0;
+ X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;const IG=location.search.includes('ig');X.fillStyle=done?'#3a3a3a':(IG?'#1d8cf8':'#e62117');rr(X,-300,-62,600,124,62);X.fill();X.shadowBlur=0;
  if(logo.complete){X.save();X.beginPath();X.arc(-232,0,46,0,7);X.clip();X.drawImage(logo,-278,-46,92,92);X.restore()}
- X.fillStyle='#fff';X.font='800 54px NS';X.textAlign='center';X.textBaseline='middle';X.fillText(done?'✓ सब्सक्राइब्ड':'सब्सक्राइब',30,4);
+ X.fillStyle='#fff';X.font='800 54px NS';X.textAlign='center';X.textBaseline='middle';X.fillText(IG?(done?'✓ फॉलोइंग':'➕ फॉलो करें'):(done?'✓ सब्सक्राइब्ड':'सब्सक्राइब'),30,4);if(IG){X.restore();return subHand(t,a)}
  // bell
  const bw=done?Math.sin((t-44.2)*28)*Math.exp(-(t-44.2)*3)*.5:0;X.save();X.translate(360,0);X.rotate(bw);X.font='64px sans-serif';X.fillText('🔔',0,4);X.restore();
  X.restore();
- // hand
+ subHand(t,a)}
+function subHand(t,a){const tap=Math.exp(-Math.pow((t-44.1)/.07,2));
  if(t<44.6){const hp=sm(43.4,44.05,t);const hx=lerp(700,560,hp),hy=lerp(1150,975,hp)+(t>44.05?8*tap:0);X.save();X.globalAlpha=a*(1-sm(44.4,44.6,t));X.font='110px sans-serif';X.textAlign='center';X.textBaseline='middle';X.fillText('👆',hx,hy);X.restore()}
  if(tap>.05){X.save();X.globalAlpha=tap;X.strokeStyle='#fff';X.lineWidth=5;X.beginPath();X.arc(560,935,40+(1-tap)*60,0,7);X.stroke();X.restore()}
  // arrow to YouTube's real button (bottom-left)

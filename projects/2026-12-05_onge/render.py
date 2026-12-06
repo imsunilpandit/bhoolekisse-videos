@@ -7,7 +7,7 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',PORT),h);threading.Thread(targe
 with sync_playwright() as p:
   b=p.chromium.launch(args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"])
   pg=b.new_page(viewport={"width":1080,"height":1920});pg.on("pageerror",lambda e:print("ERR",e));pg.on("console",lambda m:print("LOG",m.text) if m.type in("error","warning") and 'deprecated' not in m.text else None)
-  pg.goto(f"http://127.0.0.1:{PORT}/scene.html");pg.wait_for_function("window.ready!==undefined");pg.evaluate("window.ready")
+  pg.goto(f"http://127.0.0.1:{PORT}/scene.html"+os.environ.get("Q",""));pg.wait_for_function("window.ready!==undefined");pg.evaluate("window.ready")
   grab="async t=>{await render(t);return document.getElementById('c').toDataURL('image/jpeg',0.92)}"
   if sys.argv[1]=="stills":
     SD=root/os.environ.get('SD','stills');SD.mkdir(exist_ok=True)
