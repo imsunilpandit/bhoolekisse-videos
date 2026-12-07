@@ -232,3 +232,6 @@ Next free YouTube slot: 15 Dec ~12:35 IST (13 Dec 19:45 IST still reserved for p
 ## 2026-12-06 — 10 videos approved by user (Viraj voice, strong hooks + CTA v3) — BLOCKED
 Scripts (~95–108 body words, teaser chain in upload order): projects/daily/2026-12-06/v10/01_srirangam … 10_dugong. Planned slots: 15 Dec 12:3x Srirangam · 15 Dec 19:4x Yeti · 16 Dec Khichan / Blind fish · 17 Dec Bijli Mahadev / Rail ballast · 18 Dec Hanuman Dhara / Frog · 19 Dec Chidambaram / Dugong (Geminids + Vivah Panchami dropped: all slots up to 14 Dec are full).
 All 10 voice generations FAILED on 6 Dec ~11:35 UTC: ElevenLabs "Your subscription has a failed or incomplete payment" (account status past_due). No credits charged (character_count still 57,299). Do not retry until the user has paid the invoice; then generate each once.
+
+## 2026-12-07 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-07_scripts.md: VVIP Bodhi tree Salamatpur · Bhakra-Nangal free train · Mangalajodi poachers→protectors · Kongthong whistling village · Kharmas (donkeys in Surya's chariot + perihelion). Estimates 1,047 + 1,059 + 1,022 + 1,005 + 995 = 5,128. ElevenLabs still past_due (credits left 63,752). Waiting for user OK.
