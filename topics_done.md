@@ -235,3 +235,6 @@ All 10 voice generations FAILED on 6 Dec ~11:35 UTC: ElevenLabs "Your subscripti
 
 ## 2026-12-07 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-07_scripts.md: VVIP Bodhi tree Salamatpur · Bhakra-Nangal free train · Mangalajodi poachers→protectors · Kongthong whistling village · Kharmas (donkeys in Surya's chariot + perihelion). Estimates 1,047 + 1,059 + 1,022 + 1,005 + 995 = 5,128. ElevenLabs still past_due (credits left 63,752). Waiting for user OK.
+
+## 2026-12-08 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-08_scripts.md: Sumatran orangutans in Odisha · Gita Jayanti "18" (akshauhini digit sum) · Ratneshwar Mahadev 9° lean · Wootz steel / Damascus nanotubes · Saanp-seedhi = Gyan Chaupar. Estimates 1,085 + 1,104 + 989 + 1,098 + 1,046 = 5,322. ElevenLabs still past_due (credits left 63,752). Waiting for user OK.
