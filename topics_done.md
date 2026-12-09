@@ -238,3 +238,6 @@ projects/daily/2026-12-07_scripts.md: VVIP Bodhi tree Salamatpur · Bhakra-Nanga
 
 ## 2026-12-08 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-08_scripts.md: Sumatran orangutans in Odisha · Gita Jayanti "18" (akshauhini digit sum) · Ratneshwar Mahadev 9° lean · Wootz steel / Damascus nanotubes · Saanp-seedhi = Gyan Chaupar. Estimates 1,085 + 1,104 + 989 + 1,098 + 1,046 = 5,322. ElevenLabs still past_due (credits left 63,752). Waiting for user OK.
+
+## 2026-12-09 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-09_scripts.md: Dhanu Jatra Kansa raj (24 Dec–3 Jan) · Tiger U93563 ~1,000 km to Debrigarh · Jwalamukhi 9 flames (natural gas) · Kuldhara "overnight" myth vs records · Kashmir kangri (Chillai Kalan). Estimates 1,056 + 1,032 + 1,015 + 1,022 + 1,022 = 5,147. ElevenLabs still past_due (credits left 63,752). Analytics: Krishna Butter Ball 509 views/7 d; retention cliff 45%→21% at the old mid-CTA "पहली बार आए हैं…" → hint before CTA, CTA ≤ ~10 words. Waiting for user OK.
