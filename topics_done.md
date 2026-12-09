@@ -255,3 +255,10 @@ projects/daily/2026-12-09_scripts.md: Dhanu Jatra Kansa raj (24 Dec–3 Jan) · 
 Total 3,689 credits; ElevenLabs left 181,063 (184,752 limit). All: private+publishAt, cat 27, not for kids, hi, containsSyntheticMedia=true. QA: −14.4…−14.5 LUFS, TP ≤ −1.2, music ~−36…−38 LUFS, line spread ≤1.1 LU, 0 silences.
 Instagram: NOT scheduled — Buffer upload_asset failed ("connector requires additional permissions"); IG files ready in videos/*_IG.mp4.
 Next free YouTube slots: 17 Dec 07:xx / 14:xx.
+
+## 2026-12-09 — v2 REDRAW (user: "kids jaisa lagta hai, 18+ audience; Hanuman ji shastra jaise; SFX funny") — user approved Lete Hanuman v2 style, then all 5
+New look: real.js (adult 7.8-head painted characters with joint rig, smooth easing, idle breathing/blink; Hanuman ji vanar mukh + mukut + gada + sindoori; murti = sindoor reclining form), cine.js (clean captions, film grade, letterbox, no bounce/emoji/confetti/cursor), audio_cine.py (tanpura drone, low strings, sparse drum, cinematic SFX; cartoon SFX removed). No new ElevenLabs credits (same voices).
+Old v1 uploads (h3yZ41Fk3UY, 1l1Q77VMYmE, CFRMaIGDCb0, 9CljDKuV_JU, XV06cw1MhiI) = private, schedule removed — user can delete them in Studio.
+v2 files: videos/2026-12-09_<slug>_v2_FINAL.mp4 (+ _v2_IG.mp4).
+YouTube v2 upload: THROTTLED by Zapier/YouTube cap on 9 Dec — NOT uploaded yet. Planned slots: Lete Hanuman 15 Dec 07:07Z · Birds 15 Dec 14:13Z · Nishkalank 16 Dec 07:09Z · Bhimkund 16 Dec 14:15Z · Dhanushkodi 23 Dec 07:11Z.
+Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e033f734fbcf83, 6b19574179afa38de30c668f, 6b19574240f0388af84247e1, 6b19574340f0388af842481d, 6b195743dbd5153a0d940153.
