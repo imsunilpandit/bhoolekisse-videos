@@ -262,3 +262,18 @@ Old v1 uploads (h3yZ41Fk3UY, 1l1Q77VMYmE, CFRMaIGDCb0, 9CljDKuV_JU, XV06cw1MhiI)
 v2 files: videos/2026-12-09_<slug>_v2_FINAL.mp4 (+ _v2_IG.mp4).
 YouTube v2 upload: THROTTLED by Zapier/YouTube cap on 9 Dec — NOT uploaded yet. Planned slots: Lete Hanuman 15 Dec 07:07Z · Birds 15 Dec 14:13Z · Nishkalank 16 Dec 07:09Z · Bhimkund 16 Dec 14:15Z · Dhanushkodi 23 Dec 07:11Z.
 Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e033f734fbcf83, 6b19574179afa38de30c668f, 6b19574240f0388af84247e1, 6b19574340f0388af842481d, 6b195743dbd5153a0d940153.
+
+## 2026-12-10 batch (10 cinematic Shorts, Viraj voice, 6,371 credits total, each <1000)
+| id | topic | look | YT slot (UTC) | YT id | IG |
+|---|---|---|---|---|---|
+| km | खरमास, सूर्य रथ में गधे | dawn gold, zodiac wheel | 2026-12-17 07:17 | pending (throttled 9 Dec) | 6b19799072e5db6bb910c996 |
+| bm | बिजली महादेव, कुल्लू | storm violet, lightning | 2026-12-17 14:19 | pending | 6b19799172e5db6bb910c9cb |
+| kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | pending | pending (Buffer 10-post limit) |
+| rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | pending | pending |
+| kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | pending | pending |
+| wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | pending | pending |
+| gj | गीता जयंती, 18 का रहस्य | Kurukshetra dust gold | 2026-12-20 07:09 | pending | pending |
+| kn | कोणार्क पहिया घड़ी | sandstone sunset, sundial | 2026-12-20 14:11 | pending | pending |
+| ck | चिल्लई कलां काँगड़ी | snow night, thermal view | 2026-12-21 07:15 | pending | pending |
+| jw | ज्वालामुखी मंदिर | sanctum red, gas cut-away | 2026-12-21 14:21 | pending | pending |
+YouTube retries: send_later 11 Dec 14:07Z (km bm kt rt kc), 12 Dec 14:09Z (wz gj kn ck jw). IG pending list: projects/daily/2026-12-09/ig_pending.md
