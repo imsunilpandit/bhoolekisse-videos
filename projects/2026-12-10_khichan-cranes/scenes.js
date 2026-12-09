@@ -1,0 +1,25 @@
+// Khichan cranes — mature cinematic. PALETTE: desert dawn apricot + sand + pale sky blue-grey. Signature: animated migration map (Mongolia → over Himalaya → Khichan) and thousands of cranes landing at the feeding ground.
+useStyle('cine',()=>{grade(1,'rgba(240,170,90,.10)');bars(1)});const R=k=>P[k];const RAAZ=P[16],OUTRO=P[21];
+KEYW=['बीस','हज़ार','मंगोलिया','हिमालय','दाना','खीचन','कुरजां','पचास','सैकड़ों','क्यों','दाने','साइबेरिया-मंगोलिया','गरमाहट,','सुरक्षा'];
+const OLD=person({skin:'#8a5a3a',top:'kurta',topCol:'#f0ece4',bottom:'dhoti',botCol:'#f0ece4',crown:turban('#d8401c'),mous:'#e8e4dc',beard:'#d8d4cc'});
+const WOM=person({female:1,skin:'#9a6a46',top:'blouse',topCol:'#2a6a5a',bottom:'saree',botCol:'#c8401c',border:'#e0b020',pallu:'#d8501c',hair:RH.bun('#120e0c'),bangle:'#f0ece4',bindi:1});
+const LV={};
+function setup(){LV.o=LIVE(OLD,(lt,t)=>{const s=(t*.9)%1;return idle({rsh:lerp(.4,1.3,ss(s<.5?s*2:2-s*2)),rel:-.4,lsh:.5,lel:-1.4},t,1,.7)});LV.w=LIVE(WOM,(lt,t)=>{const s=(t*.8+.4)%1;return idle({lsh:lerp(.4,1.2,ss(s<.5?s*2:2-s*2)),lel:-.3,rsh:.5,rel:-1.4},t,2,.7)})}
+function desert(t,o={}){skyV(['#8a9aa8','#d8b8a0','#f0c890']);glowAt(760,900,360,'rgba(255,220,160,.7)');dunes(1100,t,['#d8a868','#c89458','#b07c44']);
+  for(let i=0;i<3;i++)hut(140+i*150,1150,.55,'#c8a070','#6a5030');x.fillStyle='#e8d8b0';x.fillRect(280,1330,520,90);x.strokeStyle='rgba(120,90,50,.5)';x.strokeRect(280,1330,520,90);if(o.figs)o.figs()}
+function flock(t,n,land,seed=0){for(let i=0;i<n;i++){const gx=120+hash(i+seed)*840,gy=1360+hash(i+seed*2)*360;if(land>=1||hash(i+7)<land*.8){crane(gx,gy,.32+hash(i)*.12,t,i,hash(i+3)>.5?1:-1)}else{const p=cl(land*1.4-hash(i+7)*.6);craneFly(lerp(gx+500*(hash(i)-.3),gx,p),lerp(300+hash(i+5)*300,gy-60,p),.5,t,i)}}}
+function S1(lt,t){const T2=R(2);if(lt<T2){kb(lt,T2,1.15,1.0,540,1300,540,1250,()=>{desert(t,{});flock(t,60,ss(lt/4.5))});tape(lt<R(1)?'रेगिस्तान का एक गाँव':'20,000 पक्षी!',540,250,72,cl(lt/.3))}
+  else if(lt<R(4)){const l=lt-T2;x.fillStyle='#0e1a24';x.fillRect(0,0,W,H);x.fillStyle='#4a5a48';x.beginPath();x.moveTo(0,300);x.bezierCurveTo(400,260,800,340,1080,300);x.lineTo(1080,1500);x.bezierCurveTo(700,1560,300,1480,0,1520);x.closePath();x.fill();
+    x.fillStyle='#e8ecf0';for(let i=0;i<7;i++){const px=200+i*110,py=760+Math.sin(i)*30;x.beginPath();x.moveTo(px-60,py+40);x.lineTo(px,py-40);x.lineTo(px+60,py+40);x.closePath();x.fill()}lab('हिमालय',540,880,40,1);lab('मंगोलिया',540,420,44,1);lab('खीचन',420,1360,44,(l-.5)/.4,'#FFB547');
+    const p=ss(l/2.6);x.save();x.strokeStyle='rgba(255,181,71,.9)';x.lineWidth=5;x.setLineDash([16,10]);x.beginPath();x.moveTo(600,480);x.quadraticCurveTo(700,900,440,1320);x.stroke();x.restore();const bx=lerp(600,440,p),by=lerp(480,1320,p);craneFly(bx,by,.9,t);tape('हिमालय पार करके',540,250,66,cl(l/.3))}
+  else{const l=lt-R(4);desert(t,{figs:()=>{putLive(LV.o,l,t,380,1420,560,1);putLive(LV.w,l,t,700,1420,520,1)}});flock(t,30,1,5);tape('रोज़ दाना',540,250,72,cl(l/.3))}}
+function S2(lt,t){kb(lt,4,1.0,1.12,540,1300,560,1350,()=>{desert(t,{});flock(t,80,1,9)});tape('खीचन • राजस्थान',540,250,66,cl(lt/.3));if(lt>R(7)-R(6))lab('कुरजां (डेमोइसेल क्रेन)',540,420,44,(lt-(R(7)-R(6)))/.4)}
+function S3(lt,t){const T10=R(10)-R(8);desert(t,{figs:()=>putLive(LV.o,lt,t,400,1420,580,1)});
+  if(lt<T10){flock(t,4,1,3);lab('~1970 के दशक',540,420,44,(lt-.3)/.4)}else{flock(t,40,ss((lt-T10)/1.6),11);lab('अगले साल: सैकड़ों',540,420,44,(lt-T10)/.4,'#FFB547')}tape('थोड़ा सा दाना…',540,250,66,cl(lt/.3))}
+function S4(lt,t){kb(lt,R(16)-R(12),1.0,1.15,540,1300,540,1350,()=>{desert(t,{});flock(t,50,1,13)});tape('इतनी दूर, यहीं क्यों?',540,250,64,cl(lt/.3));if(lt>R(14)-R(12))lab('जवाब: एक दाने में…',540,420,46,(lt-(R(14)-R(12)))/.4)}
+function S5(lt,t){const T17=R(17)-R(16),T19=R(19)-R(16);if(lt<T17){skyV(['#a8b8c8','#e8eef4']);snowFall(t,140,.9);x.fillStyle='#7a8690';x.fillRect(0,1200,W,800);for(let i=0;i<5;i++)craneFly(200+i*170+t*40%200,600+i*60,.6,t,i);tape('साइबेरिया-मंगोलिया जम जाता है',540,250,54,cl(lt/.3))}
+  else{desert(t,{figs:()=>{putLive(LV.o,lt,t,380,1420,560,1);putLive(LV.w,lt,t,700,1420,520,1)}});flock(t,70,1,17);glowAt(760,900,400,'rgba(255,220,160,.35)');
+    if(lt<T19){lab('गरमाहट',260,560,40,(lt-T17)/.4,'#FFB547');lab('तालाब',540,520,40,(lt-T17-.4)/.4,'#bfe6ea');lab('रोज़ का खाना',820,560,40,(lt-T17-.8)/.4)}else lab('जहाँ सुरक्षा, वहीं लौटते हैं',540,420,44,(lt-T19)/.4,'#FFE2B0');tape('यहाँ क्या मिलता है?',540,250,64,cl(lt/.3))}}
+function OUT(lt,t){outroCine(lt,t,l=>{desert(t,{});flock(t,60,1,21)},{t1:'देखा है?',cmt:'कुरजां',c:.7,s:2.6})}
+const SCN=[{at:0,f:S1},{at:R(6),f:S2,tr:'dip',d:.6},{at:R(8),f:S3,tr:'dip',d:.6},{at:R(12),f:S4,tr:'fade',d:.5},{at:R(16),f:S5,tr:'dip',d:.6},{at:R(21),f:OUT,tr:'fade',d:.5}];
+function events(){ev(0,'wind',.5);ev(0,'drone',.4);ev(R(1),'hit',.6);ev(R(2)-.3,'whoosh',.5);ev(R(2),'wind',.5);ev(R(4)-.2,'whoosh',.4);ev(R(6)-.3,'whoosh',.4);ev(R(6),'bell',.4);ev(R(8)-.3,'whoosh',.4);ev(R(10),'hit',.45);ev(R(12),'wind',.3);ev(R(14),'riser',.7);ev(R(15),'hit',.55);ev(R(16)-.3,'whoosh',.4);ev(R(16),'wind',.6);ev(R(17),'hit',.4);outroCineEv(R(21),{c:.7,s:2.6})}

@@ -1,0 +1,10 @@
+== rt
+39.733333
+    I:         -14.3 LUFS
+    Peak:       -1.6 dBFS
+    I:         -35.6 LUFS
+mean_volume: -37.9 dB
+silences 0
+line LUFS [-15.6, -14.4, -15.2, -14.8, -15.2, -15.3, -15.0, -15.2, -15.1] spread(excl question) 1.2
+caption onset mean|off| 0.050 max 0.274
+FIN

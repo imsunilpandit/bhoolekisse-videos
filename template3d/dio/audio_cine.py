@@ -5,7 +5,7 @@ from scipy.signal import lfilter,butter,sosfilt
 SR=44100;E=json.load(open('events.json'));T=E['T'];DUR=T['end']
 V=sys.argv[1] if len(sys.argv)>1 else 'x'
 CFG={'lh':dict(root=50,seed=7,mode='devotional'),'nk':dict(root=48,seed=11,mode='devotional'),'bk':dict(root=45,seed=13,mode='mystery'),
-     'dh':dict(root=43,seed=17,mode='tragic'),'bd':dict(root=47,seed=19,mode='science')}.get(V,dict(root=48,seed=5,mode='mystery'))
+     'dh':dict(root=43,seed=17,mode='tragic'),'bd':dict(root=47,seed=19,mode='science'),'km':dict(root=50,seed=23,mode='devotional'),'bm':dict(root=44,seed=29,mode='mystery'),'kt':dict(root=52,seed=31,mode='devotional'),'rt':dict(root=46,seed=37,mode='mystery'),'kc':dict(root=49,seed=41,mode='devotional'),'wz':dict(root=45,seed=43,mode='science'),'gj':dict(root=48,seed=47,mode='devotional'),'ck':dict(root=43,seed=53,mode='mystery'),'kn':dict(root=51,seed=59,mode='devotional'),'jw':dict(root=47,seed=61,mode='mystery')}.get(V,dict(root=48,seed=5,mode='mystery'))
 N=int(SR*DUR);rng=np.random.default_rng(CFG['seed']);tt=np.arange(N)/SR
 M=np.zeros((N,2));S=np.zeros((N,2))
 midi=lambda m:440*2**((m-69)/12)

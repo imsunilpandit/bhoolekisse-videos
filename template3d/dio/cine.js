@@ -2,7 +2,7 @@
 window.SMOOTH=1;
 const ss=v=>{v=cl(v);return v*v*(3-2*v)};
 STY.cine={cap(t){const c=capCur(t);if(!c)return;const size=60;x.save();x.font=F(800,size);const ws=c.tk.map(o=>x.measureText(o.w).width);const tot=ws.reduce((a,b)=>a+b,0)+18*(ws.length-1);let xx=540-tot/2;const per=c.dur/Math.max(1,ws.length);
-   const a=ss(c.lt/.18);x.globalAlpha=a;x.textBaseline='middle';x.textAlign='left';const y=1430+(1-a)*10;
+   const a=ss(c.lt/.18);x.globalAlpha=a;x.textBaseline='middle';x.textAlign='left';const y=(typeof CAPY!=="undefined"?CAPY:1430)+(1-a)*10;
    c.tk.forEach((o,i)=>{const act=c.lt>=i*per&&c.lt<(i+1)*per;x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=18;x.shadowOffsetY=3;x.fillStyle=act?'#FFB547':(o.k?'#FFD38A':'#FFFFFF');x.fillText(o.w,xx,y);xx+=ws[i]+18});x.restore()},
  head(text,cx,cy,size,p,o){if(p<=0)return;x.save();const a=ss(p*1.6);x.globalAlpha=a;x.font=F(800,size*.82);x.textAlign='center';x.textBaseline='middle';x.shadowColor='rgba(0,0,0,.8)';x.shadowBlur=20;x.fillStyle=o.fill||'#F6E7C8';x.fillText(text,cx,cy+(1-a)*14);
    x.shadowBlur=0;const tw=x.measureText(text).width;x.strokeStyle='rgba(255,181,71,.85)';x.lineWidth=3;const e=ss(p*1.3);x.beginPath();x.moveTo(cx-tw*.3*e,cy+size*.62);x.lineTo(cx+tw*.3*e,cy+size*.62);x.stroke();x.restore();return tw}};
