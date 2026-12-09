@@ -10,7 +10,7 @@ const amb=new THREE.HemisphereLight(0xffffff,0xd8c8b0,2.1);S.add(amb);
 const dir=new THREE.DirectionalLight(0xfff0dc,1.5);dir.position.set(-9,16,24);dir.castShadow=true;
 dir.shadow.mapSize.set(2048,2048);Object.assign(dir.shadow.camera,{left:-14,right:14,top:14,bottom:-14,near:1,far:80});dir.shadow.bias=-0.0008;dir.shadow.radius=4;
 S.add(dir);S.add(dir.target);
-const spring=t=>t<=0?0:1-Math.exp(-7*t)*Math.cos(11*t);
+const spring=t=>t<=0?0:(window.SMOOTH?(t>=1?1:1-Math.pow(1-t,3)):1-Math.exp(-7*t)*Math.cos(11*t));
 const cl=v=>Math.max(0,Math.min(1,v));
 function tex(img){const t=new THREE.Texture(img);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;t.needsUpdate=true;return t}
 const f=z=>(D0-z)/D0;
@@ -64,7 +64,7 @@ function addSet(name,cfg){if(cfg.groundBy===undefined)console.log('WARN FLOATING
         const g=tiled(G,cv2,o.w,zz,isRise?(o.cols||7):Math.max(1,(o.cols||7)-2-(i===n-1?3:0)));
         place(g,o.x,o.by-(ih-y1)*px,zz);g.userData.t0=(o.t0||0)+i*(o.step||.28);g.userData.mode=isRise?'rise':'drop';if(i===0&&o.flat)g.userData.flat=1;parts.push(g)}
       if(cfg.groundBy!==undefined&&o.snap!==false)snapTo(parts,GY,G);L[o.k]={band:1,parts,o};continue}
-    if(o.mode==='card'||o.mode==='spr'){const k=f(o.z),w=o.w/100*k,h=w*o.img.height/o.img.width,map=tex(o.img);
+    if(o.mode==='card'||o.mode==='spr'||o.mode==='live'){const k=f(o.z),w=o.w/100*k,h=w*o.img.height/o.img.width,map=o.mode==='live'?new THREE.CanvasTexture(o.img):tex(o.img);if(o.mode==='live'){map.colorSpace=THREE.SRGBColorSpace;o._map=map}
       const g=new THREE.Group(),m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshLambertMaterial({map,transparent:true,alphaTest:.4,side:THREE.DoubleSide}));
       m.position.y=o.mode==='spr'?0:h/2;m.castShadow=o.cast!==false;for(let k=1;k<=3;k++){const e=new THREE.Mesh(m.geometry,edgeMat(map,k));e.position.z=-.03*k;m.add(e)}m.customDepthMaterial=new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking,map,alphaTest:.4});g.add(m);g.userData={w,h,k,z:o.z};G.add(g);place(g,o.x,o.by,o.z);
       if(o.mode==='spr'){g.position.y+=0;}
@@ -80,7 +80,7 @@ function render(P){const lt=P.lt,sp=P.sp||1,fold=P.fold||0,over=P.over||{};
   for(const n in SETS)SETS[n].G.visible=(n===P.set);const st=SETS[P.set];
   let ord=0;const all=[];
   for(const k in st.L){if(k==='_slab')continue;const it=st.L[k],o=it.o;const gs=it.band?it.parts:[it.g];
-    gs.forEach((g,i)=>{const mode=it.band?g.userData.mode:(o.mode==='card'||o.mode==='spr'?(o.anim||'rise'):(o.anim||'rise'));const t0=it.band?g.userData.t0:(o.t0||0);
+    gs.forEach((g,i)=>{const mode=it.band?g.userData.mode:(o.anim||'rise');if(o.live&&o._map&&g.visible!==false){o.live(lt,P.t);o._map.needsUpdate=true}const t0=it.band?g.userData.t0:(o.t0||0);
       let l=(lt-t0*sp)/Math.max(sp,.6);if(over[k]&&over[k].l!==undefined)l=over[k].l;
       if(fold>0){g.visible=true;if(g.userData.tiled)animTiled(g,99,mode);g.position.copy(g.userData.base);g.scale.setScalar(1);const fo=(it.band?gs.length-i:0)+(o.fo||0);const p=cl(fold*1.4-fo*.06);g.rotation.set(-p*Math.PI/2,0,0)}
       else animLayer(g,l,mode);
