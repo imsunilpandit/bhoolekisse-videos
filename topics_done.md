@@ -242,3 +242,16 @@ projects/daily/2026-12-08_scripts.md: Sumatran orangutans in Odisha · Gita Jaya
 ## 2026-12-09 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-09_scripts.md: Dhanu Jatra Kansa raj (24 Dec–3 Jan) · Tiger U93563 ~1,000 km to Debrigarh · Jwalamukhi 9 flames (natural gas) · Kuldhara "overnight" myth vs records · Kashmir kangri (Chillai Kalan). Estimates 1,056 + 1,032 + 1,015 + 1,022 + 1,022 = 5,147. ElevenLabs still past_due (credits left 63,752). Analytics: Krishna Butter Ball 509 views/7 d; retention cliff 45%→21% at the old mid-CTA "पहली बार आए हैं…" → hint before CTA, CTA ≤ ~10 words. Waiting for user OK.
 - 2026-12-09 (v2, user rejected the first 9 Dec batch): analytics deep-dive (89% views from Shorts feed; winners = impossible number + deity/legend or real danger + "फिर भी क्यों नहीं"; hook relative retention 0.17–0.20; mid CTA cliff) → 5 new ~45 s scripts, no mid CTA: Nishkalank Mahadev · Dhanushkodi 1964 · birds on 25 kV wire · Lete Hanuman Prayagraj · Bhimkund. Estimates 741 + 699 + 722 + 784 + 743 = 3,689. projects/daily/2026-12-09_analytics_v2_scripts.md. Nothing generated (ElevenLabs past_due).
+
+## 2026-12-09 — v2 growth batch MADE + SCHEDULED (user OK: all 5, Viraj voice K24eC7JpUgk8zMtQYrpV, eleven_v4, 1 take each)
+3D papercraft diorama (Rann theme), own palette + own caption style + own signature edit per video, realistic-proportion code characters (hero()). No mid CTA; hook ≤2 s; one short end line. IG cut = ends before "और ऐसे… सब्सक्राइब".
+| Topic | Look / signature | Credits | YT id | Slot (UTC) |
+|---|---|---|---|---|
+| Lete Hanuman, Prayagraj | saffron-sunset + brick, cinema letterbox captions; cut-away earth cross-section | 784 | h3yZ41Fk3UY | 2026-12-15 07:07 |
+| 25 kV wire pigeons | lemon-saffron rail-yard, kinetic slam captions; X-ray current view | 722 | 1l1Q77VMYmE | 2026-12-15 14:13 |
+| Nishkalank Mahadev | peach-jade sea, paper-cutout word captions; tide rise/fall over temple + Pandav/Krishna legend | 741 | CFRMaIGDCb0 | 2026-12-16 07:09 |
+| Bhimkund | jade cave + amber torch, notebook-tape captions; dive depth meter + sonar | 743 | 9CljDKuV_JU | 2026-12-16 14:15 |
+| Dhanushkodi 1964 | sepia news style + letterbox; storm-surge wall + train | 699 | XV06cw1MhiI | 2026-12-23 07:11 (61st anniversary) |
+Total 3,689 credits; ElevenLabs left 181,063 (184,752 limit). All: private+publishAt, cat 27, not for kids, hi, containsSyntheticMedia=true. QA: −14.4…−14.5 LUFS, TP ≤ −1.2, music ~−36…−38 LUFS, line spread ≤1.1 LU, 0 silences.
+Instagram: NOT scheduled — Buffer upload_asset failed ("connector requires additional permissions"); IG files ready in videos/*_IG.mp4.
+Next free YouTube slots: 17 Dec 07:xx / 14:xx.
