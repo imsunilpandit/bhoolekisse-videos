@@ -309,3 +309,12 @@ Retention curves (Windsor audience retention, 4 videos): ALL show one big cliff 
 Takeaways: views more than doubled (+2,272, subs +5) driven by 12:3x nature/deity "impossible" videos. Best = Butter Ball (number + deity + "गिरता क्यों नहीं?"), then Hornbill, Root bridges (418 in 2 days, statement title "ये पुल उगाया गया है!"), Rann (statement "!"). Worst = well-known topics (Shani Shingnapur 3, Roopkund 16, Karni Mata 19) and 19:4x history. Retention: nobody near 80% viewed (23–49%); swipe proxy 39–69%, worse than the 29–30 Nov uploads (30–43%) — these were older 63–83 s builds that still had the mid-CTA. Slot: 12:3x won again (median 189 vs 90 public views; top 4 all 12:3x). Style: all papercraft/2.5D code art this week, so no style comparison; the cinematic real.js batch from 15 Dec will give one. Comments: 0 on all 15.
 Recommendations: (1) NO mid-video CTA at all (biggest single leak, 20–35 points lost at ~25 s); one short end line max, outro ≤2 s. (2) Length 40–45 s (~85–95 words), raaz by 20–25 s; test 2 videos at 30–35 s. (3) Topic mix: 50% nature/animal "impossible" wonders, 30% deity legend + impossible number, 20% real incident/danger; skip topics every Hindi channel already did. (4) Titles: impossible statement with "!" or contradiction "…फिर भी … क्यों नहीं?", number/deity first. (5) Strongest video always 12:3x. (6) Pin the two-choice comment by hand in Studio (API/Buffer cannot pin).
 Next topic ideas: कोलकाता का Great Banyan — तना 100 साल पहले कट गया, फिर भी पेड़ ज़िंदा क्यों? · सुंदरबन में लोग सिर के पीछे मुखौटा क्यों पहनते हैं? (बाघ से बचाव) · हज़ारों जुगनू एक साथ कैसे चमकते हैं? (पुरुषवाड़ी, महाराष्ट्र) · हाथी अपने बच्चों को दफ़नाते हैं! (उत्तर बंगाल, 2024 शोध) · 57 फ़ुट, एक ही पत्थर, 1000 साल — गोम्मटेश्वर बाहुबली कैसे खड़े हैं?
+## 2026-12-10 YouTube upload of the 5 v2 videos (private + scheduled, containsSyntheticMedia=true)
+| slug | YT id | publishAt (UTC) |
+|---|---|---|
+| lete-hanuman | P_edkUyndSc | 2026-12-15 07:07 |
+| birds25kv | g_-S5SrwnC8 | 2026-12-15 14:13 |
+| nishkalank | jxWYeCRnJMg | 2026-12-16 07:09 |
+| bhimkund | XIhwF4mYpvA | 2026-12-16 14:15 |
+| dhanushkodi | JY4_HKINE4s | 2026-12-23 07:11 |
+Note: these v2 files still use the old figure canvas (hands can clip, smaller characters). Old unscheduled private copies (h3yZ41Fk3UY, 1l1Q77VMYmE, CFRMaIGDCb0, 9CljDKuV_JU, XV06cw1MhiI) remain private, no schedule.
