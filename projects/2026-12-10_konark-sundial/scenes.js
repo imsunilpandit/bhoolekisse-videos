@@ -5,7 +5,7 @@ KEYW=['पहिया','समय','आठ','परछाई','घड़ी','�
 const GUIDE=person({skin:'#8a5a3a',top:'kurta',topCol:'#e8e0d0',bottom:'pants',botCol:'#4a4a50',hair:RH.short('#2a2420'),mous:'#2a2420',shawl:'#c8501e'});
 const TOUR=person({female:1,skin:'#c08860',top:'kurta',topCol:'#2a5a6a',bottom:'pants',botCol:'#d8d0c0',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),bindi:1});
 const LV={};
-function setup(){LV.g=LIVE(GUIDE,(lt,t)=>idle(smoothPose(POSE.stand,{rsh:1.1,rel:-.3},ss((lt-.5)/1)),t,1,.7));LV.t=LIVE(TOUR,(lt,t)=>idle({head:-.1,lsh:.15,rsh:.15},t,2,.7))}
+function setup(){LV.g=LIVE(GUIDE,(lt,t)=>idle(smoothPose(POSE.stand,{lsh:1.1,lel:-.3},ss((lt-.5)/1)),t,1,.7));LV.t=LIVE(TOUR,(lt,t)=>idle({head:-.1,lsh:.15,rsh:.15},t,2,.7))}
 function templeWall(t,o={}){skyV(['#5a4a5a','#d8906a','#f0c8a0']);glowAt(820,640,320,'rgba(255,230,180,.7)');
   x.fillStyle='#6a4a3a';x.fillRect(-100,500,W+200,1000);for(let r=0;r<10;r++)for(let q=0;q<8;q++){x.fillStyle=(r+q)%2?'#7a5a46':'#6a4a3a';x.fillRect(q*150-40+(r%2)*75,500+r*100,146,96)}
   for(let i=0;i<12;i++){x.fillStyle='rgba(40,24,16,.35)';x.fillRect(i*95,520,60,40)}x.fillStyle='#4a3428';x.fillRect(-100,1460,W+200,600);if(o.figs)o.figs()}
@@ -17,9 +17,8 @@ function S1(lt,t){const T2=R(2),T3=R(3);templeWall(t,{});const r=lerp(380,330,ss
 function S2(lt,t){skyV(['#4a4a6a','#d88a6a','#f4d0a8']);glowAt(760,700,360,'rgba(255,230,180,.7)');x.fillStyle='#a8a090';x.fillRect(-100,1350,W+200,700);const k=ss(lt/5);x.save();x.translate(540,1350);x.scale(1.05-.1*k,1.05-.1*k);
   x.fillStyle='#6a4a3a';x.beginPath();x.moveTo(-380,0);x.lineTo(-300,-260);x.lineTo(300,-260);x.lineTo(380,0);x.closePath();x.fill();for(let i=0;i<7;i++){x.fillStyle=shd('#7a5a46',-i*.03);x.beginPath();x.moveTo(-280+i*14,-260-i*70);x.lineTo(-250+i*20,-330-i*70);x.lineTo(250-i*20,-330-i*70);x.lineTo(280-i*14,-260-i*70);x.closePath();x.fill()}
   for(let i=0;i<6;i++)stoneWheel(-330+i*130,-40,48,0);x.restore();for(let i=0;i<3;i++)horse(150+i*90,1500,.45,'#9a7a5a',t,i,0);tape('कोणार्क सूर्य मंदिर',540,250,68,cl(lt/.3));if(lt>R(6)-R(5))lab('पत्थर का सूर्य-रथ',540,420,46,(lt-(R(6)-R(5)))/.4,'#FFB547')}
-function S3(lt,t){const T8=R(8)-R(7),T9=R(9)-R(7);skyV(['#2a1a3a','#a85a3a','#f0b060','#3a2410']);halo(540,560,220,t);putFig(figCanvas(SURYA,idle(POSE.bless,t,4,.6)),540,1000,640,1);
-  for(let i=0;i<7;i++)horse(80+i*140,1400,.62,i%2?'#f0ece4':'#e8e0d0',t,i,1);for(let i=0;i<4;i++)stoneWheel(170+i*250,1520,70,t*2);
-  if(lt<T8)lab('24 पहिए',540,1100,46,(lt-.3)/.4,'#FFB547');else lab('7 घोड़े',540,1100,46,(lt-T8)/.4,'#FFB547');tape('सूर्य देव का रथ',540,250,70,cl(lt/.3))}
+function S3(lt,t){const T8=R(8)-R(7),T9=R(9)-R(7);skyV(['#2a1a3a','#a85a3a','#f0b060','#3a2410']);{const bob=Math.sin(t*1.4)*6;suryaRath(880,1330+bob,.62,t,{n:7});halo(880,840+bob,140,t);putFig(figCanvas(SURYA,idle(POSE.bless,t,4,.6)),880,1315+bob,560,1)}
+  if(lt<T8)lab('24 पहिए',540,560,46,(lt-.3)/.4,'#FFB547');else lab('7 घोड़े',540,560,46,(lt-T8)/.4,'#FFB547');tape('सूर्य देव का रथ',540,250,70,cl(lt/.3))}
 function S4(lt,t){templeWall(t,{figs:()=>{putLive(LV.t,lt,t,860,1480,520,1)}});stoneWheel(420,1060,330,0,shadowAng(lt,.2));tape('पहिया घड़ी कैसे बना?',540,250,64,cl(lt/.3));if(lt>R(11)-R(10))lab('जवाब: सूरज की चाल में…',540,420,46,(lt-(R(11)-R(10)))/.4)}
 function S5(lt,t){const T14=R(14)-R(13),T15=R(15)-R(13),T16=R(16)-R(13);templeWall(t,{figs:()=>{putLive(LV.g,lt>T16-.6?lt-T16+.6:0,t,900,1480,540,1)}});const ang=shadowAng(lt+2,.32);stoneWheel(480,1040,360,0,lt>T15-.2?ang:null);
   if(lt<T15){for(let k=0;k<8;k++){const a0=-Math.PI/2+k/8*6.28;x.save();x.globalAlpha=.22*ss((lt-k*.12)/.4);x.fillStyle=k%2?'#FFB547':'#FFE2B0';x.beginPath();x.moveTo(480,1040);x.arc(480,1040,330,a0,a0+6.28/8);x.closePath();x.fill();x.restore()}lab(lt<T14?'8 हिस्से':'हर हिस्सा ≈ 3 घंटे',540,420,46,lt/.4,'#FFB547')}

@@ -1,7 +1,7 @@
 // ===== real.js — mature, realistic-proportion painted characters with a smooth joint rig (front view) =====
 // person(spec) -> {draw(g,pose)} ; figure canvas 520x1400, feet at y=1370. Head height 150 => ~7.8 heads tall (adult).
 // pose: {lsh,lel,rsh,rel (arm angles, 0 = hanging), lhip,rhip,lkn,rkn, lean, head, turn(-1..1), breath(0..1), blink(0..1), mouth(0..1)}
-const RFW=760,RFH=1900,RFOOT=1850;
+const RFW=1300,RFH=1900,RFOOT=1850;
 function hx2rgb(h){h=h.replace('#','');if(h.length==3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return [n>>16&255,n>>8&255,n&255]}
 function shd(h,a){const [r,g,b]=hx2rgb(h);const f=a<0?0:255,k=Math.abs(a);return 'rgb('+Math.round(r+(f-r)*k)+','+Math.round(g+(f-g)*k)+','+Math.round(b+(f-b)*k)+')'}
 function rgba(h,al){const [r,g,b]=hx2rgb(h);return 'rgba('+r+','+g+','+b+','+al+')'}
@@ -106,7 +106,7 @@ function person(sp){sp=Object.assign({skin:'#a8714a',build:1,top:'kurta',topCol:
   const sh=[[cx-shW*.9,shY+u*.08],[cx+shW*.9,shY+u*.08]],hp=[[cx-hiW*.55,hiY],[cx+hiW*.55,hiY]];
   const arm=(side)=>{const i=side<0?0:1,a=side<0?ps.lsh:ps.rsh,e=side<0?ps.lel:ps.rel,[sx,sy]=sh[i];const d1=dirv(a,side),ua=u*1.5,fa=u*1.36;const ex=sx+d1[0]*ua,ey=sy+d1[1]*ua;const d2=dirv(a+e,side);const wx=ex+d2[0]*fa,wy=ey+d2[1]*fa;return {sx,sy,ex,ey,wx,wy,d2}};
   const leg=(side)=>{const i=side<0?0:1,a=side<0?ps.lhip:ps.rhip,k=side<0?ps.lkn:ps.rkn,[hx,hy]=hp[i];const d1=dirv(a,side);const kx=hx+d1[0]*(knY-hiY),ky=hy+d1[1]*(knY-hiY);const d2=dirv(a-k,side);const ax=kx+d2[0]*(anY-knY),ay=ky+d2[1]*(anY-knY);return {hx,hy,kx,ky,ax,ay}};
-  const L=arm(-1),R=arm(1),LL=leg(-1),RL=leg(1);const sk=sp.skin,sleeve=sp.top==='kurta'?sp.topCol:(sp.top==='blouse'?sp.topCol:null);
+  const L=arm(-1),R=arm(1),LL=leg(-1),RL=leg(1);sp._hands=[[L.wx,L.wy],[R.wx,R.wy]];sp._elb=[[L.ex,L.ey],[R.ex,R.ey]];const sk=sp.skin,sleeve=sp.top==='kurta'?sp.topCol:(sp.top==='blouse'?sp.topCol:null);
   // tail (behind)
   if(sp.tail){g.save();g.lineCap='round';const tx=cx+hiW*.3,ty=hiY;g.beginPath();g.moveTo(tx,ty);g.bezierCurveTo(tx+u*1.9,ty+u*.4,tx+u*2.2,ty-u*2.6,tx+u*1.2,ty-u*3.6);g.quadraticCurveTo(tx+u*.7,ty-u*4.1,tx+u*1.05,ty-u*4.35);
     g.strokeStyle=shd(sp.skin,-.25);g.lineWidth=u*.17;g.stroke();g.strokeStyle=sp.skin;g.lineWidth=u*.12;g.stroke();g.strokeStyle=rgba('#ffffff',.18);g.lineWidth=u*.03;g.stroke();g.restore()}
@@ -164,9 +164,9 @@ function person(sp){sp=Object.assign({skin:'#a8714a',build:1,top:'kurta',topCol:
   if(sp.prop)sp.prop(g,L,R,u);
   g.restore()}}}
 // render a figure to its own canvas (for cards); returns canvas
-function figCanvas(per,ps){const [c,g]=mk(RFW,RFH);per.draw(g,ps||{});return c}
+function figCanvas(per,ps){const [c,g]=mk(RFW,RFH);per.draw(g,ps||{});c._hands=per.sp._hands&&per.sp._hands.map(p=>p.slice());return c}
 // live figure: redraws into a persistent canvas each frame (for D3 'live' cards)
-function liveFig(per,poseFn){const [c,g]=mk(RFW,RFH);return {img:c,draw:(lt,t)=>{g.clearRect(0,0,RFW,RFH);per.draw(g,poseFn(lt,t))}}}
+function liveFig(per,poseFn){const [c,g]=mk(RFW,RFH);return {img:c,draw:(lt,t)=>{g.clearRect(0,0,RFW,RFH);per.draw(g,poseFn(lt,t));c._hands=per.sp._hands&&per.sp._hands.map(p=>p.slice());c._elb=per.sp._elb&&per.sp._elb.map(p=>p.slice())}}}
 // ---- ready-made poses ----
 const POSE={
  stand:{},

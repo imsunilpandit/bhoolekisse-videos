@@ -26,10 +26,10 @@ function outroCine(lt,t,draw,o){draw(lt);x.save();x.fillStyle='rgba(0,0,0,'+(.62
 function outroCineEv(at,o){ev(at,'whoosh',.5);ev(at+o.s,'boom',.35)}
 // map cartoon SFX names to cinematic ones (used by audio_cine.py too, but keep scenes honest)
 TRX.fade=(A,B,p)=>{A();x.save();x.globalAlpha=ss(p);B();x.restore()};
-TRX.dip=(A,B,p)=>{if(p<.5){A();x.fillStyle='rgba(0,0,0,'+ss(p*2)+')';x.fillRect(0,0,W,H)}else{B();x.fillStyle='rgba(0,0,0,'+ss((1-p)*2)+')';x.fillRect(0,0,W,H)}};
+TRX.dip=(A,B,p)=>{if(p<.5){A();x.fillStyle='rgba(0,0,0,'+(.82*ss(p*2))+')';x.fillRect(0,0,W,H)}else{B();x.fillStyle='rgba(0,0,0,'+(.82*ss((1-p)*2))+')';x.fillRect(0,0,W,H)}};
 // warm diya flame with glow
 function diya(cx,cy,s,t,seed=0){x.save();const fl=1+.12*Math.sin(t*13+seed)+.06*Math.sin(t*29+seed*2);const g=x.createRadialGradient(cx,cy-s*.6,2,cx,cy-s*.6,s*4.5*fl);g.addColorStop(0,'rgba(255,190,90,.55)');g.addColorStop(1,'rgba(255,120,30,0)');x.fillStyle=g;x.fillRect(cx-s*5,cy-s*5,s*10,s*10);
   x.fillStyle='#6a3a1a';x.beginPath();x.ellipse(cx,cy,s*.9,s*.35,0,0,6.28);x.fill();x.fillStyle='#8a5028';x.beginPath();x.ellipse(cx,cy-s*.08,s*.8,s*.2,0,0,6.28);x.fill();
   x.beginPath();x.moveTo(cx-s*.18,cy-s*.15);x.quadraticCurveTo(cx-s*.2*fl,cy-s*.7,cx+Math.sin(t*7+seed)*s*.06,cy-s*1.15*fl);x.quadraticCurveTo(cx+s*.2*fl,cy-s*.7,cx+s*.18,cy-s*.15);x.closePath();const f=x.createLinearGradient(0,cy-s*1.1,0,cy);f.addColorStop(0,'#fff6d0');f.addColorStop(.5,'#ffc04a');f.addColorStop(1,'#e8601a');x.fillStyle=f;x.fill();x.restore()}
 // draw a person canvas on the main ctx with soft contact shadow
-function putFig(c,cx,feetY,h,a=1){if(a<=0)return;if(typeof FIGK!=='undefined'){h*=FIGK;feetY+=(typeof FIGDY!=='undefined'?FIGDY:0)}const s=h/1400,w=520*s;x.save();x.globalAlpha=a;x.fillStyle='rgba(0,0,0,.35)';x.beginPath();x.ellipse(cx,feetY,w*.3,h*.018,0,0,6.28);x.fill();x.drawImage(c,cx-RFW*s/2,feetY-RFOOT*s,RFW*s,RFH*s);x.restore()}
+function putFig(c,cx,feetY,h,a=1){if(a<=0)return;if(typeof FIGK!=='undefined'){h*=FIGK;feetY+=(typeof FIGDY!=='undefined'?FIGDY:0)}const s=h/1400,w=520*s;x.save();x.globalAlpha=a;x.fillStyle='rgba(0,0,0,.35)';x.beginPath();x.ellipse(cx,feetY,w*.3,h*.018,0,0,6.28);x.fill();x.drawImage(c,cx-RFW*s/2,feetY-RFOOT*s,RFW*s,RFH*s);if(c._hands&&a>.5){const M=x.getTransform();c._hands.forEach(([hx,hy])=>{const px=cx-RFW*s/2+hx*s,py=feetY-RFOOT*s+hy*s;const q=M.transformPoint(new DOMPoint(px,py));if(q.x<25||q.x>1055||q.y<0||q.y>1900){(window.HANDW=window.HANDW||[]).push([Math.round(q.x),Math.round(q.y)])}})}x.restore()}

@@ -1,0 +1,1 @@
+d=$1;cd /home/claude/v/$d;rm -rf br;mkdir br;ffmpeg -v error -i final.mp4 -vf fps=1,scale=360:640 br/%02d.jpg;n=$(ls br|wc -l);ffmpeg -y -v error -framerate 1 -i br/%02d.jpg -vf "tile=7x3" -start_number 1 br_a_%d.jpg 2>/dev/null; ls br_a_* 
