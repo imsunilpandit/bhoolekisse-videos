@@ -1,3 +1,4 @@
+var BIGF=1,CAPY=1660;
 // Wootz steel — mature cinematic. PALETTE: forge black + molten orange + cold steel cyan. Signature: microscope zoom from blade surface into glowing carbon nanotubes.
 useStyle('cine',()=>{grade(1,'rgba(255,120,40,.08)');bars(1)});const R=k=>P[k];const RAAZ=P[15],OUTRO=P[18];
 KEYW=['तलवार','नैनो-टेक्नोलॉजी','चार','सौ','नैनोट्यूब!','वूट्ज़','दक्षिण','दमिश्क','रेशम','लहरें','कैसे?','भट्टी','मिट्टी','गर्म-ठंडा','कार्बन','"भारत"'];
@@ -15,7 +16,7 @@ function S2(lt,t){const T7=R(7)-R(5);kb(lt,R(8)-R(5),1.1,1.0,540,1200,540,1150,(
 function S3(lt,t){const T10=R(10)-R(8);x.fillStyle='#0c0a10';x.fillRect(0,0,W,H);glowAt(540,800,600,'rgba(200,170,120,.25)');
   if(lt<T10){putLive(LV.w,lt,t,300,1500,620,1);sword(380,1060,640,-.25,.5+.5*Math.sin(t));const fy=lerp(300,1000,ss(lt/2.2));x.save();x.globalAlpha=.85;x.strokeStyle='#f0e8f0';x.lineWidth=3;x.beginPath();x.moveTo(600,fy);x.bezierCurveTo(700,fy+30,760,fy-20,860,fy+10);x.stroke();if(lt>2.2){x.beginPath();x.moveTo(700,1060);x.lineTo(760,1150);x.moveTo(800,1050);x.lineTo(880,1120);x.stroke()}x.restore();lab('हवा में गिरता रेशम कट जाता',540,420,42,(lt-.3)/.4)}
   else{const l=lt-T10;x.save();x.translate(540,960);x.scale(1+.1*ss(l/2),1+.1*ss(l/2));sword(-460,0,920,0,(l*.4)%1);x.restore();lab('सतह पर पानी जैसी लहरें',540,420,44,l/.4,'#bfe6ea')}tape('कहते हैं…',540,250,74,cl(lt/.3))}
-function S4(lt,t){micro(t,1.4+.1*Math.sin(t));x.fillStyle='rgba(0,0,0,.45)';x.fillRect(0,0,W,H);tape('400 साल पहले… कैसे?',540,250,66,cl(lt/.3));if(lt>R(13)-R(11))lab('जवाब: भट्टी के राज़ में…',540,420,46,(lt-(R(13)-R(11)))/.4,'#FFB547')}
+function S4(lt,t){micro(t,1.4+.1*Math.sin(t));x.fillStyle='rgba(0,0,0,.45)';x.fillRect(0,0,W,H);putLive(LV.s,lt,t,700,1500,640,.9);tape('400 साल पहले… कैसे?',540,250,66,cl(lt/.3));if(lt>R(13)-R(11))lab('जवाब: भट्टी के राज़ में…',540,420,46,(lt-(R(13)-R(11)))/.4,'#FFB547')}
 function S5(lt,t){const T16=R(16)-R(15),T17=R(17)-R(15);if(lt<T16){x.fillStyle='#0e0a08';x.fillRect(0,0,W,H);forgeGlow(540,1300,t,1.2);
     x.fillStyle='#8a5a3a';x.beginPath();x.moveTo(420,1240);x.quadraticCurveTo(540,1080,660,1240);x.lineTo(640,1300);x.lineTo(440,1300);x.closePath();x.fill();lab('लोहा + लकड़ी + पत्तियाँ',540,900,42,(lt-.3)/.4,'#FFE2B0');lab('बंद मिट्टी का बर्तन',540,980,40,(lt-.9)/.4)}
   else if(lt<T17){const l=lt-T16;smithy(t,l);putLive(LV.s,l,t,760,1460,640,1);const c=(Math.sin(t*2)+1)/2;x.fillStyle='rgba('+Math.round(lerp(80,255,c))+','+Math.round(lerp(160,120,c))+','+Math.round(lerp(255,40,c))+',.18)';x.fillRect(0,0,W,H);lab('बार-बार गर्म-ठंडा, पीटना',540,420,42,l/.4)}

@@ -1,3 +1,4 @@
+var BIGF=1,CAPY=1660;
 // Jwalamukhi (Kangra) — mature cinematic. PALETTE: sanctum blue-black + living blue/amber flames + chunri red. Signature: geological cut-away — gas rising through rock fissures to the nine flames.
 useStyle('cine',()=>{grade(1,'rgba(255,140,60,.08)');bars(1)});const R=k=>P[k];const RAAZ=P[15],OUTRO=P[19];
 KEYW=['मूर्ति','आग','सदियों','घी,','तेल!','ज्वालामुखी','शक्तिपीठ।','सती','नौ','कैसे?','ज़मीन','प्राकृतिक','गैस','गैस-सीपेज','माता'];
@@ -14,7 +15,7 @@ function sanctum(t,o={}){x.fillStyle='#0c0a10';x.fillRect(-300,-300,W+600,H+600)
   x.fillStyle='#c8201a';x.beginPath();x.moveTo(120,520);x.quadraticCurveTo(540,600,960,520);x.lineTo(960,560);x.quadraticCurveTo(540,640,120,560);x.closePath();x.fill();for(let i=0;i<20;i++){x.fillStyle='#e0b020';x.beginPath();x.arc(140+i*42,560+Math.sin(i*.45)*30,5,0,6.28);x.fill()}
   if(o.figs)o.figs();motes(t,24,'rgba(255,200,140,')}
 function S1(lt,t){const T1=R(1),T3=R(3);if(lt<T1){x.save();camT(1.5,540,1250);sanctum(t,{n:1});x.restore();lab('मूर्ति: नहीं',540,900,44,(lt-.2)/.4);tape('कोई मूर्ति नहीं…',540,250,74,cl(lt/.3))}
-  else{const l=lt-T1;x.save();camT(1.5-.4*ss(l/4),540,1250);sanctum(t,{n:lt<T3?3:9});x.restore();if(lt>T3)lab(lt<R(5)?'बिना घी':'बिना तेल',540,420,48,(lt-T3)/.4,'#FFB547');tape(lt<T3?'पत्थर से आग!':'सदियों से…',540,250,74,cl(l/.3))}}
+  else{const l=lt-T1;x.save();camT(1.5-.4*ss(l/4),540,1250);sanctum(t,{n:lt<T3?3:9});x.restore();putLive(LV.p,l,t,880,1500,580,ss(l/.6));if(lt>T3)lab(lt<R(5)?'बिना घी':'बिना तेल',540,420,48,(lt-T3)/.4,'#FFB547');tape(lt<T3?'पत्थर से आग!':'सदियों से…',540,250,74,cl(l/.3))}}
 function S2(lt,t){skyV(['#2a3a5a','#8aa0b8','#e0d8c8']);snowPeaks(900,'#4a5a6a','#eef2f6',9);ridge(1050,120,2,'#3a5a3a',0,t);ridge(1180,90,6,'#2a4a2a',0,t);pineForest(1180,'#1a3020',20,3,.8);
   x.save();x.translate(540,1220);const k=ss(lt/4.6);x.scale(1+.08*k,1+.08*k);x.fillStyle='#e8e0d0';x.fillRect(-170,-170,340,170);x.fillStyle='#c9a227';x.beginPath();x.ellipse(0,-170,150,40,0,Math.PI,0);x.fill();x.beginPath();x.moveTo(-120,-200);x.quadraticCurveTo(0,-380,120,-200);x.closePath();x.fill();x.fillStyle='#c8201a';x.fillRect(-4,-430,6,70);x.beginPath();x.moveTo(2,-430);x.lineTo(60,-410);x.lineTo(2,-390);x.closePath();x.fill();x.fillStyle='#2a1a10';x.fillRect(-36,-110,72,110);x.restore();
   x.fillStyle='#5a5048';x.fillRect(-100,1380,W+200,700);tape('ज्वालामुखी मंदिर • काँगड़ा',540,250,60,cl(lt/.3));if(lt>R(7)-R(6))lab('शक्तिपीठ',540,420,50,(lt-(R(7)-R(6)))/.4,'#FFB547')}

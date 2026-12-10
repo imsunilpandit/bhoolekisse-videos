@@ -1,3 +1,4 @@
+var BIGF=1,CAPY=1660;
 // Kharmas — mature cinematic. PALETTE: winter dawn gold + deep indigo. Signature: Surya dev's chariot — tired horses replaced by donkeys (khar), then the zodiac wheel with Sun entering Dhanu.
 useStyle('cine',()=>{grade(1,'rgba(230,160,60,.10)');bars(1)});const R=k=>P[k];const RAAZ=P[16],OUTRO=P[21];
 KEYW=['महीने','बंद!','सूर्य','गधे','खरमास','सोलह','चौदह','घोड़े','आराम','खर,','क्यों?','आसमान','धनु','गुरु','पूजा,','दान','देव"'];
@@ -11,7 +12,7 @@ function mandap(t,lt){skyV(['#1a1424','#4a2438','#a8503a','#2a1a10']);glowAt(540
   for(let i=0;i<30;i++){x.fillStyle=i%2?'#f6a417':'#e8780e';x.beginPath();x.arc(140+i*28,742+Math.sin(i*.4)*20,9,0,6.28);x.fill()}diya(540,1440,30,t,1)}
 function S1(lt,t){const T2=R(2);if(lt<T2){const k=ss(lt/T2);x.save();camT(1.1-.08*k);mandap(t,lt);putLive(LV.b,lt,t,420,1400,560,1);putLive(LV.g,lt,t,660,1400,600,1);x.restore();
     x.save();x.fillStyle='rgba(0,0,0,'+(.6*ss((lt-1.6)/.6))+')';x.fillRect(0,0,W,H);x.restore();tape(lt<R(1)?'एक महीने…':'शादियाँ बंद!',540,250,80,cl(lt/.3))}
-  else{const l=lt-T2;skyV(['#2a1a3a','#a85a3a','#f0b060','#3a2410']);halo(540,640,260,t);putFig(figCanvas(SURYA,idle(POSE.bless,t,4,.6)),540,1000,560,1);
+  else{const l=lt-T2;skyV(['#2a1a3a','#a85a3a','#f0b060','#3a2410']);halo(540,640,260,t);putFig(figCanvas(SURYA,idle(POSE.bless,t,4,.6)),540,1060,780,1);
     for(let i=0;i<3;i++){if(l<R(4)-R(2))horse(260+i*230,1440,.9,'#e8e0d0',t,i,1);else donkey(260+i*230,1440,1.1,t,i)}tape(l<R(4)-R(2)?'सूर्य देव का रथ':'घोड़े नहीं… गधे!',540,250,70,cl(l/.3))}}
 function S2(lt,t){skyV(['#0e1428','#2a3a6a','#c88a5a']);for(let i=0;i<60;i++){x.fillStyle='rgba(255,255,255,'+(.3+.5*hash(i))+')';x.fillRect(hash(i+2)*W,hash(i+5)*900,2,2)}
   const k=ss(lt/3.6);x.save();x.translate(540,980);x.rotate(-.2+.2*k);x.font=F(800,96);x.textAlign='center';x.fillStyle='#F6E7C8';x.shadowColor='rgba(255,180,80,.7)';x.shadowBlur=30;x.fillText('खरमास',0,0);x.restore();
@@ -19,7 +20,7 @@ function S2(lt,t){skyV(['#0e1428','#2a3a6a','#c88a5a']);for(let i=0;i<60;i++){x.
 function S3(lt,t){const T10=R(10)-R(8),T11=R(11)-R(8);dusk(['#2a1a10','#8a4a24','#e8a050','#3a2414']);x.fillStyle='#c8a070';x.fillRect(0,1380,W,600);
   const swap=ss((lt-T11)/1.2);for(let i=0;i<3;i++){x.save();x.globalAlpha=1-swap;horse(200+i*240,1460,.85,'#e8e0d0',t,i,lt<T10?1:0);x.restore();x.save();x.globalAlpha=swap;donkey(220+i*240,1460,1.15,t,i);x.restore()}
   if(lt<T10){const h=ss(lt/1.0);for(let i=0;i<14;i++){x.fillStyle='rgba(255,230,180,'+(.25*h)+')';x.beginPath();x.arc(100+hash(i)*880,1260+hash(i+2)*60-((t*40+hash(i)*100)%120),4,0,6.28);x.fill()}}
-  putFig(figCanvas(SURYA,idle(smoothPose(POSE.stand,POSE.bless,ss((lt-T10+.3)/1)),t,5,.6)),880,1440,520,1);tape(lt<T10?'घोड़े थक गए':(lt<T11?'सूर्य देव ने आराम दिया':'रथ में खर (गधे)'),540,250,64,cl(lt/.3))}
+  putFig(figCanvas(SURYA,idle(smoothPose(POSE.stand,POSE.bless,ss((lt-T10+.3)/1)),t,5,.6)),860,1560,860,1);tape(lt<T10?'घोड़े थक गए':(lt<T11?'सूर्य देव ने आराम दिया':'रथ में खर (गधे)'),540,250,64,cl(lt/.3))}
 function zodiac(t,lt,hl){x.fillStyle='#070a14';x.fillRect(0,0,W,H);for(let i=0;i<120;i++){x.fillStyle='rgba(255,255,255,'+(.2+.6*hash(i))+')';x.fillRect(hash(i+3)*W,hash(i+9)*H,2,2)}
   const cx=540,cy=900,r=360;x.strokeStyle='rgba(255,200,120,.5)';x.lineWidth=3;x.beginPath();x.arc(cx,cy,r,0,6.28);x.stroke();x.beginPath();x.arc(cx,cy,r*.7,0,6.28);x.stroke();
   const names=['मेष','वृषभ','मिथुन','कर्क','सिंह','कन्या','तुला','वृश्चिक','धनु','मकर','कुंभ','मीन'];names.forEach((n,i)=>{const a=-Math.PI/2+i/12*6.28,on=i===8&&hl;x.strokeStyle='rgba(255,200,120,.3)';x.beginPath();x.moveTo(cx+Math.cos(a-.26)*r*.7,cy+Math.sin(a-.26)*r*.7);x.lineTo(cx+Math.cos(a-.26)*r,cy+Math.sin(a-.26)*r);x.stroke();

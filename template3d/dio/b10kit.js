@@ -69,4 +69,58 @@ function sword(cx,cy,len,ang,glint=0){x.save();x.translate(cx,cy);x.rotate(ang);
 // generic two-figure stage backdrop (warm dusk)
 function dusk(c=['#1c1426','#6a2e2a','#c8642a','#2a160c']){skyV(c);glowAt(540,900,700,'rgba(255,200,130,.35)');x.fillStyle='#24140a';x.beginPath();x.moveTo(0,1420);x.quadraticCurveTo(540,1360,W,1420);x.lineTo(W,H);x.lineTo(0,H);x.closePath();x.fill()}
 function LIVE(per,poseFn){const L=liveFig(per,poseFn);return L}
-function putLive(L,lt,t,cx,feet,h,a=1){L.draw(lt,t);putFig(L.img,cx,feet,h,a)}
+function putLive(L,lt,t,cx,feet,h,a=1){L.draw(lt,t);if(typeof BIGF!=='undefined'&&BIGF&&feet>=1380){const k=typeof BIGK!=='undefined'?BIGK:1.7;feet=1770-(1500-feet)*.5;h=Math.min(1120,h*k);cx=Math.max(170,Math.min(910,540+(cx-540)*1.12))}putFig(L.img,cx,feet,h,a)}
+// ---- realistic demoiselle crane (side view, painted). by = feet y. s=1 -> ~420 px tall ----
+function crane2(cx,by,s,t,ph=0,flip=1,mode='stand'){x.save();x.translate(cx,by);x.scale(s*flip,s);
+  const peck=mode==='peck'?Math.max(0,Math.sin(t*1.1+ph))**2:0, bob=Math.sin(t*1.6+ph)*3, step=mode==='walk'?Math.sin(t*3+ph):0;
+  // shadow
+  x.fillStyle='rgba(40,25,10,.28)';x.beginPath();x.ellipse(0,0,95,12,0,0,6.28);x.fill();
+  // legs (thigh hidden under body, visible tibia + tarsus with backward knee)
+  x.strokeStyle='#2a2826';x.lineCap='round';
+  const leg=(hx,a)=>{x.lineWidth=7;x.beginPath();x.moveTo(hx,-205);x.lineTo(hx+6+a*14,-110);x.stroke();x.lineWidth=6;x.beginPath();x.moveTo(hx+6+a*14,-110);x.lineTo(hx+a*30,-4);x.stroke();x.lineWidth=4;x.beginPath();x.moveTo(hx+a*30-14,0);x.lineTo(hx+a*30+18,0);x.stroke()};
+  leg(-14,-step);leg(12,step);
+  x.translate(0,bob);
+  // drooping tertial plumes (tail)
+  const pl=x.createLinearGradient(-150,-230,-60,-150);pl.addColorStop(0,'#4a4c52');pl.addColorStop(1,'#7c818a');x.fillStyle=pl;
+  x.beginPath();x.moveTo(-40,-250);x.bezierCurveTo(-120,-250,-170,-215,-185,-160);x.bezierCurveTo(-150,-185,-110,-190,-70,-195);x.closePath();x.fill();
+  x.strokeStyle='rgba(40,42,48,.6)';x.lineWidth=2;for(let i=0;i<4;i++){x.beginPath();x.moveTo(-60,-235+i*8);x.quadraticCurveTo(-130,-225+i*6,-175+i*6,-170+i*3);x.stroke()}
+  // body
+  const bg=x.createLinearGradient(0,-300,0,-190);bg.addColorStop(0,'#b8bec6');bg.addColorStop(1,'#8a9098');x.fillStyle=bg;
+  x.beginPath();x.moveTo(70,-270);x.bezierCurveTo(40,-305,-60,-300,-95,-255);x.bezierCurveTo(-110,-225,-70,-195,-10,-195);x.bezierCurveTo(40,-195,80,-225,70,-270);x.closePath();x.fill();
+  // wing feather lines
+  x.strokeStyle='rgba(90,96,104,.7)';x.lineWidth=2.5;for(let i=0;i<5;i++){x.beginPath();x.moveTo(40-i*22,-275+i*3);x.quadraticCurveTo(0-i*20,-245,-60-i*8,-225+i*4);x.stroke()}
+  // neck (black, S-curve) with breast plume
+  x.save();x.translate(60,-262);x.rotate(peck*1.15);
+  x.fillStyle='#17171a';x.beginPath();x.moveTo(-14,10);x.bezierCurveTo(10,-40,30,-90,18,-150);x.lineTo(36,-152);x.bezierCurveTo(50,-90,30,-30,22,14);x.closePath();x.fill();
+  // breast plumes hanging
+  x.beginPath();x.moveTo(-6,-20);x.bezierCurveTo(30,-10,40,50,26,110);x.bezierCurveTo(14,60,0,30,-14,10);x.closePath();x.fill();
+  x.strokeStyle='rgba(60,60,66,.8)';x.lineWidth=1.5;for(let i=0;i<3;i++){x.beginPath();x.moveTo(6+i*5,-5);x.quadraticCurveTo(28+i*3,40,22+i*2,100-i*10);x.stroke()}
+  // head
+  x.translate(28,-160);x.fillStyle='#202024';x.beginPath();x.ellipse(0,0,20,16,-.2,0,6.28);x.fill();x.fillStyle='#8c9098';x.beginPath();x.ellipse(-2,-10,10,6,-.2,0,6.28);x.fill();
+  // white ear tuft
+  x.fillStyle='#f4f4f2';x.beginPath();x.moveTo(6,-2);x.bezierCurveTo(-14,-6,-40,4,-62,22);x.bezierCurveTo(-36,14,-14,12,4,6);x.closePath();x.fill();
+  // beak + eye
+  x.fillStyle='#b8a46a';x.beginPath();x.moveTo(16,-4);x.lineTo(50,4);x.lineTo(16,6);x.closePath();x.fill();
+  x.fillStyle='#d02a1c';x.beginPath();x.arc(8,-3,3.6,0,6.28);x.fill();x.fillStyle='#000';x.beginPath();x.arc(8,-3,1.6,0,6.28);x.fill();
+  x.restore();x.restore()}
+// flying demoiselle crane silhouette with neck and trailing legs
+function craneFly2(cx,cy,s,t,ph=0,flip=1){const f=Math.sin(t*5+ph);x.save();x.translate(cx,cy);x.scale(s*flip,s);
+  x.strokeStyle='#2a2a30';x.lineCap='round';x.lineWidth=5;x.beginPath();x.moveTo(-40,2);x.lineTo(-120,10);x.stroke();
+  x.fillStyle='#8a9098';x.beginPath();x.ellipse(0,0,48,15,0,0,6.28);x.fill();
+  x.fillStyle='#17171a';x.beginPath();x.moveTo(30,-6);x.lineTo(110,-10);x.lineTo(110,0);x.lineTo(30,8);x.closePath();x.fill();x.beginPath();x.ellipse(116,-5,10,8,0,0,6.28);x.fill();
+  x.fillStyle='#f4f4f2';x.beginPath();x.moveTo(116,-6);x.lineTo(96,-12);x.lineTo(100,-4);x.closePath();x.fill();
+  x.fillStyle='#6a7078';const wy=-70*f;
+  x.beginPath();x.moveTo(-14,-4);x.quadraticCurveTo(-10,wy*.6,-40,wy);x.lineTo(-10,wy*1.05);x.quadraticCurveTo(20,wy*.5,22,-4);x.closePath();x.fill();
+  x.fillStyle='#2a2c30';x.beginPath();x.moveTo(-40,wy);x.lineTo(-10,wy*1.05);x.lineTo(-34,wy*1.25);x.closePath();x.fill();
+  x.restore()}
+// chugga ghar: walled feeding enclosure seen from slight top, with scattered grain
+function chugga(cx,cy,rw,rh,t){x.save();
+  x.fillStyle='#c79a5c';x.beginPath();x.ellipse(cx,cy,rw,rh,0,0,6.28);x.fill();
+  for(let i=0;i<500;i++){const a=hash(i)*6.28,r=Math.sqrt(hash(i+9));x.fillStyle=i%3?'#e8d39a':'#f4e6b8';x.fillRect(cx+Math.cos(a)*rw*.92*r,cy+Math.sin(a)*rh*.9*r,4,3)}
+  // back wall
+  const wall=(a0,a1,col)=>{x.fillStyle=col;x.beginPath();for(let a=a0;a<=a1+1e-6;a+=.05)x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh-34);for(let a=a1;a>=a0-1e-6;a-=.05)x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh);x.closePath();x.fill()};
+  wall(Math.PI,2*Math.PI,'#a87a48');x.strokeStyle='rgba(80,50,25,.45)';x.lineWidth=2;for(let a=Math.PI;a<2*Math.PI;a+=.18){x.beginPath();x.moveTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh-34);x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh);x.stroke()}
+  x.restore()}
+function chuggaFront(cx,cy,rw,rh){x.save();x.fillStyle='#b88a54';x.beginPath();for(let a=0;a<=Math.PI+1e-6;a+=.05)x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh-30);for(let a=Math.PI;a>=-1e-6;a-=.05)x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh);x.closePath();x.fill();
+  x.fillStyle='#d4aa70';x.beginPath();for(let a=0;a<=Math.PI+1e-6;a+=.05)x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh-30);for(let a=Math.PI;a>=-1e-6;a-=.05)x.lineTo(cx+Math.cos(a)*(rw-10),cy+Math.sin(a)*(rh-6)-30);x.closePath();x.fill();
+  x.strokeStyle='rgba(80,50,25,.4)';x.lineWidth=2;for(let a=.1;a<Math.PI;a+=.16){x.beginPath();x.moveTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh-30);x.lineTo(cx+Math.cos(a)*rw,cy+Math.sin(a)*rh);x.stroke()}x.restore()}

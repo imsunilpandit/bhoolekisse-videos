@@ -1,3 +1,4 @@
+var BIGF=1,CAPY=1660;
 // Ratneshwar Mahadev (Kashi) — mature cinematic. PALETTE: hazy Ganga morning — pearl grey, sandstone ochre, river jade. Signature: protractor overlay comparing the 9° lean to Pisa (~4°), and a time-lapse of floods sinking the foundation.
 useStyle('cine',()=>{grade(1,'rgba(220,180,120,.08)');bars(1)});const R=k=>P[k];const RAAZ=P[13],OUTRO=P[18];
 KEYW=['पीसा','नौ','डिग्री','गंगा','रत्नेश्वर','मणिकर्णिका','माँ','"मातृ-ऋण','क्यों?','नींव','नरम','बाढ़','झुक'];
@@ -12,13 +13,13 @@ function shikhara(cx,by,s,lean){x.save();x.translate(cx,by);x.rotate(lean);x.sca
 function ghat(t,wl,o={}){skyV(['#a8a8a0','#d8d0c0','#e8dcc4']);glowAt(820,500,300,'rgba(255,240,210,.6)');
   for(let i=0;i<6;i++){x.fillStyle=['#a89070','#9a8060','#b8a080'][i%3];x.fillRect(i*190-40,560+hash(i)*80,170,500)}// riverside buildings
   ghatSteps(1000);shikhara(560,1340+(o.sink||0),o.s||1,o.lean??.157);river(t,lerp(1500,1180,wl),'#7a8a7a','#3a4a44',6);if(o.figs)o.figs();mist(t,1150,.18)}
-function S1(lt,t){const T2=R(2),T3=R(3);kb(lt,R(5),1.2,1.0,560,1000,540,1050,()=>ghat(t,lt>T3?ss((lt-T3)/2):0,{}));
+function S1(lt,t){const T2=R(2),T3=R(3);kb(lt,R(5),1.2,1.0,560,1000,540,1050,()=>ghat(t,lt>T3?ss((lt-T3)/2):0,{}));putLive(LV.b,lt,t,870-180*ss((lt-T3)/1.4),1210,720,1-ss((lt-T3)/1.2));
   if(lt>T2-.3&&lt<T3+.4){const p=ss((lt-T2+.3)/.6);x.save();x.strokeStyle='rgba(255,181,71,.95)';x.lineWidth=4;x.beginPath();x.moveTo(560,1340);x.lineTo(560,640);x.stroke();x.beginPath();x.moveTo(560,1340);x.lineTo(560+Math.sin(.157)*700,1340-Math.cos(.157)*700);x.stroke();x.beginPath();x.arc(560,1340,300,-Math.PI/2,-Math.PI/2+.157*p);x.stroke();x.restore();lab('~9°',700,1000,56,p,'#FFB547');lab('पीसा ~4°',300,1000,40,p)}
   tape(lt<R(1)?'ये मंदिर…':(lt<T3?'पीसा से ज़्यादा झुका':'गंगा में डूबा'),540,250,70,cl(lt/.3))}
-function S2(lt,t){kb(lt,4.6,1.0,1.08,540,1050,520,1000,()=>ghat(t,.2,{figs:()=>putLive(LV.b,lt,t,860,1250,460,1)}));tape('रत्नेश्वर महादेव • काशी',540,250,64,cl(lt/.3));if(lt>R(6)-R(5))lab('मणिकर्णिका घाट के पास',540,420,44,(lt-(R(6)-R(5)))/.4)}
+function S2(lt,t){kb(lt,4.6,1.0,1.08,540,1050,520,1000,()=>ghat(t,.2,{figs:()=>putLive(LV.b,lt,t,860,1240,720,1)}));tape('रत्नेश्वर महादेव • काशी',540,250,64,cl(lt/.3));if(lt>R(6)-R(5))lab('मणिकर्णिका घाट के पास',540,420,44,(lt-(R(6)-R(5)))/.4)}
 function S3(lt,t){dusk(['#2a2024','#6a4a3a','#c89a6a','#2a1a10']);putLive(LV.m,lt,t,320,1440,600,1);putLive(LV.s,lt,t,700,1440,660,1);shikhara(540,1100,.45,0);motes(t,24);
   tape('कहते हैं…',540,250,74,cl(lt/.3));if(lt>R(9)-R(7))lab('"मातृ-ऋण मंदिर"',540,420,48,(lt-(R(9)-R(7)))/.4,'#FFE2B0');else lab('माँ का क़र्ज़',540,420,46,(lt-.4)/.4)}
-function S4(lt,t){x.save();camT(1.05+.08*ss(lt/4));ghat(t,.25,{});x.restore();tape('ये झुका क्यों?',540,250,74,cl(lt/.3));if(lt>R(11)-R(10))lab('जवाब: इसकी नींव में…',540,420,46,(lt-(R(11)-R(10)))/.4)}
+function S4(lt,t){x.save();camT(1.05+.08*ss(lt/4));ghat(t,.25,{});x.restore();putLive(LV.s,lt,t,840,1230,740,1);tape('ये झुका क्यों?',540,250,74,cl(lt/.3));if(lt>R(11)-R(10))lab('जवाब: इसकी नींव में…',540,420,46,(lt-(R(11)-R(10)))/.4)}
 function S5(lt,t){const T14=R(14)-R(13),T15=R(15)-R(13),T16=R(16)-R(13);// cut-away: soft soil, floods, gradual lean
   skyV(['#a8a8a0','#d8d0c0']);x.fillStyle='#6a5a44';x.fillRect(0,1100,W,900);for(let i=0;i<6;i++){x.fillStyle=['#7a6a50','#5a4a38','#8a7a5c'][i%3];x.fillRect(0,1100+i*140,W,140)}speckC(0,1100,W,800,600,['#4a3a28','#9a8a6a'],5);
   const cyc=lt>T15?((lt-T15)%1.6)/1.6:0,flood=lt>T15?Math.sin(cyc*Math.PI):0,lean=lt<T15?.02:lerp(.02,.157,ss((lt-T15)/3.2));
