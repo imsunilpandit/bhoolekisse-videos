@@ -284,3 +284,28 @@ YouTube retries: send_later 11 Dec 14:07Z (km bm kt rt kc), 12 Dec 14:09Z (wz gj
 
 ## 2026-12-10 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-10_scripts.md: Annapurna murti 108 years (Annapurna Jayanti 24 Dec) · 1897 Assam earthquake pop-up · Sohra/Cherrapunji water paradox · Sahasralinga Sirsi · Barren Island volcano + goats. Estimates 848 + 820 + 863 + 852 + 896 = 4,279. ElevenLabs active, credits left 174,692. Waiting for user OK.
+
+## Weekly analytics report — 2026-12-10 (run ~UTC morning)
+Source: Windsor youtube (account 117962, trial = last 30 days). YouTube Analytics (views, engaged views, avg viewed %, subs) reaches 7 Dec → per-video analytics = upload..7 Dec; "public" = lifetime public count now. "Swiped away" not offered → proxy = 1 − engaged_views/views (not YouTube's real Viewed-vs-Swiped). Channel: 15 subs (3 Dec: 10), 4,132 views (3 Dec: 1,860 → +2,272), 36 public videos. Daily views: 3 Dec 48 · 4 Dec 111 · 5 Dec 139 · 6 Dec 580 · 7 Dec 536 (best 2-day run so far).
+| video | id | slot (IST) | topic type | len s | public views | avg viewed % (dur) | swiped (proxy) | likes | subs |
+|---|---|---|---|---|---|---|---|---|---|
+| Krishna माखन गेंद 250 टन | aDQ5nEwhqpc | 6 Dec 12:37 | deity + impossible number | 60 | 558 | 34.4% (20 s) | 61% | 2 | 1 |
+| Hornbill माँ पेड़ में क़ैद | IvQbXtjgnnw | 7 Dec 12:37 | nature / animal | 64 | 436 | 28.9% (18 s) | 62% | 1 | 0 |
+| Root bridges "ये पुल उगाया गया है!" | zSJPZ40mXsA | 8 Dec 12:33 | nature wonder | 63 | 418 (~2 d) | n/a yet | n/a | – | – |
+| Rann of Kutch "हर साल समंदर!" | 7iyR2GDGscQ | 9 Dec 12:37 | nature wonder | 66 | 189 (~1 d) | n/a | n/a | – | – |
+| Jejuri Khandoba भंडारा | douHkPGWx5Y | 8 Dec 19:43 | devotional festival | 67 | 152 (~2 d) | n/a | n/a | – | – |
+| Solapur भूलभुलैया | 10ijhMPAN3I | 5 Dec 19:46 | history mystery | 73 | 98 | 34.8% (25 s) | 69% | 1 | 0 |
+| Kaal Bhairav काशी का कोतवाल | kOCdREfOosA | 6 Dec 19:43 | devotional legend | 64 | 96 | 39.5% (25 s) | 53% | 5 | 1 |
+| Jatinga पक्षी गिरते हैं | xAQFruQfVgQ | 4 Dec 19:42 | nature mystery | 72 | 90 | 46.3% (33 s) | 58% | 2 | 1 |
+| Amur Falcon Apapang | dYRuaRWvF44 | 9 Dec 19:41 | nature / animal | 73 | 65 (~1 d) | n/a | n/a | – | – |
+| Kumbhalgarh ग्रेट वॉल | YNZkygEvxo8 | 7 Dec 19:47 | history | 63 | 51 | 33.0% (20 s) | 63% | 0 | 0 |
+| Hampi उल्टी परछाई | Y-kCywXg5Pg | 4 Dec 12:38 | monument science | 78 | 45 | 48.7% (38 s) | 55% | 1 | 0 |
+| Karni Mata चूहे | Wo5hvuwYAKM | 3 Dec 12:36 | devotional (well known) | 83 | 19 | 35.5% (29 s) | 39% | 2 | 0 |
+| Roopkund कंकाल | 2LwQeEeE1sg | 5 Dec 12:35 | history mystery (well known) | 69 | 16 | 37.6% (25 s) | 53% | 1 | 0 |
+| Similipal काले बाघ | jq612R35uS0 | 10 Dec 12:39 | nature / animal | 63 | 14 (hours) | n/a | n/a | – | – |
+| Shani Shingnapur दरवाज़े | eViAGNLjS_M | 3 Dec 19:44 | devotional (well known) | 75 | 3 | 22.9% (17 s) | 67% | 0 | 0 |
+(Assam Stone Jars JjRCsdKnVCI goes live 10 Dec 19:47 IST. Older still growing: Dakshineswar 494, Brihadeeswarar 302, Sarangpur 259/146, Magnetic Hill 150.)
+Retention curves (Windsor audience retention, 4 videos): ALL show one big cliff at ~22–28 s — Butter Ball 45%→21% (24→27 s), Hornbill 32%→11% (22→28 s), Jatinga 58%→39% (25→28 s), Bhairav 60%→30% (16→22 s) — exactly where the old saved mid-CTA ("कमेंट… पहली बार आए हैं तो सब्सक्राइब") sat. After the cliff the curve is flat (those who stay, finish); second drop only in the last 3–7 s (outro). Steady loss of ~10 points per 3 s from 6 to 20 s. Relative retention vs similar Shorts 0.13–0.28 (bottom third).
+Takeaways: views more than doubled (+2,272, subs +5) driven by 12:3x nature/deity "impossible" videos. Best = Butter Ball (number + deity + "गिरता क्यों नहीं?"), then Hornbill, Root bridges (418 in 2 days, statement title "ये पुल उगाया गया है!"), Rann (statement "!"). Worst = well-known topics (Shani Shingnapur 3, Roopkund 16, Karni Mata 19) and 19:4x history. Retention: nobody near 80% viewed (23–49%); swipe proxy 39–69%, worse than the 29–30 Nov uploads (30–43%) — these were older 63–83 s builds that still had the mid-CTA. Slot: 12:3x won again (median 189 vs 90 public views; top 4 all 12:3x). Style: all papercraft/2.5D code art this week, so no style comparison; the cinematic real.js batch from 15 Dec will give one. Comments: 0 on all 15.
+Recommendations: (1) NO mid-video CTA at all (biggest single leak, 20–35 points lost at ~25 s); one short end line max, outro ≤2 s. (2) Length 40–45 s (~85–95 words), raaz by 20–25 s; test 2 videos at 30–35 s. (3) Topic mix: 50% nature/animal "impossible" wonders, 30% deity legend + impossible number, 20% real incident/danger; skip topics every Hindi channel already did. (4) Titles: impossible statement with "!" or contradiction "…फिर भी … क्यों नहीं?", number/deity first. (5) Strongest video always 12:3x. (6) Pin the two-choice comment by hand in Studio (API/Buffer cannot pin).
+Next topic ideas: कोलकाता का Great Banyan — तना 100 साल पहले कट गया, फिर भी पेड़ ज़िंदा क्यों? · सुंदरबन में लोग सिर के पीछे मुखौटा क्यों पहनते हैं? (बाघ से बचाव) · हज़ारों जुगनू एक साथ कैसे चमकते हैं? (पुरुषवाड़ी, महाराष्ट्र) · हाथी अपने बच्चों को दफ़नाते हैं! (उत्तर बंगाल, 2024 शोध) · 57 फ़ुट, एक ही पत्थर, 1000 साल — गोम्मटेश्वर बाहुबली कैसे खड़े हैं?

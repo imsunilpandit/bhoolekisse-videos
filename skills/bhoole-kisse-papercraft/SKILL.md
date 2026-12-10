@@ -22,12 +22,12 @@ This skill only adds the LOOK. Every channel rule in `bhoole-kisse-shorts` still
 ## 1b. Story characters (user 2026-11-30)
 Every papercraft video shows the story's own characters as paper figures in the same style (a Krishna story shows Bal Krishna with mor pankh, pitambar, makhan matki, bansuri; a king's story shows the king, etc.). Put them as grounded 'card' layers that pop in on the word that names them, keep them in the outro, and use them on the question/explainer screens. In the hook, the main mystery object comes first; the flat-to-built pop-up build goes in the reveal scene, never on frame 0 (retention drops 5-12 s in if the start is slow).
 
-## 2. Script structure (40-48 s, ~85-100 words, Hindi) — SCRIPTWRITING GUIDE 5 Dec 2026
-Follow the SCRIPTWRITING GUIDE at the top of bhoole-kisse-shorts (it overrides older lines here):
-1. Frame 0 = the story's strongest moment, already built and moving; the spoken first line IS that moment (no separate hook, no poll after it).
-2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Answer/reveal by 25-30 s on the dotted explainer screen.
-3. Consequence / resolved final detail; zero or one spoken CTA near the end. Pop-up book ending stays as visuals; pinned comment carries the easy question.
-Papercraft = devotional stories; real-incident/danger topics go cinematic 3D.
+## 2. Script structure (40-45 s, ~85-95 words, Hindi) — WEEKLY ANALYTICS RULES 10 Dec 2026
+Follow the WEEKLY ANALYTICS RULES at the top of bhoole-kisse-shorts (they override older lines here):
+1. Frame 0 = the story's strongest/most impossible moment, already built and moving; the spoken first line IS that moment (no separate hook, no poll after it).
+2. 2-3 story beats, one diorama scene each (5-8 s), every scene builds in fresh; new motion every 1.5-2 s. Answer/reveal by 20-25 s on a full-bleed explainer screen.
+3. NO mid-video CTA (retention cliff of 20-35 points at the old mid-CTA, 10 Dec data). Consequence / resolved final detail, then at most one short end line; outro ≤2 s. Pinned comment carries the easy two-choice question.
+Papercraft is fine for nature and devotional stories; the default look is the user's 9 Dec cinematic adult style, and real-incident/danger topics go cinematic.
 
 ## 3. Images (made by the user in ChatGPT, or Claude driving ChatGPT in his Chrome)
 For each scene ask for SEPARATE images (never a collage). Two routes - ask the user which one before starting:

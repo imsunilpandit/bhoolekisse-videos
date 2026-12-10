@@ -5,6 +5,18 @@ description: "Use when making, checking, fixing or uploading a Bhoole Kisse (भ
 
 # Bhoole Kisse Shorts
 
+## WEEKLY ANALYTICS RULES (user, updated 2026-12-10) — top priority for hook, length, topic mix, titles, slots and the mid CTA; override older lines below on those points
+Data (Windsor, analytics to 7 Dec + public counts on 10 Dec): channel 15 subs (3 Dec: 10), 4,132 views (+2,272 in a week). Best = Krishna माखन गेंद "250 टन का पत्थर गिरता क्यों नहीं?" (558), Hornbill "ये माँ ख़ुद को पेड़ में क़ैद क्यों करती है?" (436), Root bridges "ये पुल उगाया गया है!" (418 in 2 days), Rann "हर साल समंदर बन जाता है!" (189 in 1 day) — all 12:3x. Worst = well-known topics (Shani Shingnapur 3, Roopkund 16, Karni Mata 19). Avg viewed 23–49% (target 80%), avg view duration 17–38 s. Retention curves of 4 videos all have ONE big cliff at ~22–28 s (−20 to −35 points) exactly at the old mid-CTA; after it the curve is flat. Swipe proxy (1 − engaged/views, not YouTube's real metric) 39–69%. Comments 0 on all 15 uploads.
+1. HOOK 0–2 s (keep): frame 0 = the most impossible/shocking visual already moving, spoken line 1 = that moment (a number, a contradiction or an impossible statement). No "क्या आपको पता है" / place-history preamble, no poll after it.
+2. LENGTH: 40–45 s total (~85–95 spoken words incl. the end line), raaz by 20–25 s, cut or new motion every 1.5–2 s. Cut the kissa middle first, never the raaz. Test: make 2 of the next 10 at 30–35 s and compare at the same age.
+3. MID CTA: NONE (data 10 Dec: the mid-CTA point loses 20–35 % of viewers). This replaces the CTA v3 mid "hold line" in LATEST RULES 6 Dec. Keep only one short end line (next-video teaser / subscribe phrase) and an outro of ≤2 s — the last 3–7 s lose most viewers.
+4. TOPIC MIX: ~50% nature/animal "impossible" wonders (living bridge, bird/animal behaviour, desert→sea), ~30% deity legend + impossible number (Butter Ball, Kaal Bhairav), ~20% real incident/danger with a science raaz (Dakshineswar formula). Skip topics every Hindi channel has already done (Shani Shingnapur, Karni Mata, Roopkund-type) and pure monument-engineering explainers.
+5. STYLE: keep the user's 9 Dec cinematic adult look (real.js / cine.js, no kiddy SFX) for every topic; papercraft did fine for nature this week, so no ban. Next report compares cinematic (15 Dec+) vs papercraft — until then no change.
+6. TITLES: number/deity/subject first + an impossible statement with "!" ("ये पुल उगाया गया है!") or a contradiction ("…फिर भी … क्यों नहीं?"). Rotate the two (inauthentic-content rule); avoid flat "कैसे बनती/बताता है" explainer titles.
+7. SLOTS: 12:30 and 19:30 IST (odd minutes ok), never 09:30. 12:3x won 2 weeks in a row (median 189 vs 90 views; top 4 all 12:3x) → the strongest video of each day always goes 12:3x.
+8. COMMENTS: 0 comments on every upload. End line or pinned comment = an easy two-choice question tied to the story ("आस्था या विज्ञान?"). Pin it by hand in Studio (API/Buffer can't pin) — remind the user after each upload.
+9. Topic ideas from the 10 Dec report: कोलकाता का Great Banyan (तना 100 साल पहले कटा, फिर भी पेड़ ज़िंदा क्यों?) · सुंदरबन में लोग सिर के पीछे मुखौटा क्यों पहनते हैं? · पुरुषवाड़ी के हज़ारों जुगनू एक साथ कैसे चमकते हैं? · हाथी अपने बच्चों को दफ़नाते हैं! (उत्तर बंगाल, 2024 शोध) · 57 फ़ुट, एक ही पत्थर — गोम्मटेश्वर बाहुबली.
+
 ## LATEST RULES (user, 6 Dec 2026) — top priority, override anything older below
 - VOICE: do NOT use Vikas any more. Narrator = Viraj – Intimidating and Suspenseful (voice_id K24eC7JpUgk8zMtQYrpV), eleven_v4, generations_count 1. Viraj reads slower: tighten with prep_voice tempo 1.12 (TEMPO env) and write ~95–100 body words (hook..raaz, without CTA lines) to land at 45–50 s; 119 words gave 59.9 s.
 - FULL-SCREEN IN THE SWIPE ZONES: viewers leave at ~5–13 s and on the question screen. Never use small "card on dotted paper" screens there. From 4 s to the raaz every screen is full-bleed and always moving: macro close-up of the subject, aerial/top-down full-frame view, camera push/dive into the key detail on the hint line, big slam text + screen shake + SFX on the twist word, icons that fly in and land with stamps, split-screen panels (1 कहानी / 2 विज्ञान) sliding in, a comment box typing example guesses on the comment line. Something new every ~1–1.5 s. Reference: projects/2026-12-06_dalahi/scenes.js (S2, S3, S5).
@@ -113,7 +125,7 @@ Build every video from REAL PHOTOS (the user's own photos, or ones they send) so
 
 ## One-command flow (only when the user asks in chat)
 When the user says "video banao", do everything end to end: pick topic -> research -> script -> voice -> 2.5D video -> music -> self-QA + fixes -> SEO title/description/tags -> thumbnail frame -> host file -> upload to YouTube scheduled at the next peak slot -> report the link and schedule. Target: 2 videos per day.
-- Peak slots (audience is India, IST): 12:30 IST and 19:30 IST. Each video is uploaded as private with publish_at set to the next free slot, so YouTube makes it public at that time. Once Windsor analytics show different peak hours, use those instead.
+- Peak slots (audience is India, IST): 12:30 IST and 19:30 IST (weekly reports 3 + 10 Dec: 12:3x wins — strongest video of the day there; never 09:30). Each video is uploaded as private with publish_at set to the next free slot, so YouTube makes it public at that time. Once Windsor analytics show different peak hours, use those instead.
 - Keep a log file topics_done.md (topic, date, slot, video id, views later) so topics never repeat and styles/moods rotate.
 - Credits: about 450-650 per voice; 2 per day is about 36k/month on the Creator plan.
 
@@ -134,7 +146,7 @@ This is now ONE of the rotating recipes (see EDITING MUST CHANGE EVERY VIDEO), n
 - Viral editing: hook visual + headline at frame 0, punch-in zoom on keywords, counting numbers with ticks, whoosh on section changes, music drop + riser + soft boom at the twist, loop ending back to the first framing.
 - Overlay: word-by-word Hindi captions in the lower third, small भूले किस्से watermark, comment box + SUBSCRIBE at the end, end card.
 - NEVER: diya mascot or any talking character, voice-waveform bubble, terminal tag line, UI card panels, any text naming the style. Real photos are used only when the user supplied them (see PHOTO-BASED VISUALS); never pull random web photos or news graphics into the video.
-- Voice: suspenseful storytelling tone, ~60 s scripts (eleven_v4 tags like [mysterious], [suspenseful], [dramatic], [whispering] for the twist, [excited] for the CTA).
+- Voice: suspenseful storytelling tone, 40–45 s total incl. end line, no mid CTA (see WEEKLY ANALYTICS RULES) (eleven_v4 tags like [mysterious], [suspenseful], [dramatic], [whispering] for the twist, [excited] for the CTA).
 Secondary styles: the 10 illustrated styles (template/styles/, remove style labels) are used 1-2 times per video where they fit (see EDITING MUST CHANGE EVERY VIDEO). Three.js 3D objects are now part of the main look (see 3D WITH THREE.JS).
 
 ## 0b. Topic research like viral channels
@@ -144,9 +156,9 @@ Before writing: check vidIQ pages (vidiq.com/youtube-stats/channel/@<handle>/vid
 - Random pan-India mix; first frame must be a strong curiosity hook. Check analytics (Windsor youtube connector) when available and lean toward what retained best.
 - Research with web search; every fact needs a source. Legends phrased "कहते हैं". Avoid unverifiable claims, politics, communal angles, gore, medical claims.
 
-## 2. Script (Hindi, Devanagari, target 30-45 s spoken)
+## 2. Script (Hindi, Devanagari, ~85–95 words, 40–45 s, raaz by 20–25 s, no mid CTA — see WEEKLY ANALYTICS RULES)
 - Line 1 = shock hook, no slow intro. Add an open loop mid-way ("पर ऐसा क्यों?...") and a twist question near the end.
-- Mid CTA (after the question): "कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए... क्योंकि जवाब, <short hint>।"
+- (RETIRED 10 Dec 2026 — retention cliff at this point; no mid CTA, see WEEKLY ANALYTICS RULES 3) Mid CTA (after the question): "कमेंट में अपना जवाब लिखिए... और पहली बार आए हैं, तो अभी सब्सक्राइब कर लीजिए... क्योंकि जवाब, <short hint>।"
 - End: "क्या आपको ये पता था? कमेंट में \"जय ...\" लिखिए... और अगला राज़ वाला वीडियो देखने के लिए, अभी सब्सक्राइब कीजिए... क्योंकि अगला किस्सा, इससे भी ज़्यादा हैरान करने वाला है!" (the fixed parts come from audio_vault/cta, see LATEST RULES).
 - Numbers in words for TTS. Blank line between script lines.
 
