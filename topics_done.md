@@ -277,3 +277,5 @@ Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e
 | ck | चिल्लई कलां काँगड़ी | snow night, thermal view | 2026-12-21 07:15 | pending | pending |
 | jw | ज्वालामुखी मंदिर | sanctum red, gas cut-away | 2026-12-21 14:21 | pending | pending |
 YouTube retries: send_later 11 Dec 14:07Z (km bm kt rt kc), 12 Dec 14:09Z (wz gj kn ck jw). IG pending list: projects/daily/2026-12-09/ig_pending.md
+
+- 2026-12-10 v3 re-render of all 10 (user: characters too small; Khichan cranes redrawn realistic, chugga ghar, Siberia scene; more story characters per scene; full HD 1080x1920, CRF15 medium, 18-33 MB each). Repo files overwritten, IG km/bm posts switched to new assets.
