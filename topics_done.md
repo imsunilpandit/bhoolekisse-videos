@@ -281,3 +281,6 @@ YouTube retries: send_later 11 Dec 14:07Z (km bm kt rt kc), 12 Dec 14:09Z (wz gj
 - 2026-12-10 v3 re-render of all 10 (user: characters too small; Khichan cranes redrawn realistic, chugga ghar, Siberia scene; more story characters per scene; full HD 1080x1920, CRF15 medium, 18-33 MB each). Repo files overwritten, IG km/bm posts switched to new assets.
 
 - 2026-12-10 v4 re-render of all 10 (user: hand invisible + check everything like a human). Fixed: figure canvas clipped hands (RFW 760->1300) + automatic hand-out-of-frame scan; horse redrawn; Surya on golden rath (km, kn); Krishna chariot with horses (gj); smith now holds a hammer at the anvil (wz); mother sings to child (kt); reactions to lightning (bm); pujari aarti (jw); grain falls from the hand (kc). IG km/bm posts switched to v4 assets.
+
+## 2026-12-10 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-10_scripts.md: Annapurna murti 108 years (Annapurna Jayanti 24 Dec) · 1897 Assam earthquake pop-up · Sohra/Cherrapunji water paradox · Sahasralinga Sirsi · Barren Island volcano + goats. Estimates 848 + 820 + 863 + 852 + 896 = 4,279. ElevenLabs active, credits left 174,692. Waiting for user OK.
