@@ -266,11 +266,11 @@ Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e
 ## 2026-12-10 batch (10 cinematic Shorts, Viraj voice, 6,371 credits total, each <1000)
 | id | topic | look | YT slot (UTC) | YT id | IG |
 |---|---|---|---|---|---|
-| km | खरमास, सूर्य रथ में गधे | dawn gold, zodiac wheel | 2026-12-17 07:17 | pending (throttled 9 Dec) | 6b19799072e5db6bb910c996 |
-| bm | बिजली महादेव, कुल्लू | storm violet, lightning | 2026-12-17 14:19 | pending | 6b19799172e5db6bb910c9cb |
-| kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | pending | pending (Buffer 10-post limit) |
-| rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | pending | pending |
-| kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | pending | pending |
+| km | खरमास, सूर्य रथ में गधे | dawn gold, zodiac wheel | 2026-12-17 07:17 | VQ4RJuyuWOs | 6b19799072e5db6bb910c996 |
+| bm | बिजली महादेव, कुल्लू | storm violet, lightning | 2026-12-17 14:19 | 9EM3mNrQdIY | 6b19799172e5db6bb910c9cb |
+| kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | Bjky18XNuFU | pending (Buffer 10-post limit) |
+| rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | toSja-G1LRE | pending |
+| kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | jY7VKqmRTqQ | pending |
 | wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | pending | pending |
 | gj | गीता जयंती, 18 का रहस्य | Kurukshetra dust gold | 2026-12-20 07:09 | pending | pending |
 | kn | कोणार्क पहिया घड़ी | sandstone sunset, sundial | 2026-12-20 14:11 | pending | pending |
@@ -321,3 +321,5 @@ Note: these v2 files still use the old figure canvas (hands can clip, smaller ch
 
 ## 2026-12-11 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-11_scripts.md: हाथी बच्चों को दफ़नाते हैं (N Bengal) · Great Banyan Howrah (trunk removed 1925) · Gommateshwara Bahubali (57 ft, vines) · Kanyakumari coloured sand (wedding legend + garnet/ilmenite) · Kuttanad below-sea farming (Thanneermukkom Dec–Jun). Estimates 474 + 502 + 511 + 490 + 476 = 2,454. Credits left 174,692. Waiting for user OK.
+
+- 2026-12-11 YouTube uploads (part 1, v4 files): km VQ4RJuyuWOs, bm 9EM3mNrQdIY, kt Bjky18XNuFU, rt toSja-G1LRE, kc jY7VKqmRTqQ (private + publishAt, containsSyntheticMedia=true). Part 2 (wz gj kn ck jw) on 12 Dec.
