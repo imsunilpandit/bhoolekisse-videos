@@ -318,3 +318,6 @@ Next topic ideas: कोलकाता का Great Banyan — तना 100 �
 | bhimkund | XIhwF4mYpvA | 2026-12-16 14:15 |
 | dhanushkodi | JY4_HKINE4s | 2026-12-23 07:11 |
 Note: these v2 files still use the old figure canvas (hands can clip, smaller characters). Old unscheduled private copies (h3yZ41Fk3UY, 1l1Q77VMYmE, CFRMaIGDCb0, 9CljDKuV_JU, XV06cw1MhiI) remain private, no schedule.
+
+## 2026-12-11 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-11_scripts.md: हाथी बच्चों को दफ़नाते हैं (N Bengal) · Great Banyan Howrah (trunk removed 1925) · Gommateshwara Bahubali (57 ft, vines) · Kanyakumari coloured sand (wedding legend + garnet/ilmenite) · Kuttanad below-sea farming (Thanneermukkom Dec–Jun). Estimates 474 + 502 + 511 + 490 + 476 = 2,454. Credits left 174,692. Waiting for user OK.
