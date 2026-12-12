@@ -271,11 +271,11 @@ Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e
 | kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | Bjky18XNuFU | pending (Buffer 10-post limit) |
 | rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | toSja-G1LRE | pending |
 | kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | jY7VKqmRTqQ | pending |
-| wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | pending | pending |
-| gj | गीता जयंती, 18 का रहस्य | Kurukshetra dust gold | 2026-12-20 07:09 | pending | pending |
-| kn | कोणार्क पहिया घड़ी | sandstone sunset, sundial | 2026-12-20 14:11 | pending | pending |
-| ck | चिल्लई कलां काँगड़ी | snow night, thermal view | 2026-12-21 07:15 | pending | pending |
-| jw | ज्वालामुखी मंदिर | sanctum red, gas cut-away | 2026-12-21 14:21 | pending | pending |
+| wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | xD83cszxj7s | pending |
+| gj | गीता जयंती, 18 का रहस्य | Kurukshetra dust gold | 2026-12-20 07:09 | 8m6geJMTkLs | pending |
+| kn | कोणार्क पहिया घड़ी | sandstone sunset, sundial | 2026-12-20 14:11 | kmtxyXjtIPE | pending |
+| ck | चिल्लई कलां काँगड़ी | snow night, thermal view | 2026-12-21 07:15 | t7tS68kT79s | pending |
+| jw | ज्वालामुखी मंदिर | sanctum red, gas cut-away | 2026-12-21 14:21 | C5SZHdsIWJk | pending |
 YouTube retries: send_later 11 Dec 14:07Z (km bm kt rt kc), 12 Dec 14:09Z (wz gj kn ck jw). IG pending list: projects/daily/2026-12-09/ig_pending.md
 
 - 2026-12-10 v3 re-render of all 10 (user: characters too small; Khichan cranes redrawn realistic, chugga ghar, Siberia scene; more story characters per scene; full HD 1080x1920, CRF15 medium, 18-33 MB each). Repo files overwritten, IG km/bm posts switched to new assets.
@@ -326,3 +326,5 @@ projects/daily/2026-12-11_scripts.md: हाथी बच्चों को द
 
 ## 2026-12-12 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-12_scripts.md: जुड़वाँ तूफ़ान Kaani+Bertrand (Coriolis, trending) · Andal's worn garland → Tirumala Tiruppavai (Dhanurmas 16 Dec) · Ghati Subramanya mirror darshan (Shashti 15 Dec) · Ganges dolphin blind + side-swimming · Zawar zinc distillation. Estimates 502 + 517 + 519 + 484 + 486 = 2,508. Credits left 174,692. Waiting for user OK.
+
+- 2026-12-12 YouTube uploads (part 2, v4 files): wz xD83cszxj7s, gj 8m6geJMTkLs, kn kmtxyXjtIPE, ck t7tS68kT79s, jw C5SZHdsIWJk (private + publishAt, containsSyntheticMedia=true). All 10 of the 10-Dec batch now scheduled on YouTube.
