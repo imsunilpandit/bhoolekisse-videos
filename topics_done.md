@@ -323,3 +323,6 @@ Note: these v2 files still use the old figure canvas (hands can clip, smaller ch
 projects/daily/2026-12-11_scripts.md: हाथी बच्चों को दफ़नाते हैं (N Bengal) · Great Banyan Howrah (trunk removed 1925) · Gommateshwara Bahubali (57 ft, vines) · Kanyakumari coloured sand (wedding legend + garnet/ilmenite) · Kuttanad below-sea farming (Thanneermukkom Dec–Jun). Estimates 474 + 502 + 511 + 490 + 476 = 2,454. Credits left 174,692. Waiting for user OK.
 
 - 2026-12-11 YouTube uploads (part 1, v4 files): km VQ4RJuyuWOs, bm 9EM3mNrQdIY, kt Bjky18XNuFU, rt toSja-G1LRE, kc jY7VKqmRTqQ (private + publishAt, containsSyntheticMedia=true). Part 2 (wz gj kn ck jw) on 12 Dec.
+
+## 2026-12-12 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-12_scripts.md: जुड़वाँ तूफ़ान Kaani+Bertrand (Coriolis, trending) · Andal's worn garland → Tirumala Tiruppavai (Dhanurmas 16 Dec) · Ghati Subramanya mirror darshan (Shashti 15 Dec) · Ganges dolphin blind + side-swimming · Zawar zinc distillation. Estimates 502 + 517 + 519 + 484 + 486 = 2,508. Credits left 174,692. Waiting for user OK.
