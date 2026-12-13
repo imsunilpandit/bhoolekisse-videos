@@ -328,3 +328,6 @@ projects/daily/2026-12-11_scripts.md: हाथी बच्चों को द
 projects/daily/2026-12-12_scripts.md: जुड़वाँ तूफ़ान Kaani+Bertrand (Coriolis, trending) · Andal's worn garland → Tirumala Tiruppavai (Dhanurmas 16 Dec) · Ghati Subramanya mirror darshan (Shashti 15 Dec) · Ganges dolphin blind + side-swimming · Zawar zinc distillation. Estimates 502 + 517 + 519 + 484 + 486 = 2,508. Credits left 174,692. Waiting for user OK.
 
 - 2026-12-12 YouTube uploads (part 2, v4 files): wz xD83cszxj7s, gj 8m6geJMTkLs, kn kmtxyXjtIPE, ck t7tS68kT79s, jw C5SZHdsIWJk (private + publishAt, containsSyntheticMedia=true). All 10 of the 10-Dec batch now scheduled on YouTube.
+
+## 2026-12-13 — 5 new scripts (research only, nothing generated)
+projects/daily/2026-12-13_scripts.md: Kutch amber flower (BSIP, 9 Dec, trending) · Zanskar Chadar (river = road, ice floats/4 °C) · Sundarbans back-of-head masks · Puri Nabakalebara · Assam bagan time. Estimates 484 + 482 + 464 + 526 + 453 = 2,409. Credits left 174,692. Waiting for user OK.
