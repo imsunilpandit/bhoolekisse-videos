@@ -331,3 +331,4 @@ projects/daily/2026-12-12_scripts.md: जुड़वाँ तूफ़ान K
 
 ## 2026-12-13 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-13_scripts.md: Kutch amber flower (BSIP, 9 Dec, trending) · Zanskar Chadar (river = road, ice floats/4 °C) · Sundarbans back-of-head masks · Puri Nabakalebara · Assam bagan time. Estimates 484 + 482 + 464 + 526 + 453 = 2,409. Credits left 174,692. Waiting for user OK.
+- v2 same day (user: pick topics by analytics): 30-day type ranking → danger/physics best, deity+impossible fact = likes/subs, animal/nature reach but low retention, history weakest. Dropped amber + bagan time (reserve); added Orchha Ram Raja (515) + Jharia underground fire (466). Final: Ram Raja · Navkalevar · Jharia · Chadar · Sundarban = 2,453 credits.
