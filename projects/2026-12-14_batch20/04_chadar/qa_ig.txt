@@ -1,0 +1,14 @@
+== /home/claude/v/04_chadar/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.5 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.7 LUFS
+mean_volume: -37.2 dB
+silences_gt1.2s 0
+line LUFS [-14.8, -15.1, -15.2, -15.3, -14.8, -17.9, -14.4, -15.4, -15.2, -15.2, -15.1, -14.5, -14.7, -14.5, -14.6] spread(excl question) 1.0
+caption onset mean|off| 0.046 max 0.180
+frames 1832 (61.07s)  mean change/frame 1.78  max 62.1
+hard cuts at: 3.10s, 10.43s, 12.07s, 37.43s, 48.10s
+FRAME ISSUES: none
+FIN
