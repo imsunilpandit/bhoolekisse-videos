@@ -1,0 +1,14 @@
+== /home/claude/v/21_chidambaram/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.0 dBFS
+music(ducked)     I:         -36.6 LUFS
+mean_volume: -36.8 dB
+silences_gt1.2s 0
+line LUFS [-15.4, -15.2, -14.9, -14.9, -17.8, -14.6, -15.2, -15.2, -15.1, -15.5, -14.5, -14.4, -14.6] spread(excl question) 1.1
+caption onset mean|off| 0.037 max 0.215
+frames 1873 (62.43s)  mean change/frame 1.48  max 88.1
+hard cuts at: 17.37s, 24.43s
+FRAME ISSUES: none
+FIN
