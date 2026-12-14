@@ -1,4 +1,5 @@
 // ===== trend.js — 2026 "documentary realism + video-essay" edit layer (Bhoole Kisse, 14 Dec 2026) =====
+{const _arc=CanvasRenderingContext2D.prototype.arc;CanvasRenderingContext2D.prototype.arc=function(a,b,r,s,e,c){return _arc.call(this,a,b,Math.max(0,r),s,e,c)};const _el=CanvasRenderingContext2D.prototype.ellipse;CanvasRenderingContext2D.prototype.ellipse=function(a,b,rx,ry,ro,s,e,c){return _el.call(this,a,b,Math.max(0,rx),Math.max(0,ry),ro,s,e,c)}}
 // What it adds on top of real.js/cine.js (loaded after them):
 //  * GCAM: human-operated camera — slow handheld drift, motivated punch-ins on hits, tiny shake on booms, speed-ramp feel
 //  * STY.tr26 captions: 1-3 word phrase chunks, active word on a highlight block, 2-colour keyword pop (per-video palette)

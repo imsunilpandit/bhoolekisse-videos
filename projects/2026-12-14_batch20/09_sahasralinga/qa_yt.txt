@@ -1,0 +1,14 @@
+== /home/claude/v/09_sahasralinga/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.5 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -34.5 LUFS
+mean_volume: -35.4 dB
+silences_gt1.2s 0
+line LUFS [-15.4, -16.1, -15.7, -15.5, -16.8, -15.2, -15.2, -15.2, -15.6, -14.8, -14.8, -14.9] spread(excl question) 2.0
+caption onset mean|off| 0.049 max 0.196
+frames 1607 (53.57s)  mean change/frame 1.15  max 45.1
+hard cuts at: 12.73s, 39.10s
+FRAME ISSUES: none
+FIN

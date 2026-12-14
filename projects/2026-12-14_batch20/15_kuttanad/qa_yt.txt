@@ -1,0 +1,14 @@
+== /home/claude/v/15_kuttanad/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.2 dBFS
+music(ducked)     I:         -38.6 LUFS
+mean_volume: -36.6 dB
+silences_gt1.2s 0
+line LUFS [-15.1, -15.1, -15.0, -15.4, -17.7, -14.6, -15.2, -15.3, -15.2, -15.4, -15.0, -14.2, -14.6] spread(excl question) 1.2
+caption onset mean|off| 0.053 max 0.312
+frames 1842 (61.40s)  mean change/frame 1.11  max 55.3
+hard cuts at: 6.83s, 10.80s, 13.33s, 17.67s, 43.93s
+FRAME ISSUES: none
+FIN

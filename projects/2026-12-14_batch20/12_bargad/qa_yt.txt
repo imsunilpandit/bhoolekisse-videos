@@ -1,0 +1,14 @@
+== /home/claude/v/12_bargad/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.4 dBFS
+music(ducked)     I:         -37.2 LUFS
+mean_volume: -35.9 dB
+silences_gt1.2s 0
+line LUFS [-15.3, -15.6, -15.3, -15.3, -15.4, -15.7, -16.4, -15.4, -15.2, -15.2, -15.4, -15.7, -15.9, -14.7, -14.8] spread(excl question) 1.7
+caption onset mean|off| 0.049 max 0.226
+frames 1921 (64.03s)  mean change/frame 1.86  max 59.5
+hard cuts at: 11.10s, 14.07s, 17.80s, 17.90s, 18.50s, 18.60s, 19.20s, 19.30s, 19.90s, 20.00s, 20.60s, 20.70s, 21.03s, 41.47s
+FRAME ISSUES: none
+FIN
