@@ -1,0 +1,14 @@
+== /home/claude/v/23_hanuman-dhara/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.3 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -35.6 LUFS
+mean_volume: -38.6 dB
+silences_gt1.2s 0
+line LUFS [-15.5, -14.6, -14.7, -15.2, -16.9, -15.0, -15.0, -15.3, -15.2, -15.3, -15.2, -14.8, -14.1, -14.8] spread(excl question) 1.4
+caption onset mean|off| 0.060 max 0.304
+frames 1808 (60.27s)  mean change/frame 1.36  max 86.0
+hard cuts at: 11.83s, 13.27s, 30.67s, 34.70s
+FRAME ISSUES: none
+FIN
