@@ -332,3 +332,15 @@ projects/daily/2026-12-12_scripts.md: जुड़वाँ तूफ़ान K
 ## 2026-12-13 — 5 new scripts (research only, nothing generated)
 projects/daily/2026-12-13_scripts.md: Kutch amber flower (BSIP, 9 Dec, trending) · Zanskar Chadar (river = road, ice floats/4 °C) · Sundarbans back-of-head masks · Puri Nabakalebara · Assam bagan time. Estimates 484 + 482 + 464 + 526 + 453 = 2,409. Credits left 174,692. Waiting for user OK.
 - v2 same day (user: pick topics by analytics): 30-day type ranking → danger/physics best, deity+impossible fact = likes/subs, animal/nature reach but low retention, history weakest. Dropped amber + bagan time (reserve); added Orchha Ram Raja (515) + Jharia underground fire (466). Final: Ram Raja · Navkalevar · Jharia · Chadar · Sundarban = 2,453 credits.
+
+## 2026-12-14 — batch20 (user 13 Dec: 20 videos/day, YT + IG, ElevenLabs no-permission, <1000 credits each, analytics-picked topics, trend26 edit, human ending, bigger faces + expressions)
+Voice: Viraj (K24eC7JpUgk8zMtQYrpV), eleven_v4, 1 take each; ONE generation per story incl. IG "फ़ॉलो" CTA lines → igsplit.py. Credits 10,909 for 20 (473–598 each).
+Engine: template3d/dio trend.js + page_tpl2.html + make.sh + qa_full.sh + qa_frames.py (every-frame check); skill skills/bhoole-kisse-trend-edit/SKILL.md.
+| slug | type | YT id | YT publishAt (UTC) | IG (Buffer) |
+|---|---|---|---|---|
+| 01_ramraja | deity + impossible fact | pMs6MRI7QF8 | 2026-12-22 07:13 | 6b1fd830799ad0f88f33f0e8 (22 Dec 07:13) |
+| 02_navkalevar | deity + number | nJkbMkPbdyk | 2026-12-22 14:15 | 6b1fd8319268188c781a7c89 (22 Dec 14:15) |
+| 04_chadar | nature + physics | 0knr-mK10U0 | 2026-12-23 14:17 | queue |
+| 05_mukhauta | animal + danger | BtRgppobntc | 2026-12-24 07:13 | queue |
+| 06_annapurna | deity legend | l0h41O3-QXc | 2026-12-24 14:15 | queue |
+All YT: private + publishAt, cat 27, not for kids, hi, containsSyntheticMedia=true. YouTube daily cap reached (5 uploads 14 Dec). Buffer at 10/10 scheduled. Remaining videos → videos/queue.md.
