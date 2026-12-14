@@ -1,0 +1,14 @@
+== /home/claude/v/26_vivah/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.6 LUFS
+mean_volume: -35.4 dB
+silences_gt1.2s 0
+line LUFS [-15.2, -15.1, -15.1, -15.7, -19.3, -14.9, -15.3, -15.3, -15.2, -15.2, -15.3, -14.6, -14.1, -14.8] spread(excl question) 1.6
+caption onset mean|off| 0.046 max 0.263
+frames 1864 (62.13s)  mean change/frame 2.12  max 90.7
+hard cuts at: 10.87s, 14.97s, 16.73s, 18.50s, 18.70s, 18.73s, 18.77s, 46.20s
+FRAME ISSUES: none
+FIN
