@@ -1,0 +1,14 @@
+== /home/claude/v/29_mangalajodi/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.1 LUFS
+mean_volume: -35.7 dB
+silences_gt1.2s 0
+line LUFS [-15.0, -15.1, -15.6, -15.2, -16.8, -15.2, -14.9, -15.2, -15.3, -15.1, -15.2, -14.6, -14.4, -14.8] spread(excl question) 2.4
+caption onset mean|off| 0.056 max 0.306
+frames 1846 (61.53s)  mean change/frame 1.33  max 36.9
+hard cuts at: 13.63s, 50.33s
+FRAME ISSUES: none
+FIN

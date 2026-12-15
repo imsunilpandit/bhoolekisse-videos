@@ -1,0 +1,14 @@
+== /home/claude/v/33_tiger/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.3 LUFS
+    Peak:       -1.5 dBFS
+music(ducked)     I:         -36.8 LUFS
+mean_volume: -37.4 dB
+silences_gt1.2s 0
+line LUFS [-15.2, -15.5, -15.3, -14.9, -15.4, -17.0, -15.0, -14.8, -15.4, -14.8, -14.7, -14.8, -15.1, -14.3, -14.5] spread(excl question) 1.2
+caption onset mean|off| 0.047 max 0.255
+frames 1794 (59.80s)  mean change/frame 2.12  max 127.7
+hard cuts at: 12.03s, 14.30s, 14.90s, 16.23s, 16.30s, 31.40s, 31.43s, 31.47s, 31.50s, 31.53s, 31.57s, 36.90s, 44.50s, 45.40s, 52.53s
+FRAME ISSUES: none
+FIN
