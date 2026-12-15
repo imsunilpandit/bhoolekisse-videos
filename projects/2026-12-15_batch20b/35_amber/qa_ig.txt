@@ -1,0 +1,14 @@
+== /home/claude/v/35_amber/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.5 dBFS
+music(ducked)     I:         -37.4 LUFS
+mean_volume: -35.5 dB
+silences_gt1.2s 0
+line LUFS [-16.0, -16.9, -15.3, -15.3, -14.6, -18.3, -15.1, -14.6, -15.4, -15.2, -15.0, -15.5, -15.0, -15.2, -14.4] spread(excl question) 2.5
+caption onset mean|off| 0.045 max 0.309
+frames 1894 (63.13s)  mean change/frame 1.41  max 105.0
+hard cuts at: 8.10s, 13.97s, 16.13s, 19.87s, 46.87s
+FRAME ISSUES: none
+FIN

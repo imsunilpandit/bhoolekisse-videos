@@ -29,3 +29,27 @@ After each YouTube upload: videos PUT part=status containsSyntheticMedia=true. I
 | 05_mukhauta | 2026-12-24T07:13:00Z |
 | 06_annapurna | 2026-12-24T14:15:00Z |
 (+ every YouTube-pending row above)
+
+## batch20b pending (YT + IG, slots after batch20 queue, from 1 Jan 2027 14:xx)
+| slug | YT file | IG file |
+|---|---|---|
+| 21_chidambaram | videos/2026-12-15_21_chidambaram_YT.mp4 | videos/2026-12-15_21_chidambaram_IG.mp4 |
+| 22_dugong | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
+| 23_hanuman-dhara | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
+| 24_bar-headed-goose | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
+| 25_frog | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
+| 26_vivah | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
+| 27_bodhi-tree | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
+| 28_bhakra-train | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
+| 29_mangalajodi | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
+| 30_orangutan | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
+| 31_saanp_seedhi | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
+| 32_dhanu | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
+| 33_tiger | videos/2026-12-15_33_tiger_YT.mp4 | videos/2026-12-15_33_tiger_IG.mp4 |
+| 34_kuldhara | videos/2026-12-15_34_kuldhara_YT.mp4 | videos/2026-12-15_34_kuldhara_IG.mp4 |
+| 35_amber | videos/2026-12-15_35_amber_YT.mp4 | videos/2026-12-15_35_amber_IG.mp4 |
+| 36_bagan | videos/2026-12-15_36_bagan_YT.mp4 | videos/2026-12-15_36_bagan_IG.mp4 |
+| 37_yeti | videos/2026-12-15_37_yeti_YT.mp4 | videos/2026-12-15_37_yeti_IG.mp4 |
+| 38_blind-fish | videos/2026-12-15_38_blind-fish_YT.mp4 | videos/2026-12-15_38_blind-fish_IG.mp4 |
+| 39_srirangam | videos/2026-12-15_39_srirangam_YT.mp4 | videos/2026-12-15_39_srirangam_IG.mp4 |
+| 40_gol-gumbaz | videos/2026-12-15_40_gol-gumbaz_YT.mp4 | videos/2026-12-15_40_gol-gumbaz_IG.mp4 |

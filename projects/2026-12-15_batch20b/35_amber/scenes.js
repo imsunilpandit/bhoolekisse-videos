@@ -1,0 +1,64 @@
+var BIGF=1,CAPY=1420;
+// 35 Amber flower of Kutch (Umarsar lignite) — trend26 "macro lab". PALETTE: honey amber + coal black + lab teal. Signature: the glowing amber drop — it falls, seals the flower, and becomes the stone we open with.
+TONE={warm:'rgba(255,170,40,.13)',shadow:'rgba(10,30,40,.22)',k:1};CAPC=['#FFB52E','#6FE0D0'];
+useStyle('tr26',null);const R=k=>P[k];const RAAZ=P[22],OUTRO=P[37];
+KEYW=['करोड़ों','फूल','सूखा,','सड़ा','फल,','गुजरात','कोयले','कच्छ','उमरसर','सुनहरे','पत्थर','पौधा,','आँसू','अंबर','राल,','हवा','पानी','कीटाणु','द्वीप','भूमध्य','एशिया'];
+const SCI=person({female:1,skin:'#c08e64',top:'kurta',topCol:'#e8f0f0',bottom:'pants',botCol:'#2a4a5a',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),shoe:'#2a2018'});
+const SCI2=person({skin:'#9a6a46',top:'kurta',topCol:'#f0f0ea',bottom:'pants',botCol:'#3a3a48',hair:RH.short('#2a2420'),mous:'#2a2420',shoe:'#1a1410'});
+const MIN=person({skin:'#8a5a38',top:'kurta',topCol:'#d8802a',bottom:'pants',botCol:'#4a4038',crown:railCap('#e8c020'),hair:RH.short('#14100c'),shoe:'#1a1410'});
+const LV={};
+function setup(){LV.s=LIVE(SCI,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.9,lsh:.3,lel:-.3,head:.12},ss((lt-.3)/.5)),t,1,.5));LV.sp=LIVE(SCI,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.5)),t,2,.5));
+  LV.s2=LIVE(SCI2,(lt,t)=>idle({rsh:.4,rel:-1.8,lsh:.4,lel:-1.8,head:-.1},t,3,.5));LV.m=LIVE(MIN,(lt,t)=>idle({rsh:.3,rel:-.3,lsh:.2,head:.05},t,4,.6))}
+// ---- world ----
+function lab0(t){skyV(['#081418','#0e2428','#14343a','#0a1a1e']);glowAt(540,820,620,'rgba(255,170,40,.22)');motes(t,26,'rgba(255,200,120,')}
+function bench(){x.fillStyle='#1a2a2e';x.fillRect(-300,1380,W+600,900);x.fillStyle='#2a4448';x.fillRect(-300,1380,W+600,14)}
+function flower(cx,cy,s,t,o={}){x.save();x.translate(cx,cy);x.scale(s,s);x.rotate(Math.sin(t*.6)*.05);x.strokeStyle='#6a5a2a';x.lineWidth=5;x.beginPath();x.moveTo(0,10);x.quadraticCurveTo(-10,80,10,150);x.stroke();
+  const pc=o.fresh?'#f0c060':'#c87a20';for(let i=0;i<5;i++){x.save();x.rotate(i*1.2566+.2);x.fillStyle=shd(pc,(i%2)*-.12);x.beginPath();x.ellipse(0,-38,17,36,0,0,6.28);x.fill();x.strokeStyle='rgba(90,40,0,.4)';x.lineWidth=2;x.beginPath();x.moveTo(0,-6);x.lineTo(0,-64);x.stroke();x.restore()}
+  x.fillStyle='#7a3a10';x.beginPath();x.arc(0,0,14,0,6.28);x.fill();x.fillStyle='#ffd87a';for(let i=0;i<8;i++){x.beginPath();x.arc(Math.cos(i*.785)*20,Math.sin(i*.785)*20,3.5,0,6.28);x.fill()}
+  if(o.fruit){x.fillStyle='#8a4a14';x.beginPath();x.ellipse(60,110,18,26,.4,0,6.28);x.fill();x.strokeStyle='#6a5a2a';x.lineWidth=4;x.beginPath();x.moveTo(6,80);x.quadraticCurveTo(40,84,56,92);x.stroke()}x.restore()}
+function amber(cx,cy,r,t,o={}){x.save();x.translate(cx,cy);x.rotate((o.rot||0)+Math.sin(t*.5)*.04);glowAt(0,0,r*1.6,'rgba(255,170,40,'+(o.glow??.45)+')');const g=x.createRadialGradient(-r*.3,-r*.35,r*.1,0,0,r*1.1);g.addColorStop(0,'#ffe08a');g.addColorStop(.5,'#f0a020');g.addColorStop(1,'#a85a08');x.fillStyle=g;x.beginPath();
+  for(let i=0;i<=24;i++){const a=i/24*6.283,rr0=r*(1+.12*Math.sin(a*3+1)+.06*Math.sin(a*5));i?x.lineTo(Math.cos(a)*rr0*1.15,Math.sin(a)*rr0*.9):x.moveTo(Math.cos(a)*rr0*1.15,Math.sin(a)*rr0*.9)}x.closePath();x.fill();
+  x.save();x.clip();x.globalAlpha=.8;flower(0,-r*.05,r/150,t,{fruit:1});x.restore();x.globalAlpha=1;x.fillStyle='rgba(255,255,255,.35)';x.beginPath();x.ellipse(-r*.45,-r*.4,r*.25,r*.1,-.6,0,6.28);x.fill();
+  for(let i=0;i<6;i++){x.fillStyle='rgba(255,240,200,.5)';x.beginPath();x.arc((hash(i)-.5)*r*1.4,(hash(i+4)-.5)*r,3+hash(i+8)*4,0,6.28);x.fill()}x.restore()}
+function amberS(cx,cy,r,t,o={}){x.fillStyle='#2a3a3e';x.beginPath();x.moveTo(cx-r*.35,cy+r*.7);x.lineTo(cx+r*.35,cy+r*.7);x.lineTo(cx+r*.6,1384);x.lineTo(cx-r*.6,1384);x.closePath();x.fill();x.fillStyle='#c8a040';x.fillRect(cx-r*.5,cy+r*.62,r,r*.12);x.fillStyle='#1a2428';x.fillRect(cx-r*.75,1370,r*1.5,16);amber(cx,cy,r,t,o)}
+function strata(t,glowP=1){const L=[['#d8c8a0',700],['#b89a70',820],['#2a2420',940],['#4a3a2a',1060],['#1a1614',1220],['#6a5440',1360]];x.fillStyle='#e8d8b0';x.fillRect(-300,-300,W+600,1000);L.forEach((l,i)=>{x.fillStyle=l[0];x.beginPath();x.moveTo(-300,l[1]);for(let k=0;k<=12;k++)x.lineTo(-300+k*140,l[1]+Math.sin(k*.9+i)*16);x.lineTo(W+300,H+400);x.lineTo(-300,H+400);x.closePath();x.fill()});
+  for(let i=0;i<14;i++){x.fillStyle='rgba(255,255,255,.06)';x.fillRect(hash(i)*W,960+hash(i+2)*600,40,3)}if(glowP>0)amber(560,1130,46,t,{glow:.6*glowP})}
+function oozeTree(cx,t,p){x.fillStyle='#4a3424';x.fillRect(cx-110,-200,220,1700);x.strokeStyle='rgba(20,10,5,.35)';x.lineWidth=5;for(let i=0;i<10;i++){x.beginPath();x.moveTo(cx-90+i*20,-200);x.quadraticCurveTo(cx-80+i*20+Math.sin(i)*20,600,cx-90+i*20,1500);x.stroke()}
+  const yy=700+Math.min(1,p)*200;x.fillStyle='#f0a020';x.beginPath();x.moveTo(cx+20,620);x.quadraticCurveTo(cx+50,yy-60,cx+40,yy);x.arc(cx+30,yy,26+10*Math.min(1,p),0,Math.PI);x.lineTo(cx+10,640);x.closePath();x.fill();glowAt(cx+30,yy,90,'rgba(255,180,40,.4)')}
+function microbe(px,py,r,t,i){x.save();x.translate(px,py);x.rotate(t*2+i);x.fillStyle='#7ae08a';x.beginPath();x.ellipse(0,0,r,r*.55,0,0,6.28);x.fill();x.strokeStyle='#7ae08a';x.lineWidth=3;for(let k=0;k<6;k++){x.beginPath();x.moveTo(Math.cos(k)*r,Math.sin(k)*r*.55);x.lineTo(Math.cos(k)*r*1.4,Math.sin(k)*r*.8);x.stroke()}x.fillStyle='#1a3a1a';x.beginPath();x.arc(-r*.3,-r*.1,3,0,6.28);x.arc(r*.3,-r*.1,3,0,6.28);x.fill();x.restore()}
+function sea(t){skyV(['#0a2a4a','#145070','#1e6a8a','#2a7a9a']);for(let i=0;i<12;i++){x.strokeStyle='rgba(255,255,255,.08)';x.lineWidth=3;x.beginPath();for(let k=0;k<=20;k++){const px=k*60,py=200+i*150+Math.sin(k*.7+t*1.4+i)*10;k?x.lineTo(px,py):x.moveTo(px,py)}x.stroke()}}
+function landmass(cx,cy,s,col){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle=col;x.beginPath();INDIA.forEach(([u,v],i)=>{const px=(u-.5)*300,py=(v-.5)*330;i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();x.fill();x.restore()}
+// ---- scenes ----
+function S1(lt,t){kb(lt,R(3),1.0,1.25,540,900,540,880,()=>{lab0(t);bench();amberS(540,880,280,t,{rot:lt*.05})});tape(lt<R(1)?'करोड़ों साल पुराना फूल':'आज भी साफ़ दिखता है!',540,250,62,cl(lt/.25))}
+function S2(lt,t){const T=R(7)-R(3);kb(lt,T,1.4,1.0,540,820,540,880,()=>{lab0(t);bench();amberS(540,880,300,t,{glow:.3})});
+  chip('ना सूखा',300,1240,56,lt/.3,'#6FE0D0');chip('ना सड़ा',780,1240,56,(lt-(R(4)-R(3)))/.3,'#6FE0D0');if(lt>R(5)-R(3)){lab('फूल',420,560,50,(lt-(R(5)-R(3)))/.3,'#FFB52E');lab('फल',740,1020,50,(lt-(R(5)-R(3))-.3)/.3,'#FFB52E')}
+  tape(lt<R(5)-R(3)?'ना सूखा… ना सड़ा':'फूल और फल — साथ!',540,250,62,cl(lt/.25))}
+function S3(lt,t){const T=R(10)-R(7);kb(lt,T,1.0,1.5,540,1000,560,1130,()=>{strata(t,ss((lt-1)/.6))});putLive(LV.m,lt,t,180,1500,500,1);
+  tape(lt<R(8)-R(7)?'और ये मिला…':(lt<R(9)-R(7)?'गुजरात की ज़मीन के नीचे':'कोयले की परतों के बीच!'),540,250,60,cl(lt/.25));lab('लिग्नाइट (कोयला)',760,1000,38,(lt-.8)/.4,'#F6E7C8')}
+function S4(lt,t){const b=R(11)-R(10);if(lt<b){lab0(t);indiaMap(540,880,640,lt/.9,[.12,.48],'उमरसर • कच्छ');tape('कच्छ का उमरसर',540,250,66,cl(lt/.25));return}
+  const l=lt-b;kb(l,R(13)-R(11),1.08,1.0,540,1000,540,1000,()=>{skyV(['#8ab0c8','#c8d8d8','#f0e0b8']);glowAt(800,600,400,'rgba(255,240,200,.5)');x.fillStyle='#3a3028';x.fillRect(-300,1100,W+600,300);x.fillStyle='#5a4a38';for(let i=0;i<5;i++)x.fillRect(-300,1120+i*50,W+600,10);x.fillStyle='#a08a68';x.fillRect(-300,1380,W+600,900);
+    putLive(LV.s,l,t,360,1500,620,1);putLive(LV.s2,l,t,820,1500,560,1);const [hx,hy]=handPos(LV.s,360,1500,620,1);amber(hx+10,hy-40,60,t,{glow:.6})});tape(lt<R(12)-R(10)?'वैज्ञानिकों को मिला…':'सुनहरे पत्थर में बंद फूल!',540,250,58,cl(l/.25))}
+function S5(lt,t){kb(lt,R(15)-R(13),1.0,1.1,540,960,540,940,()=>{lab0(t);bench();x.save();x.globalAlpha=.9;x.translate(540,1380);for(let i=0;i<7;i++){x.strokeStyle='#4a6a3a';x.lineWidth=10;x.beginPath();x.moveTo(0,0);x.quadraticCurveTo((i-3)*60,-300,(i-3)*140,-520+Math.abs(i-3)*40);x.stroke();flower((i-3)*140,-540+Math.abs(i-3)*40,.6,t,{fresh:1})}x.restore()});
+  x.save();const p=ss((lt-.9)/.4);x.globalAlpha=p;x.strokeStyle='#E23B3B';x.lineWidth=22;x.lineCap='round';x.beginPath();x.moveTo(240,620);x.lineTo(240+600*p,620+700*p);x.moveTo(840,620);x.lineTo(840-600*p,620+700*p);x.stroke();x.restore();
+  tape(lt<R(14)-R(13)?'ये पौधा…':'अब धरती पर कहीं नहीं!',540,250,64,cl(lt/.25))}
+function S6(lt,t){const b=R(17)-R(15);kb(lt,R(19)-R(15),1.0,1.15,540,900,540,880,()=>{lab0(t);bench();amberS(540,880,260,t)});if(lt<b)qmarks(lt,[[220,640,-.15],[860,600,.15]]);
+  tape(lt<b?'सड़ा क्यों नहीं?':'जवाब: पेड़ के आँसू',540,250,66,cl(lt/.25),lt<b?{}:{fill:'#6FE0D0'})}
+function S7(lt,t){kb(lt,R(22)-R(19),1.08,1.0,540,1000,540,1000,()=>{lab0(t);bench();amber(860,1330,55,t,{glow:.6});putLive(LV.sp,lt,t,400,1500,660,1)});tape(lt<R(20)-R(19)?'आपका अंदाज़ा?':'कमेंट कीजिए 👇',540,250,66,cl(lt/.25))}
+function S8(lt,t){const T=R(25)-R(22);kb(lt,T,1.0,1.1,540,900,560,860,()=>{skyV(['#1a3a2a','#3a6a3a','#8ab060']);pineForest(1100,'#2a4a2a',10,7);oozeTree(480,t,lt/T);x.fillStyle='#3a5a2a';x.fillRect(-300,1380,W+600,900)});
+  tape(lt<R(23)-R(22)?'वो सुनहरा पत्थर = अंबर':(lt<R(24)-R(22)?'यानी पेड़ की राल':'जो पत्थर बन गई'),540,250,60,cl(lt/.25))}
+function S9(lt,t){const T=R(28)-R(25),b=R(26)-R(25);kb(lt,T,1.2,1.0,540,900,540,900,()=>{skyV(['#1a3a2a','#2a5a3a','#6a9a50']);x.fillStyle='#3a2a1a';x.fillRect(-300,1300,W+600,900);flower(540,1080,1.6,t,{fresh:1,fruit:1});
+    const fall=ss(lt/b),dy=-200+fall*1250;if(lt<b+.2){x.fillStyle='#f0a020';x.beginPath();x.ellipse(540,dy,40,54,0,0,6.28);x.fill();glowAt(540,dy,80,'rgba(255,180,40,.5)')}
+    if(lt>b){const k=ss((lt-b)/1.6);x.save();x.globalAlpha=.75*k;const g=x.createRadialGradient(540,1080,20,540,1080,320*k);g.addColorStop(0,'rgba(255,200,80,.6)');g.addColorStop(1,'rgba(220,130,20,.9)');x.fillStyle=g;x.beginPath();x.ellipse(540,1080,330*k,300*k,0,0,6.28);x.fill();x.restore()}});
+  tape(lt<b?'राल टपकी…':(lt<R(27)-R(25)?'फूल पर गिरी':'हवा से पूरी तरह बंद!'),540,250,62,cl(lt/.25))}
+function S10(lt,t){const T=R(31)-R(28);kb(lt,T,1.0,1.06,540,900,540,900,()=>{lab0(t);bench();amberS(540,880,240,t);for(let i=0;i<7;i++){const a=i/7*6.28+t*.4,rr0=380+Math.sin(t*3+i)*30;microbe(540+Math.cos(a)*rr0,880+Math.sin(a)*rr0*1.1,26,t,i)}});
+  chip('ना हवा',290,1260,52,lt/.3,'#6FE0D0','#111',0,cl((lt-.4)/.3));chip('ना पानी',790,1260,52,(lt-(R(29)-R(28)))/.3,'#6FE0D0','#111',0,cl((lt-(R(29)-R(28))-.4)/.3));
+  tape(lt<R(30)-R(28)?'ना हवा, ना पानी':'कीटाणु भी नहीं!',540,250,62,cl(lt/.25))}
+function S11(lt,t){const T=R(35)-R(31),k=ss(lt/T);sea(t);x.save();x.strokeStyle='rgba(255,220,120,.7)';x.lineWidth=4;x.setLineDash([18,14]);x.beginPath();x.moveTo(0,1300);x.lineTo(W,1300);x.stroke();x.setLineDash([]);x.restore();lab('भूमध्य रेखा',860,1350,36,(lt-(R(33)-R(31)))/.4,'#FFB52E');
+  x.fillStyle='#8a7a4a';x.beginPath();x.moveTo(-100,-50);x.lineTo(1180,-50);x.lineTo(1180,420);x.quadraticCurveTo(540,560,-100,380);x.closePath();x.fill();lab('एशिया',540,430,56,(lt-(R(34)-R(31)))/.4,'#F6E7C8');
+  landmass(560,1420-k*620,1.5,'#6a9a4a');amber(560,1420-k*620+40,22,t,{glow:.9});tape(lt<R(32)-R(31)?'उस वक़्त भारत…':'एक अलग द्वीप था!',540,250,64,cl(lt/.25));if(lt>R(34)-R(31)){x.save();x.globalAlpha=.8;x.strokeStyle='#FFB52E';x.lineWidth=8;x.beginPath();x.moveTo(560,1060);x.lineTo(560,700);x.stroke();x.restore()}}
+function S12(lt,t){kb(lt,R(37)-R(35),1.12,1.0,540,960,540,1000,()=>{lab0(t);bench();amberS(560,900,190,t);putLive(LV.s,lt,t,200,1500,520,1);putLive(LV.s2,lt,t,900,1500,500,1)});tape(lt<R(36)-R(35)?'पेड़ के आँसू में बंद फूल':'ये आप जानते थे?',540,250,60,cl(lt/.25))}
+function OUT(lt,t){outroHuman(lt,t,l=>{lab0(t);bench();amberS(540,920,230,t);putLive(LV.sp,9,t,190,1500,460,1)},{cmt:'अंबर',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(37)})}
+const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'push',d:.5},{at:R(7),f:S3,tr:'whip',d:.4},{at:R(10),f:S4,tr:'leak',d:.5},{at:R(13),f:S5,tr:'match',d:.5},{at:R(15),f:S6,tr:'iris2',d:.6},{at:R(19),f:S7,tr:'whip',d:.4},{at:R(22),f:S8,tr:'push',d:.5},{at:R(25),f:S9,tr:'match',d:.5},{at:R(28),f:S10,tr:'whip',d:.4},{at:R(31),f:S11,tr:'leak',d:.5},{at:R(35),f:S12,tr:'push',d:.5},{at:R(37),f:OUT,tr:'leak',d:.6}];
+function events(){ev(0,'drone',.45);ev(.1,'sparkle',.55);ev(R(2),'hit',.6);ev(R(3)-.25,'whoosh',.4);ev(R(3),'pop',.45);ev(R(4),'pop',.45);ev(R(5),'sparkle',.45);ev(R(7)-.25,'whoosh',.4);ev(R(7),'rumble',.45);ev(R(9),'hit',.6);ev(R(10)-.3,'whoosh',.35);ev(R(10)+.4,'pop',.45);ev(R(12),'sparkle',.5);
+  ev(R(13)-.3,'whoosh',.35);ev(R(14),'slap',.55);ev(R(15)-.3,'whoosh',.4);ev(R(16),'riser',.55);ev(R(17),'hit',.55);ev(R(19)-.25,'whoosh',.4);ev(R(22)-.3,'whoosh',.4);ev(R(23),'bubble',.45);ev(R(25)-.25,'whoosh',.35);ev(R(25)+.4,'splash',.45);ev(R(27),'swell',.45);
+  ev(R(28)-.25,'whoosh',.4);ev(R(28)+.4,'pop',.4);ev(R(29)+.4,'pop',.4);ev(R(30),'zap',.4);ev(R(31)-.3,'whoosh',.4);ev(R(31),'wave',.45);ev(R(34),'rumble',.45);ev(R(35)-.25,'whoosh',.4);ev(R(36),'hit',.5);outroHumanEv(R(37),{c:.5})}

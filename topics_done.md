@@ -347,3 +347,30 @@ All YT: private + publishAt, cat 27, not for kids, hi, containsSyntheticMedia=tr
 - 14 Dec batch20 complete: all 20 stories rendered as YT + IG (40 finals, 13-19 MB each, 50-67 s). QA on every final: -14.3…-14.5 LUFS, TP ≤ -1.2 dB, music 20+ LU under voice, line spread 0.6-2.0 LU (whisper/question lines intentionally ~2 LU lower; 03 + 12 re-levelled), caption onset mean 0.04-0.07 s, 0 silences > 1.2 s, qa_frames: no glitch/blank/clipped frames (single dip-to-black frames at dip transitions only; 18_soons IG one 3.3 s calm span). Fixed during QA: 18_soons render crash (negative arc radius → global clamp in trend.js; re-rendered), file size 180 MB → 15-18 MB (final compress step), user's mid-run ask: bigger characters (BIGK 2.15, medium shot), detailed faces + narration-driven expressions + face zoom on whisper lines (trend.js/real.js).
 - Pending uploads: videos/queue.md (15 YT + 18 IG with planned slots 25 Dec → 1 Jan).
 - Old schedules "daily 5 trending scripts" + "weekly analytics report" disabled 13 Dec (user). New daily-20 schedule NOT created (needs the user's OK in a new message) — prompt draft: projects/2026-12-14_batch20/NEW_SCHEDULE_PROMPT.md.
+
+## 2026-12-15 — batch20b (user 14 Dec: "aaj ke 20 aur banado"; resume automatically if limit hits)
+Voice Viraj, eleven_v4, 1 take each incl. IG फ़ॉलो lines. Credits 11,422 for 20 (495–644 each). Topics = unproduced researched scripts, analytics mix. Files videos/2026-12-15_<slug>_{YT,IG}.mp4, metadata projects/2026-12-15_batch20b/<slug>/.
+| slug | type | credits | title |
+|---|---|---|---|
+| 21_chidambaram | deity mystery | 560 | चिदंबरम मंदिर में खाली जगह की पूजा! चिदंबर रहस्यम 🕉️ #shorts |
+| 22_dugong | animal | 589 | डुगोंग: समुद्र में घास चरने वाली गाय, भारत में बस 250 🌊 #shorts |
+| 23_hanuman-dhara | deity + physics | 550 | हनुमान धारा चित्रकूट: पहाड़ से सीधे पूँछ पर गिरती धार 🙏 #shorts |
+| 24_bar-headed-goose | animal record | 554 | 8 घंटे में पूरा हिमालय पार! बार हेडेड गूज़ का राज़ 🪿 #shorts |
+| 25_frog | animal rediscovery | 542 | 40 साल बाद मिला ये मेंढक! देहरादून स्ट्रीम फ्रॉग का राज़ 🐸 #shorts |
+| 26_vivah | deity custom | 575 | विवाह पंचमी पर कई घरों में बेटी की शादी क्यों नहीं होती? #shorts |
+| 27_bodhi-tree | faith + number | 611 | VVIP पेड़: 24 घंटे पहरा, ₹12 लाख खर्च! 🌳 सलामतपुर का बोधि वृक्ष #shorts |
+| 28_bhakra-train | "phir bhi kyon" fact | 627 | भारत की इकलौती फ़्री ट्रेन — 78 साल से टिकट नहीं! 🚂 भाखड़ा-नंगल #shorts |
+| 29_mangalajodi | nature + people | 608 | जो कभी पक्षियों के शिकारी थे, आज रखवाले हैं 🦩 मंगलाजोड़ी, चिल्का #shorts |
+| 30_orangutan | animal news | 644 | ओडिशा के जंगल में 5 ओरंगुटान — जो भारत में होते ही नहीं! 🦧 #shorts |
+| 31_saanp_seedhi | history/culture | 620 | साँप-सीढ़ी असल में मोक्ष का नक्शा था 🎲 ज्ञान चौपड़ का राज़ #shorts |
+| 32_dhanu | festival + number | 597 | धनु जात्रा: 11 दिन कंस का राज, CM पर भी जुर्माना! 👑 #shorts |
+| 33_tiger | animal journey | 594 | 1,000 KM पैदल चला ये बाघ! ओडिशा के देबरीगढ़ तक का सफ़र 🐅 #shorts |
+| 34_kuldhara | myth busted | 591 | "रातों-रात ख़ाली हुआ गाँव" — कुलधरा का असली सच 🏚️ #shorts |
+| 35_amber | science discovery | 559 | करोड़ों साल पुराना फूल, आज भी साफ़! 🌸 कच्छ के अंबर का राज़ #shorts |
+| 36_bagan | fact/time | 526 | यहाँ घड़ी 1 घंटा आगे चलती है! ⏰ असम का 'बागान टाइम' #shorts |
+| 37_yeti | myth busted | 499 | यति का DNA टेस्ट हुआ… 9 में से 8 निकले भालू! सेना वाले पैरों का सच 🐻 #shorts |
+| 38_blind-fish | animal discovery | 495 | असम के कुएँ में मिली बिना आँख, बिना खोपड़ी की मछली! 🐟 #shorts |
+| 39_srirangam | deity legend | 512 | श्रीरंगम का स्वर्ग द्वार साल में सिर्फ़ 1 दिन क्यों खुलता है? 🕉️ #shorts |
+| 40_gol-gumbaz | physics/acoustics | 569 | गोल गुंबज़: एक ताली, सात गूँज! 400 साल पुराना साउंड सिस्टम 🔊 #shorts |
+QA all 40 finals: -14.3…-14.5 LUFS, TP ≤ -1.0 dB, silences 0, caption onset mean 0.04-0.07 s, line spread 1.0-2.6 (whisper lines lower); frame check: only one black frame in 38_blind-fish at 15.5 s.
+Uploads: YouTube throttled 15 Dec (daily cap) → all 20 added to videos/queue.md.

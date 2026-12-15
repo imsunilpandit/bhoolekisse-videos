@@ -1,0 +1,14 @@
+== /home/claude/v/34_kuldhara/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.0 LUFS
+mean_volume: -35.1 dB
+silences_gt1.2s 0
+line LUFS [-15.0, -16.0, -15.1, -15.2, -15.3, -18.5, -14.9, -15.5, -15.7, -15.4, -15.5, -15.4, -14.6, -14.7, -14.9] spread(excl question) 1.4
+caption onset mean|off| 0.055 max 0.294
+frames 1906 (63.53s)  mean change/frame 1.41  max 109.5
+hard cuts at: 5.97s, 7.97s, 8.17s, 13.13s, 15.27s, 33.57s, 33.83s, 35.93s, 50.27s
+FRAME ISSUES: none
+FIN
