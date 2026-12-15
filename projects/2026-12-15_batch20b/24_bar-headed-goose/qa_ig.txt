@@ -1,0 +1,14 @@
+== /home/claude/v/24_bar-headed-goose/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -37.6 LUFS
+mean_volume: -36.3 dB
+silences_gt1.2s 0
+line LUFS [-15.0, -15.2, -15.2, -14.9, -20.1, -15.5, -14.8, -15.6, -15.3, -15.1, -14.9, -15.1, -14.3, -14.7] spread(excl question) 1.3
+caption onset mean|off| 0.070 max 0.348
+frames 1758 (58.60s)  mean change/frame 2.14  max 115.2
+hard cuts at: 7.07s, 12.53s, 13.97s, 22.77s, 27.43s, 39.50s, 47.50s
+FRAME ISSUES: none
+FIN
