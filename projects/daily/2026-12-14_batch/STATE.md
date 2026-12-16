@@ -18,3 +18,5 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - Scene fixes: 03 (small man on rooftops removed), 06, 07, 11, 12, 17 (S7 push→dip), 09, 26, 28, 29, 32, 36, 38.
 - Stills (every 4 s) reviewed by fresh sub-agents twice; all SEVERE fixed → full render queue (/home/claude/v/q.txt).
 - Render order: 16 06 07 11 03 08 15 18 20 12 17 19 23 24 26 27 28 33 34 39 40 09 29 32 36 38. After render: contact-sheet review by fresh agent, then push to videos/.
+- visual_ok + pushed (17 Dec, fresh final review PASS): 16_andal 06_annapurna 11_haathi
+- 07_bhukamp1897 FAIL (stick arm 14-20) → fixed pose, re-render queued

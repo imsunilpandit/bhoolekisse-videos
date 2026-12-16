@@ -7,7 +7,7 @@ const MAN=person({skin:'#b88a62',top:'kurta',topCol:'#e8e0d0',bottom:'dhoti',bot
 const WOM=person({female:1,skin:'#c49470',top:'blouse',topCol:'#6a1a2a',bottom:'saree',botCol:'#7a2a3a',border:'#d8b060',pallu:'#a04050',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),necklace:'#c8a040'});
 const LV={};
 function setup(){LV.m=LIVE(MAN,(lt,t)=>idle({rsh:.22,rel:.1,lsh:.18,lel:.05,head:-.1},t,1,.6));LV.w=LIVE(WOM,(lt,t)=>idle({lsh:.15,lel:.3,rsh:.15,rel:.3,head:-.12},t,2,.6));
-  LV.mq=LIVE(MAN,(lt,t)=>idle({lsh:.14,lel:.3,rsh:.55,rel:1.0,head:.1},t,3,.6))}
+  LV.mq=LIVE(MAN,(lt,t)=>idle({lsh:.15,lel:.3,rsh:.15,rel:.3,head:.1},t,3,.6))}
 const SH=(t,a)=>a*(Math.sin(t*37)*.6+Math.sin(t*53)*.4);
 function hills(t,k=0){skyV(['#5a6a72','#8a9aa0','#c8d0c8']);mist(t,520,.22);ridge(820,160,2,'#5a7a68',2,t);mist(t,820,.25);ridge(1040,150,4,'#3e604c',4,t);pineForest(1100,'#244232',22,5,.7)}
 function village(t,shake){x.save();x.translate(SH(t,shake),SH(t+1,shake*.6));for(let i=0;i<4;i++)hut(170+i*250,1300,.85,'#b89a74','#5a4a3a');x.restore();x.fillStyle='#4a6a3e';x.fillRect(-200,1300,W+400,800);x.fillStyle='rgba(0,0,0,.12)';x.fillRect(-200,1300,W+400,8)}
