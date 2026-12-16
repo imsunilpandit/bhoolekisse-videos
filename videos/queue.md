@@ -7,14 +7,14 @@
 ## URGENT replacements (old defective YouTube uploads moved to private + publishAt 2027 with title "[OLD – delete]"; user should delete them in Studio)
 | slug | old YT id | new YT id | slot (UTC) | IG Buffer |
 |---|---|---|---|---|
-| 01_ramraja | pMs6MRI7QF8 | giRsIqVJuh4 (uploaded 16 Dec via Windsor; containsSyntheticMedia still to set) | 2026-12-22T07:13Z | 6b1fd830799ad0f88f33f0e8 asset replaced ✔ |
-| 02_navkalevar | nJkbMkPbdyk | TODO upload | 2026-12-22T14:15Z | 6b1fd8319268188c781a7c89 asset replaced ✔ |
-| 04_chadar | 0knr-mK10U0 | TODO upload | 2026-12-23T14:17Z | none yet |
-| 05_mukhauta | BtRgppobntc | TODO upload | 2026-12-24T07:13Z | 6b2283621c9b4bb50e176664 asset replaced ✔ |
+| 01_ramraja | pMs6MRI7QF8 | giRsIqVJuh4 ✔ (synthetic flag set 17 Dec) | 2026-12-22T07:13Z | 6b1fd830799ad0f88f33f0e8 asset replaced ✔ |
+| 02_navkalevar | nJkbMkPbdyk | n1kC-beFwkU ✔ (17 Dec, synthetic set) | 2026-12-22T14:15Z | 6b1fd8319268188c781a7c89 asset replaced ✔ |
+| 04_chadar | 0knr-mK10U0 | MCgt4Xf-C5k ✔ (17 Dec, synthetic set) | 2026-12-23T14:17Z | none yet |
+| 05_mukhauta | BtRgppobntc | TODO upload (Zapier throttled 17 Dec after 2 uploads) | 2026-12-24T07:13Z | 6b2283621c9b4bb50e176664 asset replaced ✔ |
 | 06_annapurna | l0h41O3-QXc | TODO (after re-render + review) | 2026-12-24T14:15Z | 6b22836372d72990ef2f0ef2 moved to DRAFT (old file) |
 | 07_bhukamp1897 | AdLX6MShLBY | TODO (after re-render + review) | 2026-12-26T07:15Z | 6b228363da34eb853dbbbaa0 moved to DRAFT (old file) |
 | 11_haathi | vDNereE0_tk | TODO (after re-render + review) | 2026-12-30T07:11Z | 6b228364510f451b2dcab334 moved to DRAFT (old file) |
-Upload limits: Zapier YouTube ~5/day; Windsor youtube_upload_video only 1/day (free plan). Do 02, 04, 05 first.
+Upload limits: Zapier YouTube ~5/day; Windsor youtube_upload_video only 1/day (free plan). 02 + 04 done 17 Dec; 05 next. Buffer full (10 scheduled) on 17 Dec 05:00 IST.
 YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned slots = 2 public/day (12:4x / 19:4x IST).
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
 After each YouTube upload: videos PUT part=status containsSyntheticMedia=true. Instagram: same slot as YouTube via Buffer (reel, isAiGenerated true) when a Buffer slot is free.
