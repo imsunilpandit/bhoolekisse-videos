@@ -1,4 +1,8 @@
 # Upload queue (drain this first every run)
+> FIX-SESSION HOLD (16 Dec): all 40 videos of batch20/batch20b are being re-rendered after a visual audit (another session). Do NOT upload any videos/2026-12-14_* or 2026-12-15_* file unless its slug is listed under 'FIXED + re-reviewed' below. Already-scheduled items using old (defective) files: YT 01,02,04,05,06,07,11 and Buffer 01,02,05,06,07,11 — the fix session replaces them.
+
+## FIXED + re-reviewed (safe to upload)
+(none yet)
 YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned slots = 2 public/day (12:4x / 19:4x IST).
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
 After each YouTube upload: videos PUT part=status containsSyntheticMedia=true. Instagram: same slot as YouTube via Buffer (reel, isAiGenerated true) when a Buffer slot is free.
