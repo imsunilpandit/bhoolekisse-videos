@@ -1,0 +1,14 @@
+# STATE — fix backlog of batch20 (projects/2026-12-14_batch20) + batch20b (projects/2026-12-15_batch20b)
+Started 17 Dec 2026 (IST) by the daily-20 run. Rule: finish this before starting a new 20-batch.
+Audio: audio_vault/2026-12-14_batch20/ and audio_vault/2026-12-14_batch20b/ (NOTE: 20b voices live in ..._batch20b of 14 Dec).
+Prep helper: /home/claude/v/prep.sh logic = prep_voice.py → igsplit.py → levellines.py (AV=<audio dir> for 20b).
+Render ≈ 4.5 min per platform on 2 CPUs.
+
+Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
+| slug | stage | note |
+|---|---|---|
+| 01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi | pushed (visual_ok 16 Dec) | upload replacements 02,04,05 |
+| 14_kanyakumari | pushed, needs re-review | |
+| 25_frog 35_amber 37_yeti | visual_ok (audit OK) | |
+| 03 06 07 08 09 11 15 16 18 20 23 24 26 27 28 29 32 33 34 36 38 39 40 | scenes_fixed (03d0ed9) → rendering 17 Dec | |
+| 12_bargad 17_ghati 19_zawar | needs scene fix (continue_qa) | |
