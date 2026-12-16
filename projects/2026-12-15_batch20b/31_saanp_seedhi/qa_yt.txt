@@ -8,7 +8,8 @@ mean_volume: -36.1 dB
 silences_gt1.2s 0
 line LUFS [-15.0, -16.3, -15.2, -15.8, -17.5, -14.9, -15.0, -15.1, -15.3, -15.2, -14.9, -15.2, -14.3, -14.8] spread(excl question) 2.0
 caption onset mean|off| 0.063 max 0.300
-frames 1912 (63.73s)  mean change/frame 1.79  max 58.6
+frames 1912 (63.73s)  mean change/frame 1.86  max 58.6
 hard cuts at: 10.67s, 15.83s, 53.10s
-FRAME ISSUES: none
+FRAME ISSUES:
+   BLACK frame 1904 (63.47s)
 FIN
