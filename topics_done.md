@@ -268,10 +268,10 @@ Instagram (Buffer, bhoolekisse) SCHEDULED at those same times: posts 6b19574166e
 |---|---|---|---|---|---|
 | km | खरमास, सूर्य रथ में गधे | dawn gold, zodiac wheel | 2026-12-17 07:17 | VQ4RJuyuWOs | 6b19799072e5db6bb910c996 |
 | bm | बिजली महादेव, कुल्लू | storm violet, lightning | 2026-12-17 14:19 | 9EM3mNrQdIY | 6b19799172e5db6bb910c9cb |
-| kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | Bjky18XNuFU | pending (Buffer 10-post limit) |
-| rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | toSja-G1LRE | pending |
-| kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | jY7VKqmRTqQ | pending |
-| wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | xD83cszxj7s | pending |
+| kt | कोंगथोंग सीटी गाँव | green mist, tune ribbon | 2026-12-18 07:21 | Bjky18XNuFU | 6b22a1ca66e21c629ae98304 |
+| rt | रत्नेश्वर महादेव झुका मंदिर | ghat dusk, protractor | 2026-12-18 14:23 | toSja-G1LRE | 6b22a1ca3c9f9dc86c65a25d |
+| kc | खीचन कुरजां | desert dawn, migration map | 2026-12-19 07:13 | jY7VKqmRTqQ | 6b22a1cba6454a97727a914e |
+| wz | वूट्ज़ स्टील नैनोट्यूब | forge orange, microscope | 2026-12-19 14:17 | xD83cszxj7s | 6b22a1cb5706401b798ca0bc |
 | gj | गीता जयंती, 18 का रहस्य | Kurukshetra dust gold | 2026-12-20 07:09 | 8m6geJMTkLs | pending |
 | kn | कोणार्क पहिया घड़ी | sandstone sunset, sundial | 2026-12-20 14:11 | kmtxyXjtIPE | pending |
 | ck | चिल्लई कलां काँगड़ी | snow night, thermal view | 2026-12-21 07:15 | t7tS68kT79s | pending |
@@ -383,3 +383,4 @@ Uploads (YouTube via Zapier, private + publishAt, cat 27, not for kids, hi, cont
 - 11_haathi vDNereE0_tk 2026-12-30T07:11Z · IG Buffer 6b228364510f451b2dcab334 same time
 - IG only (YT already scheduled): 05_mukhauta 6b2283621c9b4bb50e176664 2026-12-24T07:13Z; 06_annapurna 6b22836372d72990ef2f0ef2 2026-12-24T14:15Z
 Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used this run).
+- 2026-12-16 IG (Buffer) scheduled: kt, rt, kc, wz. gj, kn on 17 Dec and ck, jw on 18 Dec (send_later, Buffer 10-post limit).
