@@ -21,3 +21,4 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - visual_ok + pushed (17 Dec, fresh final review PASS): 16_andal 06_annapurna 11_haathi
 - 07_bhukamp1897 FAIL (stick arm 14-20) → fixed pose, re-render queued
 - visual_ok + pushed: 03_jharia 07_bhukamp1897 08_sohra 18_soons; 15_kuttanad FAIL (arm off-frame 24s, end-card overlap) → fixed, re-queued
+- visual_ok + pushed: 20_ballast; 15_kuttanad FAIL again (S6 overlap) → fixed, re-queued

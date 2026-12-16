@@ -36,7 +36,7 @@ function S4(lt,t){const T8=R(8)-R(7);rainSky(t,1);x.fillStyle='rgba(10,20,20,.35
   else{const l=lt-T8;kb(l,5,1.0,1.08,540,1100,540,1060,()=>{rainSky(t);water(1150,t);palms(1150,8,3,.8);paddy(1300,1380,t);putLive(LV.fs,l,t,540,1500,640,1)});tape('भारत की सबसे नीची जगह',540,250,62,cl(l/.25));lab('खेती की विश्व धरोहर (FAO, 2013)',540,420,40,(l-(R(9)-R(8)))/.4,'#7CF0B0')}}
 function S5(lt,t){kb(lt,R(15)-R(11),1.0,1.12,520,1150,500,1100,()=>{section(t,{lake:860});for(let i=0;i<4;i++){const yy=940+i*110;arrowL(250,yy,420,yy,ss((lt-.3-i*.1)/.4),'rgba(140,220,255,.9)',8)}putLive(LV.w,lt,t,860,1378,430,1)});qmarks(lt,[[760,820,-.1]]);
   tape('डूबते क्यों नहीं?',540,250,72,cl(lt/.25));if(lt>R(13)-R(11))lab('जवाब: मिट्टी की दीवारों में…',540,420,46,(lt-(R(13)-R(11)))/.35)}
-function S6(lt,t){kb(lt,R(19)-R(15),1.06,1.0,540,1100,540,1100,()=>{rainSky(t);water(1150,t);palms(1150,7,8,.9);boat(220,1180,.7,t);paddy(1300,1380,t);putLive(LV.wn,lt,t,420,1500,620,1);putLive(LV.fs,lt,t,620,1500,640,1)})}
+function S6(lt,t){kb(lt,R(19)-R(15),1.06,1.0,540,1100,540,1100,()=>{rainSky(t);water(1150,t);palms(1150,7,8,.9);boat(220,1180,.7,t);paddy(1300,1380,t);putLive(LV.wn,lt,t,330,1500,620,1);putLive(LV.f,lt,t,750,1500,640,1)})}
 function S7(lt,t){const Tb=R(22)-R(19),Tc=R(23)-R(19);const bw=ss((lt-(R(21)-R(19))+.2)/1.2);const lv=lt<Tc?900:900+ss((lt-Tc)/2.5)*420;
   x.save();x.filter='sepia(.55)';section(t,{lake:lv,paddy:0,bund:bw});x.restore();
   if(lt>Tc-.3){const by=lv-40;chakram(530,by-150,110,t);putLive(LV.p,lt,t,470,by-30,260,1);putLive(LV.p,lt+.3,t,600,by-30,260,1)}
