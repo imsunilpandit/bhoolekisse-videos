@@ -7,10 +7,10 @@ const BOY=person({skin:'#b07a50',top:'kurta',topCol:'#e8a020',bottom:'pants',bot
 const WOM=person({female:1,skin:'#c08a60',top:'blouse',topCol:'#6a2a8a',bottom:'saree',botCol:'#2a8a7a',border:'#f0c020',pallu:'#2a8a7a',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),bindi:1,necklace:'#d4a017'});
 const MAN=person({skin:'#9a6a46',top:'kurta',topCol:'#f0ece0',bottom:'pants',botCol:'#4a4a58',hair:RH.short('#120e0c'),mous:'#120e0c',shoe:'#2a2018'});
 const SUL=person({skin:'#c8946a',top:'kurta',topCol:'#2a5a3a',bottom:'pants',botCol:'#e8dcc0',crown:turban('#f0ece0'),beard:'#1a1410',mous:'#1a1410',hair:RH.short('#1a1410'),necklace:'#d4a017',shoe:'#5a2a1a',shawl:'#c9a227'});
-const LV={};
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
 function setup(){LV.k=LIVE(BOY,(lt,t)=>{const c=Math.max(0,Math.sin(t*9));return idle({rsh:.42+.3*c,rel:-2.35,lsh:.42+.3*c,lel:-2.35,head:-.08},t,1,.5)});
-  LV.w=LIVE(WOM,(lt,t)=>idle(smoothPose({},{rsh:.55,rel:-2.4,lsh:.3,lel:-.3,head:.12},ss((lt-.2)/.5)),t,2,.5));
-  LV.m=LIVE(MAN,(lt,t)=>idle(smoothPose({},{lsh:.6,lel:-2.6,rsh:.2,head:-.12},ss((lt-.4)/.5)),t,3,.5));LV.mp=LIVE(MAN,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.5)),t,4,.5));
+  LV.w=LIVE(WOM,(lt,t)=>idle(smoothPose({},{rsh:.25,rel:-2.5,lsh:.2,lel:-.2,head:.12},ss((lt-.2)/.5)),t,2,.5));
+  LV.m=LIVE(MAN,(lt,t)=>idle(smoothPose({},{lsh:.28,lel:-2.6,rsh:.15,head:-.12},ss((lt-.4)/.5)),t,3,.5));LV.mp=LIVE(MAN,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,4,.5));
   LV.ms=LIVE(MAN,(lt,t)=>idle(smoothPose({},{lsh:.5,lel:-2.5,rsh:.4,rel:-2.4,head:.05},ss((lt-.3)/.5)),t,5,.5));
   LV.s=LIVE(SUL,(lt,t)=>idle(smoothPose({},{rsh:.5,rel:-1.4,lsh:.2,lel:.1,head:-.05},ss((lt-.3)/.6)),t,6,.4))}
 // ---- world ----
@@ -64,10 +64,10 @@ function S9(lt,t){const T=R(29)-R(25);x.fillStyle='#14121c';x.fillRect(0,0,W,H);
   if(lt<R(26)-R(25)){for(let i=0;i<14;i++){const ang=i/14*6.28,u=(lt*1.2)%1;x.fillStyle='rgba(106,240,255,'+(.6*(1-u))+')';x.beginPath();x.arc(cx+Math.cos(ang)*u*r*.9,cy+Math.sin(ang)*u*r*.9,8,0,6.28);x.fill()}}
   else{for(let i=0;i<18;i++){const ang=a0-i*.07;x.fillStyle='rgba(106,240,255,'+(1-i/18)+')';x.beginPath();x.arc(cx+Math.cos(ang)*(r-8),cy+Math.sin(ang)*(r-8),12-i*.4,0,6.28);x.fill()}
     if(showTrain){x.save();x.translate(cx+Math.cos(a0)*(r+70),cy+Math.sin(a0)*(r+70));x.rotate(a0+Math.PI/2);x.scale(1.7,1.7);x.fillStyle='#FFB84A';rr(-40,-26,80,52,10);x.fill();x.fillStyle='#1a1a2a';x.fillRect(-28,-16,20,16);x.fillRect(8,-16,20,16);x.restore()}}
-  lab('ऊपर से देखिए',540,1320,46,lt/.4,'#e8e0cc');tape(lt<R(26)-R(25)?'आवाज़ बिखरती नहीं…':(lt<R(27)-R(25)?'दीवार से चिपककर…':'जैसे गोल पटरी पर ट्रेन!'),540,250,62,cl(lt/.25))}
+  lab('ऊपर से देखिए',540,405,46,lt/.4,'#e8e0cc');tape(lt<R(26)-R(25)?'आवाज़ बिखरती नहीं…':(lt<R(27)-R(25)?'दीवार से चिपककर…':'जैसे गोल पटरी पर ट्रेन!'),540,250,62,cl(lt/.25))}
 function S10(lt,t){const T=R(32)-R(29),p=ss(lt/1.6);kb(lt,T,1.06,1.0,540,980,540,1000,()=>{interior(t);soundPath(p,t);if(lt>R(30)-R(29))rings(540,900,t,5,.8);putLive(LV.w,lt,t,200,1500,560,1);putLive(LV.ms,lt,t,860,1500,560,1)});
   tape(lt<R(30)-R(29)?'घूमकर… सामने!':(lt<R(31)-R(29)?'बार-बार लौटकर…':'गूँज बन जाती है!'),540,250,66,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{deccanSky(t,1);gumbaz(540,1380,1.0,t);x.fillStyle='#6a5a48';x.fillRect(-300,1380,W+600,900);putLive(LV.k,9,t,250,1500,460,1);putLive(LV.w,9,t,540,1500,560,1);putLive(LV.m,9,t,840,1500,560,1)},{cmt:'गूँज',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(32)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{deccanSky(t,1);gumbaz(540,1380,1.0,t);x.fillStyle='#6a5a48';x.fillRect(-300,1380,W+600,900);putLive(LV.k,9,t,180,1500,460,1);putLive(LV.w,9,t,470,1500,560,1);putLive(LV.m,9,t,870,1500,560,1)},{cmt:'गूँज',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(32)})}
 const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'push',d:.5},{at:R(6),f:S3,tr:'whip',d:.4},{at:R(9),f:S4,tr:'leak',d:.5},{at:R(13),f:S5,tr:'dip',d:.5},{at:R(15),f:S6,tr:'match',d:.5},{at:R(20),f:S7,tr:'iris2',d:.6},{at:R(22),f:S8,tr:'push',d:.5},{at:R(25),f:S9,tr:'fade',d:.5},{at:R(29),f:S10,tr:'whip',d:.4},{at:R(32),f:OUT,tr:'leak',d:.6}];
 function events(){ev(.2,'click',.7);for(let i=0;i<7;i++)ev(R(2)+i*.3,'click',.5-i*.05);ev(R(2),'hit',.5);ev(R(3)-.3,'whoosh',.35);ev(R(3),'drone',.4);ev(R(5),'sparkle',.5);ev(R(6)-.3,'whoosh',.4);ev(R(6),'hit',.5);ev(R(7),'hit',.5);ev(R(8),'boom',.5);
   ev(R(9)-.3,'whoosh',.4);ev(R(10),'hit',.6);ev(R(11),'tick',.4);ev(R(12),'tick',.4);ev(R(13),'drone',.45);ev(R(14),'riser',.5);ev(R(15),'hit',.55);ev(R(20)-.3,'whoosh',.4);ev(R(21),'stone',.4);ev(R(22)-.3,'whoosh',.35);ev(R(24),'sparkle',.4);ev(R(25)-.3,'whoosh',.35);ev(R(28),'train',.4);ev(R(29)-.3,'whoosh',.4);ev(R(30),'swell',.45);ev(R(31),'boom',.5);outroHumanEv(R(32),{c:.5})}

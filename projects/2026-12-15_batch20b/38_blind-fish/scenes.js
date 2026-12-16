@@ -6,10 +6,10 @@ KEYW=['आँखें,','रंग','खोपड़ी','कुएँ','कर
 const GARO=person({female:1,skin:'#a87a52',top:'blouse',topCol:'#2a3a7a',bottom:'saree',botCol:'#a01a2a',border:'#f0c020',pallu:'#a01a2a',hair:RH.bun('#0e0a08'),hairBack:RH.bunBack('#0e0a08'),necklace:'#e04030'});
 const DOC=person({skin:'#b08458',top:'kurta',topCol:'#e8eef0',bottom:'pants',botCol:'#33384a',hair:RH.short('#120e0c'),shoe:'#2a2018'});
 const BOY=person({skin:'#a87a52',top:'kurta',topCol:'#e0a020',bottom:'pants',botCol:'#2a3a4a',hair:RH.short('#0e0a08'),u:105,shoe:'#2a2018'});
-const LV={};
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
 function setup(){LV.g=LIVE(GARO,(lt,t)=>idle({rsh:1.7+.35*Math.sin(t*2.4),rel:-.6,lsh:1.6+.35*Math.sin(t*2.4+3),lel:-.6,head:.15},t,1,.6));// pulling rope
-  LV.gs=LIVE(GARO,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.5)),t,2,.6));LV.d=LIVE(DOC,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.7,lsh:.15,head:.12},ss((lt-.2)/.5)),t,3,.6));
-  LV.dp=LIVE(DOC,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.5)),t,4,.6));LV.dq=LIVE(DOC,(lt,t)=>idle({head:-.1,lsh:.3,lel:-1.6,rsh:.2},t,5,.6));
+  LV.gs=LIVE(GARO,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,2,.6));LV.d=LIVE(DOC,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.7,lsh:.15,head:.12},ss((lt-.2)/.5)),t,3,.6));
+  LV.dp=LIVE(DOC,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,4,.6));LV.dq=LIVE(DOC,(lt,t)=>idle({head:-.1,lsh:.3,lel:-1.6,rsh:.2},t,5,.6));
   LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:.6,rel:-1.8,lsh:.6,lel:-1.8,head:.2},ss((lt-.3)/.5)),t,6,.6))}
 // ---- world ----
 function fish(cx,cy,s,t,o={}){x.save();x.translate(cx,cy);x.scale(s*(o.flip?-1:1),s);const w=Math.sin(t*6)*.12;x.rotate(Math.sin(t*1.3)*.05);
@@ -51,7 +51,7 @@ function S1(lt,t){const T=R(3);water(t);glowAt(540,820,520,'rgba(92,242,224,.18)
   tape(lt<R(1)?'न आँखें…':(lt<R(2)?'न रंग…':'खोपड़ी की छत नहीं!'),540,250,68,cl(lt/.25))}
 function S2(lt,t){const T=R(5)-R(3),u=ss(lt/T);kb(lt,T,1.0,1.08,540,1000,600,960,()=>{garoSky(t);well(700,1500,1.1);bucket(700,1400-260*u,1.0,t,1);putLive(LV.g,lt,t,300,1500,620,1)});
   tape(lt<R(4)-R(3)?'ये मछली मिली…':'गाँव के कुएँ में!',540,250,70,cl(lt/.25))}
-function S3(lt,t){const T=R(7)-R(5);kb(lt,T,1.05,1.0,540,960,540,1000,()=>{garoSky(t);strata(t);for(let i=0;i<4;i++){x.save();x.globalAlpha=.5;fish(260+i*200,1380+i*150,.4,0,{});x.restore()}putLive(LV.dp,lt,t,820,1500,560,1)});
+function S3(lt,t){const T=R(7)-R(5);kb(lt,T,1.05,1.0,540,960,540,1000,()=>{garoSky(t);strata(t);x.save();x.fillStyle='rgba(50,120,160,.9)';x.beginPath();x.ellipse(480,1660,430,140,0,0,6.28);x.fill();x.strokeStyle='rgba(150,210,230,.5)';x.lineWidth=4;x.stroke();x.clip();for(let i=0;i<4;i++){fish(250+i*160+Math.sin(t+i)*20,1630+(i%2)*60,.38,0,{})}x.restore();putLive(LV.dp,lt,t,800,1262,520,1)});
   lab('करोड़ों साल पुराना वंश',540,520,60,lt/.5,'#FFD24A');tape(lt<R(6)-R(5)?'इसका ख़ानदान…':'करोड़ों साल पुराना!',540,250,68,cl(lt/.25))}
 function S4(lt,t){const T=R(10)-R(7);kb(lt,T,1.08,1.0,540,900,540,960,()=>{x.fillStyle='#e8ecea';x.fillRect(-300,-300,W+600,H+600);x.fillStyle='#c8d0cc';x.fillRect(-300,1280,W+600,900);x.fillStyle='#8a9a94';x.fillRect(-300,1280,W+600,14);
   putLive(LV.d,lt,t,380,1500,640,1);x.fillStyle='rgba(180,230,240,.35)';rr(640,760,260,300,30);x.fill();x.strokeStyle='#cfe8f0';x.lineWidth=5;rr(640,760,260,300,30);x.stroke();x.fillStyle='rgba(40,120,140,.35)';x.fillRect(650,860,240,190);fish(770,950,.45,t,{flip:Math.floor(t*.5)%2})});
@@ -70,6 +70,6 @@ function S9(lt,t){const T=R(24)-R(22);water(t,1);glowAt(700,800,500,'rgba(92,242
 function S10(lt,t){const T=R(26)-R(24);kb(lt,T,1.06,1.0,540,1000,540,1000,()=>{garoSky(t);well(200,1350,.6);well(880,1350,.6);well(540,1420,.8);putLive(LV.gs,lt,t,300,1500,560,1);putLive(LV.k,lt,t,780,1500,440,1)});
   const p=(lt-(R(25)-R(24)))/.3;lab('0',200,980,110,p,'#FF7A9A');lab('0',880,980,110,p-.15,'#FF7A9A');tape(lt<R(25)-R(24)?'पड़ोस के कुओं में?':'एक भी नहीं!',540,250,72,cl(lt/.25))}
 function OUT(lt,t){outroHuman(lt,t,l=>{garoSky(t);well(540,1420,.9);putLive(LV.gs,9,t,240,1500,560,1);putLive(LV.d,9,t,820,1500,580,1)},{cmt:'वाह असम',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(26)})}
-const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'leak',d:.5},{at:R(5),f:S3,tr:'push',d:.5},{at:R(7),f:S4,tr:'whip',d:.4},{at:R(10),f:S5,tr:'dip',d:.5},{at:R(12),f:S6,tr:'iris2',d:.6},{at:R(17),f:S7,tr:'match',d:.5},{at:R(19),f:S8,tr:'fade',d:.5},{at:R(22),f:S9,tr:'push',d:.5},{at:R(24),f:S10,tr:'whip',d:.4},{at:R(26),f:OUT,tr:'leak',d:.6}];
+const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'leak',d:.5},{at:R(5),f:S3,tr:'push',d:.5},{at:R(7),f:S4,tr:'whip',d:.4},{at:R(10),f:S5,tr:'fade',d:.5},{at:R(12),f:S6,tr:'iris2',d:.6},{at:R(17),f:S7,tr:'match',d:.5},{at:R(19),f:S8,tr:'fade',d:.5},{at:R(22),f:S9,tr:'push',d:.5},{at:R(24),f:S10,tr:'whip',d:.4},{at:R(26),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'bubble',.5);ev(.1,'hit',.6);ev(R(1),'hit',.55);ev(R(2),'boom',.6);ev(R(3)-.3,'whoosh',.4);ev(R(3),'water',.5);ev(R(4),'splash',.5);ev(R(5)-.3,'whoosh',.4);ev(R(6),'rumble',.45);ev(R(7)-.2,'whoosh',.4);ev(R(7),'hit',.6);ev(R(9),'tick',.4);
   ev(R(10),'drone',.5);ev(R(11),'riser',.5);ev(R(12),'hit',.55);ev(R(12)+.3,'water',.4);ev(R(17)-.3,'whoosh',.35);ev(R(17),'tick',.4);ev(R(19),'drone',.45);ev(R(20),'hit',.5);ev(R(22)-.3,'whoosh',.35);ev(R(23),'sparkle',.5);ev(R(24)-.2,'whoosh',.4);ev(R(25),'boom',.55);ev(R(25)+.15,'stamp',.4);outroHumanEv(R(26),{c:.5})}

@@ -10,7 +10,7 @@ const WOMAN=person({female:1,skin:'#b8865e',top:'kurta',topCol:'#d8a020',bottom:
 const TT=person({skin:'#a07450',top:'kurta',topCol:'#1a1a22',bottom:'pants',botCol:'#1a1a22',crown:railCap('#1a1a22'),mous:'#14100c',hair:RH.short('#14100c'),shoe:'#0a0a0a'});
 const WORK=person({skin:'#8a5a38',top:'kurta',topCol:'#c8b89a',bottom:'dhoti',botCol:'#d8ccb0',crown:turban('#e8e0d0'),mous:'#14100c',hair:RH.short('#14100c')});
 const LV={};
-function setup(){LV.el=LIVE(ELDER,(lt,t)=>idle({rsh:.3,rel:-.6,lsh:.2,head:.05},t,1,.6));LV.elP=LIVE(ELDER,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,2,.6));
+function setup(){LV.el=LIVE(ELDER,(lt,t)=>idle({rsh:.3,rel:-.6,lsh:.2,head:.05},t,1,.6));LV.elP=LIVE(ELDER,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.0,head:.1},ss((lt-.4)/.5)),t,2,.6));
   LV.boy=LIVE(BOY,(lt,t)=>idle({rsh:2.3+.25*Math.sin(t*6),rel:.3,head:-.1},t,3,.7));LV.girl=LIVE(GIRL,(lt,t)=>idle({lsh:2.2+.25*Math.sin(t*6+1),lel:.3,head:.1},t,4,.7));
   LV.boyS=LIVE(BOY,(lt,t)=>idle({rsh:.2,lsh:.2,head:-.15},t,5,.6));LV.wo=LIVE(WOMAN,(lt,t)=>idle({rsh:.5,rel:-1.4,lsh:.2,head:-.08},t,6,.6));
   LV.tt=LIVE(TT,(lt,t)=>idle({rsh:.6,rel:-1.5,lsh:.2},t,7,.5));
@@ -42,10 +42,10 @@ function interior(t){x.fillStyle='#7a4a22';x.fillRect(0,0,W,H);x.strokeStyle='rg
 // ---- scenes ----
 function S1(lt,t){hills(t);ground('#8a8a5a');rails(1300,t,0);train(t,1300,420,1.05,{heads:1});x.fillStyle='rgba(0,0,0,.06)';
   tape(lt<R(1)?'भारत की एक ट्रेन…':'टिकट ही नहीं लगता!',540,250,68,cl(lt/.25));ticket(540,620,(lt-R(1))/.4,(lt-R(1)-.5))}
-function S2(lt,t){kb(lt,R(5)-R(2),1.0,1.08,540,1000,540,960,()=>{interior(t);putLive(LV.tt,lt,t,330,1500,600,1);putLive(LV.boyS,lt,t,760,1500,440,1)});
-  {const p=ss(lt/.4);x.save();x.globalAlpha=p;x.strokeStyle='#E23B3B';x.lineWidth=12;const [cx,f,h]=bigT(330,1500,600);x.beginPath();x.moveTo(cx-120,f-h*.9);x.lineTo(cx+120,f-h*.55);x.moveTo(cx+120,f-h*.9);x.lineTo(cx-120,f-h*.55);x.stroke();x.restore()}
-  factCard('1','न टीटी',380,440,lt/.35,46);factCard('2','न रिज़र्वेशन',380,560,(lt-(R(3)-R(2)))/.35,46);if(lt>R(4)-R(2))countTo(78,' साल से मुफ़्त!',540,720,84,(lt-(R(4)-R(2)))/.6,'#FFC23A')}
-function S3(lt,t){const T=R(8)-R(5);kb(lt,T,1.4,1.15,300,1000,760,1040,()=>{hills(t,{sep:lt>R(7)-R(5)});ground();rails(1300,t,0);coach(-40,1300,560,320,t);coach(560,1300,560,320,t);putLive(LV.el,lt,t,700,1500,600,1)});
+function S2(lt,t){kb(lt,R(5)-R(2),1.0,1.08,540,1000,540,960,()=>{interior(t);putLive(LV.tt,lt,t,300,1500,560,1);putLive(LV.boyS,lt,t,780,1500,420,1)});
+  {const p=ss(lt/.4);x.save();x.globalAlpha=p;x.strokeStyle='#E23B3B';x.lineWidth=12;const [cx,f,h]=bigT(300,1500,560);x.beginPath();x.moveTo(cx-120,f-h*.9);x.lineTo(cx+120,f-h*.55);x.moveTo(cx+120,f-h*.9);x.lineTo(cx-120,f-h*.55);x.stroke();x.restore()}
+  factCard('1','न टीटी',380,440,lt/.35,46);factCard('2','न रिज़र्वेशन',380,560,(lt-(R(3)-R(2)))/.35,46);if(lt>R(4)-R(2))countTo(78,' साल से मुफ़्त!',700,780,72,(lt-(R(4)-R(2)))/.6,'#FFC23A')}
+function S3(lt,t){const T=R(8)-R(5);kb(lt,T,1.4,1.15,600,1000,640,1040,()=>{hills(t,{sep:lt>R(7)-R(5)});ground();rails(1300,t,0);coach(-40,1300,560,320,t);coach(560,1300,560,320,t);putLive(LV.el,lt,t,640,1500,600,1)});
   tape(lt<R(6)-R(5)?'लकड़ी के डिब्बे…':(lt<R(7)-R(5)?'कहते हैं…':'कराची में बने!'),540,250,70,cl(lt/.25));if(lt>R(7)-R(5))lab('बँटवारे से पहले',540,420,48,(lt-(R(7)-R(5)))/.35,'#FFC23A')}
 function S4(lt,t){const T=R(9)-R(8);hills(t);x.fillStyle='rgba(20,20,20,.35)';x.fillRect(0,0,W,H);
   if(lt<T+.2){indiaMap(540,860,620,lt/1.0,[.37,.24],'नंगल • पंजाब–हिमाचल');tape('पंजाब–हिमाचल',540,250,72,cl(lt/.25))}
@@ -55,7 +55,7 @@ function S5(lt,t){kb(lt,R(12)-R(10),1.0,1.08,540,1000,540,960,()=>{hills(t);x.fi
   tape(lt<R(11)-R(10)?'हर ट्रेन में किराया…':'ये मुफ़्त क्यों?',540,250,72,cl(lt/.25))}
 function S6(lt,t){kb(lt,R(14)-R(12),1.25,1.0,540,800,540,960,()=>{hills(t);dam(540,1300,1.0,t,{water:1});sutlej(t,1300);x.fillStyle='#8a8a5a';x.fillRect(-300,1560,W+600,400)});
   tape('जवाब…',540,250,74,cl(lt/.25));if(lt>R(13)-R(12))lab('एक बाँध की कहानी',540,420,52,(lt-(R(13)-R(12)))/.35,'#5FD4D0')}
-function S7(lt,t){kb(lt,R(19)-R(14),1.0,1.1,540,1000,540,960,()=>{hills(t);ground('#a09070');rails(1240,t,0);train(t,1240,0,1.0,{heads:1,off:200+lt*30});putLive(LV.boy,lt,t,360,1500,540,1);putLive(LV.girl,lt,t,720,1500,530,1)});
+function S7(lt,t){kb(lt,R(19)-R(14),1.0,1.1,540,1000,540,960,()=>{hills(t);ground('#a09070');rails(1240,t,0);train(t,1240,0,1.0,{heads:1,off:200+lt*30});putLive(LV.girl,lt,t,360,1500,530,1);putLive(LV.boy,lt,t,720,1500,540,1)});
   tape(lt<R(15)-R(14)?'सोचिए…':(lt<R(16)-R(14)?'खर्चा कौन देता है?':(lt<R(17)-R(14)?'कमेंट में लिखिए':'सब्सक्राइब दबाइए!')),540,250,66,cl(lt/.25))}
 function S8(lt,t){const T=R(22)-R(19);kb(lt,T,1.0,1.1,540,1000,500,960,()=>{hills(t,{sep:1});ground('#9a8460');rails(1260,t,0);train(t,1260,0,.95,{sep:1,off:120+lt*90});
     [0,1].forEach(i=>{putLive(LV.w[i],lt,t,320+i*420,1500,560,1);const [cx,f,h]=bigT(320+i*420,1500,560);x.fillStyle='#d8ccb0';rr(cx-80,f-h*1.06,160,70,10);x.fill();x.fillStyle='#8a7a5a';x.font=F(800,26);x.textAlign='center';x.fillText('सीमेंट',cx,f-h*1.06+44)})});
@@ -65,11 +65,11 @@ function S9(lt,t){const T=R(26)-R(22);kb(lt,T,1.0,1.12,540,960,540,900,()=>{hill
 function S10(lt,t){const T=R(31)-R(26);kb(lt,T,1.0,1.1,540,1000,540,940,()=>{hills(t);tunnel(780,1300,.8,t);ground('#8a8a5a');rails(1300,t,0);x.save();x.beginPath();x.rect(-300,0,W*.72+300,H);x.clip();train(t,1300,0,.75,{heads:1,off:-200+lt*160});x.restore();
     if(lt>R(30)-R(26)){putLive(LV.wo,lt,t,300,1500,560,1);putLive(LV.boyS,lt,t,600,1500,420,1)}});
   tape(lt<R(27)-R(26)?'कमाई नहीं…':'विरासत देखी',540,250,70,cl(lt/.25));factCard('1','साढ़े तेरह किलोमीटर',380,440,(lt-(R(28)-R(26)))/.35,42);factCard('2','तीन सुरंगें',380,560,(lt-(R(29)-R(26)))/.35,42);factCard('3','रोज़ मुफ़्त सफ़र',380,680,(lt-(R(30)-R(26)))/.35,42)}
-function S11(lt,t){kb(lt,R(33)-R(31),1.15,1.0,540,880,540,960,()=>{hills(t,{dusk:1});dam(540,1120,.7,t,{water:1});sutlej(t,1120);x.fillStyle='#6a6a4a';x.fillRect(-300,1300,W+600,700);rails(1300,t,0);train(t,1300,240,.9,{heads:1});putLive(LV.el,lt,t,800,1500,560,1)});
+function S11(lt,t){kb(lt,R(33)-R(31),1.15,1.0,540,880,540,960,()=>{hills(t,{dusk:1});dam(540,1120,.7,t,{water:1});sutlej(t,1120);x.fillStyle='#6a6a4a';x.fillRect(-300,1300,W+600,700);rails(1300,t,0);train(t,1300,240,.9,{heads:1});putLive(LV.el,lt,t,720,1500,560,1)});
   tape(lt<R(32)-R(31)?'ये ट्रेन…':'बाँध की चलती-फिरती याद',540,250,64,cl(lt/.25))}
 function S12(lt,t){kb(lt,R(35)-R(33),1.0,1.1,540,1000,540,940,()=>{interior(t);putLive(LV.girl,lt,t,380,1500,520,1);putLive(LV.el,lt,t,740,1500,600,1)});ticket(540,560,lt/.4,lt-.5);
   tape(lt<R(34)-R(33)?'बिना टिकट वाली ट्रेन…':'पता था?',540,250,70,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{hills(t,{dusk:1});ground('#8a8a5a');rails(1240,t,0);train(t,1240,0,1.0,{heads:1,off:240});putLive(LV.boy,9,t,330,1500,520,1);putLive(LV.el,9,t,620,1500,600,1);putLive(LV.girl,9,t,860,1500,510,1)},{cmt:'भाखड़ा नंगल',c:.5,s:2.1,loop:S1,end:TOTAL+.9-R(35)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{hills(t,{dusk:1});ground('#8a8a5a');rails(1240,t,0);train(t,1240,0,1.0,{heads:1,off:240});putLive(LV.girl,9,t,320,1500,510,1);putLive(LV.el,9,t,600,1500,600,1);putLive(LV.boy,9,t,870,1500,520,1)},{cmt:'भाखड़ा नंगल',c:.5,s:2.1,loop:S1,end:TOTAL+.9-R(35)})}
 const SCN=[{at:0,f:S1},{at:R(2),f:S2,tr:'whip',d:.4},{at:R(5),f:S3,tr:'push',d:.5},{at:R(8),f:S4,tr:'match',d:.5},{at:R(10),f:S5,tr:'whip',d:.4},{at:R(12),f:S6,tr:'iris2',d:.6},{at:R(14),f:S7,tr:'leak',d:.5},{at:R(19),f:S8,tr:'dip',d:.6},{at:R(22),f:S9,tr:'leak',d:.5},{at:R(26),f:S10,tr:'push',d:.5},{at:R(31),f:S11,tr:'match',d:.5},{at:R(33),f:S12,tr:'whip',d:.4},{at:R(35),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'train',.5);ev(.15,'hit',.6);ev(R(1),'hit',.7);ev(R(1)+.5,'boom',.45);ev(R(2)-.3,'whoosh',.4);ev(R(4),'boom',.5);ev(R(5)-.3,'whoosh',.4);ev(R(7),'hit',.6);ev(R(8)-.3,'whoosh',.4);ev(R(9),'train',.45);ev(R(10)-.3,'whoosh',.4);ev(R(11),'riser',.5);ev(R(12),'hit',.6);ev(R(13),'water',.45);
   ev(R(14)-.3,'whoosh',.35);ev(R(14),'train',.3);ev(R(19)-.3,'whoosh',.4);ev(R(19),'rumble',.4);ev(R(21),'hit',.5);ev(R(22)-.3,'whoosh',.4);ev(R(22),'water',.4);ev(R(24),'train',.4);ev(R(25),'hit',.5);ev(R(26)-.3,'whoosh',.4);ev(R(29),'rumble',.35);ev(R(31)-.3,'whoosh',.4);ev(R(32),'water',.35);ev(R(33)-.2,'whoosh',.4);outroHumanEv(R(35),{c:.5})}

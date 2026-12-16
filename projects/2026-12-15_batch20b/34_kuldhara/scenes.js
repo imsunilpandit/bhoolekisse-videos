@@ -7,9 +7,9 @@ const ELD=person({skin:'#9a6a46',top:'kurta',topCol:'#f0e8d8',bottom:'dhoti',bot
 const WOM=person({female:1,skin:'#b07a50',top:'blouse',topCol:'#b8302a',bottom:'saree',botCol:'#d8602a',border:'#f0c020',pallu:'#e8902a',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),bindi:1,bangle:'#e8e0d0'});
 const MAN=person({skin:'#8a5a38',top:'kurta',topCol:'#e8dcc0',bottom:'dhoti',botCol:'#f0ece0',crown:turban('#e8a020'),mous:'#14100c',hair:RH.short('#14100c')});
 const HIS=person({female:1,skin:'#c08e64',top:'kurta',topCol:'#3a5a8a',bottom:'pants',botCol:'#3a3a48',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),shoe:'#2a2018'});
-const LV={};
-function setup(){LV.e=LIVE(ELD,(lt,t)=>idle(smoothPose({},POSE.warn,ss((lt-.4)/.6)),t,1,.5));LV.w=LIVE(WOM,(lt,t)=>idle({lsh:.4,lel:-1.7,rsh:.2,rel:-.3,head:-.15},t,2,.6));LV.m=LIVE(MAN,(lt,t)=>idle({rsh:.6,rel:-1.4,lsh:.2,head:-.1},t,3,.6));
-  LV.h=LIVE(HIS,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.5)),t,4,.5));LV.h0=LIVE(HIS,(lt,t)=>idle({rsh:.35,rel:-1.9,lsh:.3,lel:-.4,head:.05},t,5,.5))}
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
+function setup(){LV.e=LIVE(ELD,(lt,t)=>idle(smoothPose({},{rsh:2.0,rel:1.1,lsh:.15,lel:.1,head:.1},ss((lt-.4)/.6)),t,1,.5));LV.w=LIVE(WOM,(lt,t)=>idle({lsh:.4,lel:-1.7,rsh:.2,rel:-.3,head:-.15},t,2,.6));LV.m=LIVE(MAN,(lt,t)=>idle({rsh:.6,rel:-1.4,lsh:.2,head:-.1},t,3,.6));
+  LV.h=LIVE(HIS,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,4,.5));LV.h0=LIVE(HIS,(lt,t)=>idle({rsh:.35,rel:-1.9,lsh:.3,lel:-.4,head:.05},t,5,.5))}
 // ---- world ----
 function moonSky(t){skyV(['#060a1e','#10183a','#24305a','#3a3a5a']);stars(t,70,900);moon(820,420,70,t);glowAt(820,420,260,'rgba(200,210,255,.25)')}
 function daySky(t,dusk){skyV(dusk?['#2a2040','#8a4a4a','#e08a4a','#f0c080']:['#7ab0d8','#bcd4e0','#f0e2c0','#f6e8c8']);glowAt(760,560,400,dusk?'rgba(255,170,100,.45)':'rgba(255,245,210,.5)')}
@@ -35,17 +35,17 @@ function S3(lt,t){const T=R(9)-R(6);kb(lt,T,1.0,1.08,540,1000,540,980,()=>{moonS
   tape(lt<R(7)-R(6)?'और जाते-जाते…':'श्राप दे गए!',540,250,66,cl(lt/.25));if(lt>R(8)-R(6))lab('"यहाँ कोई नहीं बसेगा"',540,410,46,(lt-(R(8)-R(6)))/.4,'#A9C8FF')}
 function S4(lt,t){const b=R(10)-R(9);if(lt<b){daySky(t,0);x.fillStyle='rgba(30,20,10,.45)';x.fillRect(0,0,W,H);indiaMap(540,880,640,lt/1.0,[.15,.33],'कुलधरा • जैसलमेर');tape('जैसलमेर के पास',540,250,66,cl(lt/.25));return}
   const l=lt-b;kb(l,3,1.15,1.0,540,1060,540,1080,()=>{daySky(t,0);dunes(1250,t);sand();lane(t,{ruin:1})});tape('कुलधरा — आज भी वीरान',540,250,62,cl(l/.25))}
-function S5(lt,t){kb(lt,R(14)-R(12),1.0,1.06,540,900,540,900,()=>{daySky(t,1);x.fillStyle='rgba(20,14,10,.55)';x.fillRect(0,0,W,H);sand('#8a6a48');for(let i=0;i<84;i++){const px=120+(i%12)*76,py=620+Math.floor(i/12)*96,a=i?cl(1-(lt-.5-i*.012)/.4):1;x.fillStyle=i?`rgba(255,196,106,${.25+.75*a})`:'#E23B3B';x.beginPath();x.arc(px,py,i?14:22,0,6.28);x.fill()}});
-  countTo(83,' और गाँव',540,1300,96,(lt-.3)/1.4);tape('कहानी: उसी रात…',540,250,64,cl(lt/.25))}
+function S5(lt,t){kb(lt,R(14)-R(12),1.0,1.06,540,900,540,900,()=>{daySky(t,1);x.fillStyle='rgba(20,14,10,.55)';x.fillRect(0,0,W,H);sand('#8a6a48');for(let i=0;i<84;i++){const px=120+(i%12)*76,py=580+Math.floor(i/12)*88,a=i?cl(1-(lt-.5-i*.012)/.4):1;x.fillStyle=i?`rgba(255,196,106,${.25+.75*a})`:'#E23B3B';x.beginPath();x.arc(px,py,i?14:22,0,6.28);x.fill()}});
+  countTo(83,' और गाँव',540,440,90,(lt-.3)/1.4);tape('कहानी: उसी रात…',540,250,64,cl(lt/.25))}
 function S6(lt,t){const b=R(16)-R(14);kb(lt,R(18)-R(14),1.0,1.12,540,1040,540,1000,()=>{daySky(t,1);sand('#c89a68');lane(t,{ruin:1})});
   if(lt<b)qmarks(lt,[[300,760,-.12],[780,700,.12]]);tape(lt<b?'रातों-रात ख़ाली क्यों?':'जवाब: रिकॉर्ड और कुएँ',540,250,62,cl(lt/.25),lt<b?{}:{fill:'#A9C8FF'})}
 function S7(lt,t){kb(lt,R(23)-R(18),1.06,1.0,540,1000,540,1000,()=>{daySky(t,1);sand('#c89a68');for(let i=0;i<4;i++)house(140+i*270,1330,.7,{ruin:1});putLive(LV.h0,lt,t,540,1500,640,1)});
   tape(lt<R(19)-R(18)?'भूत…':(lt<R(20)-R(18)?'…या कुछ और?':'कमेंट में लिखिए 👇'),540,250,66,cl(lt/.25))}
 function S8(lt,t){kb(lt,R(25)-R(23),1.1,1.0,540,1000,540,1000,()=>{moonSky(t);sand('#3a3448');lane(t,{night:1,lit:i=>.8})});x.save();x.globalAlpha=.4*ss(lt/.4);x.fillStyle='#f4e8d0';x.fillRect(0,0,W,H);x.restore();
   tape('रातों-रात?',540,250,72,cl(lt/.25),{strike:(lt-.8)/.4});stamp('हुआ ही नहीं!',540,800,96,(lt-(R(24)-R(23)))/1.0,'#E23B3B')}
-function S9(lt,t){const T=R(29)-R(25);kb(lt,T,1.0,1.04,540,960,540,960,()=>{daySky(t,0);sand();ledger(540,780,860,760,lt/.5);
-    const B=[['पहले',1500,R(25)],['1815',800,R(26)],['1890',37,R(27)]];B.forEach((b,i)=>{const p=ss((lt-(b[2]-R(25))-.2)/.7);const hh=520*b[1]/1500*p;const px=280+i*240;x.fillStyle=i==2?'#E23B3B':'#a07a4a';x.fillRect(px-60,1080-hh,120,hh);x.fillStyle='#3a2a1a';x.font=F(800,40);x.textAlign='center';x.fillText(b[0],px,1130);if(p>.05)x.fillText(Math.round(b[1]*p)+(i?'':'+'),px,1060-hh)});
-    putLive(LV.h,lt,t,900,1500,460,1)});tape(lt<R(26)-R(25)?'कभी 1500+ लोग':(lt<R(28)-R(25)?'धीरे-धीरे घटे…':'सिर्फ़ सैंतीस!'),540,250,62,cl(lt/.25))}
+function S9(lt,t){const T=R(29)-R(25);kb(lt,T,1.0,1.04,540,960,540,960,()=>{daySky(t,0);sand();ledger(420,780,680,760,lt/.5);
+    const B=[['पहले',1500,R(25)],['1815',800,R(26)],['1890',37,R(27)]];B.forEach((b,i)=>{const p=ss((lt-(b[2]-R(25))-.2)/.7);const hh=520*b[1]/1500*p;const px=210+i*210;x.fillStyle=i==2?'#E23B3B':'#a07a4a';x.fillRect(px-60,1080-hh,120,hh);x.fillStyle='#3a2a1a';x.font=F(800,40);x.textAlign='center';x.fillText(b[0],px,1130);if(p>.05)x.fillText(Math.round(b[1]*p)+(i?'':'+'),px,1060-hh)});
+    putLive(LV.h0,lt,t,900,1500,460,1)});tape(lt<R(26)-R(25)?'कभी 1500+ लोग':(lt<R(28)-R(25)?'धीरे-धीरे घटे…':'सिर्फ़ सैंतीस!'),540,250,62,cl(lt/.25))}
 function S10(lt,t){const b=R(30)-R(29);kb(lt,R(33)-R(29),1.0,1.1,540,1060,540,1000,()=>{daySky(t,0);sand('#d0a470');if(lt<b){stepwell(540,1290,1.2,1);cracks(1560,lt/.8)}else{lane(t,{ruin:1});cracks(1390,1);if(lt>R(32)-R(29)){x.save();x.translate(Math.sin(t*40)*4*ss(1-(lt-(R(32)-R(29)))/.8),0);x.restore()}}});
   tape(lt<b?'कुएँ सूख चुके थे':(lt<R(32)-R(29)?'गिरी छतें, टूटे खंभे':'शायद भूकंप'),540,250,62,cl(lt/.25),lt<b?{}:{fill:'#A9C8FF'})}
 function S11(lt,t){const T=R(35)-R(33);kb(lt,T,1.0,1.06,540,1000,540,1000,()=>{daySky(t,1);sand('#c89a68');const k=ss(lt/T);for(let i=0;i<6;i++){house(110+i*172,1330,.62,{ruin:cl(k*1.4-i*.12)})}});

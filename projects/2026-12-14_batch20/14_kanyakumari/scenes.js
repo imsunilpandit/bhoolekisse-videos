@@ -8,7 +8,7 @@ const SHIVA=person({skin:'#7a94b0',top:'bare',bottom:'dhoti',botCol:'#c89a50',bo
 const PIL=person({skin:'#9a6a46',top:'kurta',topCol:'#f0ece0',bottom:'dhoti',botCol:'#f0ece0',hair:RH.short('#14100c'),mous:'#14100c'});
 const LV={};
 function setup(){LV.d=LIVE(DEVI,(lt,t)=>idle({lsh:.3,lel:-1.6,rsh:.3,rel:-1.5,head:.12},t,1,.6));LV.dn=LIVE(DEVI,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.7)),t,2,.6));
-  LV.ds=LIVE(DEVI,(lt,t)=>idle(smoothPose({lsh:.3,lel:-1.6,rsh:.3,rel:-1.5},{rsh:1.6,rel:.3,lsh:1.3,lel:.2,head:-.1},ss((lt-.4)/.5)),t,3,.6));
+  LV.ds=LIVE(DEVI,(lt,t)=>idle(smoothPose({lsh:.3,lel:-1.6,rsh:.3,rel:-1.5},{rsh:.45,rel:-2.2,lsh:.45,lel:-2.2,head:-.15},ss((lt-.4)/.5)),t,3,.6));
   LV.s=LIVE(SHIVA,(lt,t)=>idle({rsh:.35,rel:-1.4,lsh:.15,lhip:.12*Math.sin(t*3.5),rhip:-.12*Math.sin(t*3.5)},t,4,.6));LV.sb=LIVE(SHIVA,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.3)/.6)),t,5,.6));
   LV.p=LIVE(PIL,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.4)/.6)),t,6,.6))}
 // ---- world ----
@@ -53,7 +53,7 @@ function S7(lt,t){kb(lt,R(24)-R(20),1.0,1.2,540,1500,540,1560,()=>{dawnSky(t,0);
   tape('असल में… रंग क्यों?',540,250,70,cl(lt/.25));if(lt>R(22)-R(20)){const p=(lt-(R(22)-R(20)))/.35;lab('जवाब: पहाड़ों से बहकर…',540,420,46,p);ridge(1000,140,4,'rgba(90,80,70,'+(.6*ss(p))+')',0,t)}}
 function S8(lt,t){kb(lt,R(27)-R(24),1.05,1.0,540,1000,540,1000,()=>{dawnSky(t,1);sea(t,1040);beach(t,[1,1,1],1380);putLive(LV.dn,lt,t,360,1500,660,1);putLive(LV.p,lt,t,760,1500,600,1)})}
 function S9(lt,t){x.fillStyle='#10161c';x.fillRect(0,0,W,H);glowAt(540,900,700,'rgba(120,220,220,.12)');tape('रेत में असली खनिज',540,250,66,cl(lt/.25));
-  mineral(270,760,150,'#b0342a','गार्नेट — लाल',(lt-(R(28)-R(27)))/.5);mineral(810,760,150,'#2a2626','इल्मेनाइट — काला',(lt-(R(29)-R(27)))/.5);mineral(540,1150,150,'#f0ece4','चूना — सफ़ेद (सीपियाँ)',(lt-(R(30)-R(27)))/.5)}
+  mineral(270,660,150,'#b0342a','गार्नेट — लाल',(lt-.15)/.5);mineral(810,660,150,'#2a2626','इल्मेनाइट — काला',(lt-(R(29)-R(27)))/.5);mineral(540,1010,150,'#f0ece4','चूना — सफ़ेद (सीपियाँ)',(lt-(R(30)-R(27)))/.5)}
 function S10(lt,t){const T=R(34)-R(32),u=ss(lt/T);x.fillStyle='#1a2630';x.fillRect(0,0,W,H);skyV(['#2a4a6a','#6a8aa0','#c8d8d8']);ridge(700,220,2,'#5a5248',0,t);ridge(820,150,5,'#6a6458',0,t);
   x.strokeStyle='#4a8ab0';x.lineWidth=40;x.lineCap='round';x.beginPath();x.moveTo(200,800);x.quadraticCurveTo(420,980,540,1120);x.stroke();for(let i=0;i<12;i++){const k=((lt*.5+i/12)%1);x.fillStyle=['#b0342a','#2a2626','#f0ece4'][i%3];x.beginPath();x.arc(200+340*k,800+320*k*k,6,0,6.28);x.fill()}
   sea(t,1120);x.fillStyle='#d8c8a8';x.fillRect(-100,1380,W+200,700);const s2=ss((lt-T)/1.4);['#f0ece4','#b0342a','#2a2626'].forEach((c,k)=>{x.fillStyle=c;x.globalAlpha=.25+.75*s2;x.fillRect(-100,1390+k*(30+50*s2),W+200,30+50*s2)});x.globalAlpha=1;

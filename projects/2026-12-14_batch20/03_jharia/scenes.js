@@ -8,7 +8,7 @@ const WOM=person({female:1,skin:'#8a5a3a',top:'blouse',topCol:'#2a6a5a',bottom:'
 const BOY=person({skin:'#8a5a3a',top:'kurta',topCol:'#d8c060',bottom:'pants',botCol:'#3a3a44',hair:RH.short('#14100c'),u:110});
 const ENG=person({skin:'#9a6a46',top:'kurta',topCol:'#e8e0d0',bottom:'pants',botCol:'#2a3a5a',crown:railCap('#f0c020'),hair:RH.short('#14100c'),shoe:'#1a1410'});
 const LV={};
-function setup(){LV.w=LIVE(WORK,(lt,t)=>idle({rsh:.3,rel:-1.2,head:.12,lsh:.1},t,1,.6));LV.wom=LIVE(WOM,(lt,t)=>idle({rsh:2.3,rel:2.4,lsh:.15,lhip:.1*Math.sin(t*3.4),rhip:-.1*Math.sin(t*3.4)},t,2,.6));
+function setup(){LV.w=LIVE(WORK,(lt,t)=>idle({rsh:.3,rel:-1.2,head:.12,lsh:.1},t,1,.6));LV.wom=LIVE(WOM,(lt,t)=>idle({rsh:2.69,rel:1.52,lsh:.15,lhip:.1*Math.sin(t*3.4),rhip:-.1*Math.sin(t*3.4)},t,2,.6));LV.womN=LIVE(WOM,(lt,t)=>idle(Object.assign({},POSE.namaste),t,2,.6));
   LV.boy=LIVE(BOY,(lt,t)=>idle(smoothPose({head:.1},{lsh:.6,lel:-.6,rsh:.5,rel:-.5,head:-.1,lean:-.06},ss((lt-.5)/.4)),t,3,.7));LV.eng=LIVE(ENG,(lt,t)=>idle(Object.assign({},POSE.thali,{head:.15}),t,4,.6))}
 function hazeSky(t){skyV(['#2a2630','#5a4a48','#a8704a','#d8905a']);glowAt(760,700,500,'rgba(255,150,80,.3)')}
 function town(t,y=1180){for(let i=0;i<6;i++){const hx=60+i*190,hh=120+hash(i)*90;x.fillStyle=i%2?'#6a5a52':'#7a6a5e';x.fillRect(hx,y-hh,150,hh);x.fillStyle='#4a3a34';x.fillRect(hx-10,y-hh-14,170,16);x.fillStyle='rgba(255,200,120,.55)';x.fillRect(hx+30,y-hh+40,26,30);x.fillRect(hx+90,y-hh+40,26,30)}
@@ -49,7 +49,7 @@ function S9(lt,t){const T24=R(24)-R(23),T25=R(25)-R(23);x.fillStyle='#0e0a08';x.
   tape(lt<T24?'कोयला जलता है…':(lt<T25?'ज़मीन धँसती है':'नई दरारें!'),540,250,68,cl(lt/.25));factCard('2','जलना → धँसना → दरार',540,560,(lt-T25)/.4,38)}
 function S10(lt,t){const T27=R(27)-R(26),T29=R(29)-R(26);const fr=1+.5*ss((lt-T29)/.8);x.fillStyle='#0e0a08';x.fillRect(0,0,W,H);const kk=1+.06*ss(lt/5);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);hazeSky(t);town(t,700);section(t,700,fr,.8,4,ss((lt-T27+.6)/.6));x.restore();
   tape(lt<T29?'दरारों से ताज़ी हवा':'आग की साँस!',540,250,70,cl(lt/.25));factCard('3','दरार = आग की साँस',540,560,(lt-T29)/.4,40)}
-function OUT(lt,t){outroHuman(lt,t,l=>{hazeSky(t);town(t,1120);groundTop(1120);crack(540,1250,700,41,1,t);smoke(t,540,1250,8,.3);putLive(LV.w,9,t,220,1480,540,1);putLive(LV.wom,9,t,560,1480,560,1);putLive(LV.eng,9,t,860,1480,540,1)},{cmt:'झरिया',c:.4,s:1.8,loop:S1,end:TOTAL+.9-R(30)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{hazeSky(t);town(t,1120);groundTop(1120);crack(540,1250,700,41,1,t);smoke(t,540,1250,8,.3);putLive(LV.w,9,t,220,1480,540,1);putLive(LV.womN,9,t,560,1480,560,1);putLive(LV.eng,9,t,860,1480,540,1)},{cmt:'झरिया',c:.4,s:1.8,loop:S1,end:TOTAL+.9-R(30)})}
 const SCN=[{at:0,f:S1},{at:R(2),f:S2,tr:'whip',d:.4},{at:R(5),f:S3,tr:'push',d:.5},{at:R(7),f:S4,tr:'match',d:.5},{at:R(10),f:S5,tr:'dip',d:.5},{at:R(12),f:S6,tr:'leak',d:.5},{at:R(17),f:S7,tr:'fade',d:.5},{at:R(20),f:S8,tr:'iris2',d:.6},{at:R(23),f:S9,tr:'whip',d:.4},{at:R(26),f:S10,tr:'push',d:.5},{at:R(30),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'rumble',.6);ev(0,'fire',.5);ev(.1,'hit',.6);ev(R(1),'boom',.6);ev(R(2)-.3,'whoosh',.4);ev(R(2),'fizz',.4);ev(R(4),'hit',.55);ev(R(5)-.3,'whoosh',.35);ev(R(6),'boom',.5);ev(R(7)-.3,'whoosh',.4);ev(R(9),'hit',.5);
   ev(R(10),'fire',.45);ev(R(11),'hit',.5);ev(R(12)-.3,'whoosh',.35);ev(R(13),'riser',.6);ev(R(15),'hit',.55);ev(R(17)-.2,'wind',.3);ev(R(20),'hit',.5);ev(R(22),'fire',.4);ev(R(23)-.2,'whoosh',.4);ev(R(24),'rumble',.5);ev(R(25),'stone',.5);

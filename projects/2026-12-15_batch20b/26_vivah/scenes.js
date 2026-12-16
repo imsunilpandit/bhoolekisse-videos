@@ -18,7 +18,7 @@ function setup(){
   LV.ramW=LIVE(RAMn,(lt,t)=>idle({rsh:.2,rel:-.3,lsh:.25,lel:-.2,lhip:.14*Math.sin(t*4),rhip:-.14*Math.sin(t*4)},t,3,.5));
   LV.ramLift=LIVE(RAMn,(lt,t)=>idle(smoothPose({rsh:.3,rel:-.4,lsh:.3,lel:-.4},POSE.raise,ss((lt-.2)/.9)),t,4,.4));
   LV.sita=LIVE(SITA,(lt,t)=>idle({lsh:.45,lel:-1.7,rsh:.4,rel:-1.6,head:-.12},t,5,.6));
-  LV.sitaG=LIVE(SITA,(lt,t)=>idle(smoothPose({lsh:.3,lel:-1.2,rsh:.3,rel:-1.2},{lsh:1.5,lel:-1.2,rsh:1.5,rel:-1.2},ss((lt-.5)/.8)),t,6,.5));
+  LV.sitaG=LIVE(SITA,(lt,t)=>idle(smoothPose({lsh:.3,lel:-1.2,rsh:.3,rel:-1.2},{lsh:.75,lel:-1.9,rsh:.75,rel:-1.9},ss((lt-.5)/.8)),t,6,.5));
   LV.sitaV=LIVE(SITAv,(lt,t)=>idle({lsh:.3,lel:-.4,rsh:.35,rel:-.5,head:-.1,lhip:.12*Math.sin(t*4),rhip:-.12*Math.sin(t*4)},t,7,.6));
   LV.sitaS=LIVE(SITAv,(lt,t)=>idle({lsh:.4,lel:-1.9,rsh:.4,rel:-1.9,head:.25},t,8,.5));
   LV.janak=LIVE(JANAK,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.6)/.6)),t,9,.5));
@@ -50,7 +50,7 @@ function forest(t,dusk){skyV(dusk?['#2a1a3a','#6a3a4a','#c86a3a','#f0a050']:['#2
 function aangan(t){x.fillStyle='#e8d0a0';x.fillRect(0,0,W,1380);x.fillStyle='#c8a070';x.fillRect(0,1050,W,330);
   // madhubani wall painting: fish + sun
   x.save();x.strokeStyle='#d8202a';x.lineWidth=6;x.fillStyle='#FFD23F';x.beginPath();x.arc(540,620,110,0,6.28);x.fill();x.stroke();for(let i=0;i<16;i++){const a=i/16*6.28+t*.2;x.beginPath();x.moveTo(540+Math.cos(a)*125,620+Math.sin(a)*125);x.lineTo(540+Math.cos(a)*170,620+Math.sin(a)*170);x.stroke()}
-  for(const [px,f] of[[220,1],[860,-1]]){x.save();x.translate(px,800+Math.sin(t*2+px)*8);x.scale(f,1);x.fillStyle='#1a6a3a';x.beginPath();x.ellipse(0,0,90,40,0,0,6.28);x.fill();x.beginPath();x.moveTo(80,0);x.lineTo(140,-40);x.lineTo(140,40);x.closePath();x.fill();x.fillStyle='#FFD23F';x.beginPath();x.arc(-50,-6,9,0,6.28);x.fill();x.restore()}x.restore();
+  for(const [px,f] of[[120,1],[960,-1]]){x.save();x.translate(px,600+Math.sin(t*2+px)*8);x.scale(f*.7,.7);x.fillStyle='#1a6a3a';x.beginPath();x.ellipse(0,0,90,40,0,0,6.28);x.fill();x.beginPath();x.moveTo(80,0);x.lineTo(140,-40);x.lineTo(140,40);x.closePath();x.fill();x.fillStyle='#FFD23F';x.beginPath();x.arc(-50,-6,9,0,6.28);x.fill();x.restore()}x.restore();
   floor('#a8683a')}
 function weddingCard(cx,cy,p,cross){if(p<=0)return;const k=back?back(cl(p)):ss(p);x.save();x.translate(cx,cy);x.rotate(-.08);x.scale(k,k);x.fillStyle='#f8e8c0';rr(-170,-120,340,240,16);x.fill();x.strokeStyle='#d8202a';x.lineWidth=6;x.stroke();x.font=F(800,46);x.fillStyle='#b81e18';x.textAlign='center';x.textBaseline='middle';x.fillText('शुभ विवाह',0,-30);x.font=F(700,30);x.fillText('॥ श्री गणेशाय नमः ॥',0,40);
   if(cross>0){x.strokeStyle='#E23B3B';x.lineWidth=16;x.lineCap='round';const c=ss(cross);x.beginPath();x.moveTo(-150,-100);x.lineTo(-150+300*c,-100+200*c);x.stroke();if(cross>.5){const c2=ss((cross-.5)*2);x.beginPath();x.moveTo(150,-100);x.lineTo(150-300*c2,-100+200*c2);x.stroke()}}x.restore()}
@@ -84,7 +84,7 @@ function S9(lt,t){const tb=R(24)-R(22);const brk=cl((lt-tb)/.8);const shake=lt>t
   if(brk>0)petals(t,40,ss(brk*2));tape(lt<R(23)-R(22)?'राम ने डोरी खींची…':'धनुष टूट गया!',540,250,72,cl(lt/.25))}
 function S10(lt,t){const T1=R(27)-R(25),T2=R(28)-R(25);kb(lt,R(29)-R(25),1.0,1.08,540,1000,600,960,()=>{forest(t,lt>T1);
   if(lt<T1){putLive(LV.ramW,lt,t,380,1500,600,1);putLive(LV.sitaV,lt,t,720,1500,560,1)}else{putLive(LV.sitaS,lt,t,600,1500,600,1);x.save();x.globalAlpha=.5*ss((lt-T1)/.6);const gg=x.createLinearGradient(0,0,W,0);gg.addColorStop(0,'rgba(120,10,20,.9)');gg.addColorStop(.6,'rgba(60,0,10,0)');x.fillStyle=gg;x.fillRect(0,0,W,H);x.restore()}});
-  tape('शादी के बाद…',540,250,66,cl(lt/.25));factCard('1','वनवास',380,480,(lt-(R(26)-R(25)))/.35,44);factCard('2','रावण का हरण',380,600,(lt-T1)/.35,44);factCard('3','राम से बिछड़ना',380,720,(lt-T2)/.35,44)}
+  tape('शादी के बाद…',540,250,66,cl(lt/.25));factCard('1','वनवास',330,380,(lt-(R(26)-R(25)))/.35,44);factCard('2','रावण का हरण',330,490,(lt-T1)/.35,44);factCard('3','राम से बिछड़ना',330,600,(lt-T2)/.35,44)}
 function S11(lt,t){kb(lt,R(31)-R(29),1.08,1.0,540,940,540,1000,()=>{aangan(t);putLive(LV.maa,lt,t,400,1500,600,1);putLive(LV.beti,lt,t,700,1500,560,1)});
   tape(lt<R(30)-R(29)?'कुछ मैथिल परिवार कहते हैं…':'बेटी को ऐसा दुख न मिले',540,250,60,cl(lt/.25))}
 function book(cx,cy,p,t){if(p<=0)return;x.save();x.globalAlpha=ss(p);x.translate(cx,cy);x.fillStyle='#8a1a22';rr(-180,-120,360,240,10);x.fill();x.fillStyle='#f4ead0';rr(-165,-105,160,210,6);x.fill();rr(5,-105,160,210,6);x.fill();x.fillStyle='rgba(80,40,20,.5)';for(let i=0;i<6;i++){x.fillRect(-150,-80+i*30,130,6);x.fillRect(20,-80+i*30,130,6)}x.restore()}

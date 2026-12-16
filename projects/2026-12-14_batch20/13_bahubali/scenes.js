@@ -11,7 +11,7 @@ const PIL=person({female:1,skin:'#b8865e',top:'blouse',topCol:'#e8e0d0',bottom:'
 const PIL2=person({skin:'#a07450',top:'kurta',topCol:'#f0ece0',bottom:'dhoti',botCol:'#f0ece0',hair:RH.short('#14100c'),mous:'#14100c'});
 const KAYO={lsh:.04,lel:0,rsh:.04,rel:0,head:0};
 const LV={};
-function setup(){LV.b=LIVE(BAHU,(lt,t)=>idle({rsh:.6,rel:-1.2,lsh:.3,lel:-.4,head:.1},t,1,.6));LV.h=LIVE(BHAR,(lt,t)=>idle({lsh:.6,lel:-1.2,rsh:.3,rel:-.4,head:-.1},t,2,.6));
+function setup(){LV.b=LIVE(BAHU,(lt,t)=>idle({rsh:.35,rel:-2.0,lsh:.35,lel:-2.0,head:.1},t,1,.6));LV.h=LIVE(BHAR,(lt,t)=>idle({lsh:.35,lel:-2.0,rsh:.35,rel:-2.0,head:-.1},t,2,.6));
   LV.bm=LIVE(BAHUt,(lt,t)=>idle(KAYO,t,3,.25));LV.c=LIVE(CHAV,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.5)/.6)),t,4,.6));
   LV.p=LIVE(PIL,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.7)),t,5,.6));LV.p2=LIVE(PIL2,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.6)/.7)),t,6,.6));
   LV.pw=LIVE(PIL2,(lt,t)=>idle({lhip:.15*Math.sin(t*4),rhip:-.15*Math.sin(t*4),lkn:.1+.1*Math.sin(t*4),head:-.1},t,7,.6))}
@@ -56,14 +56,14 @@ function S7(lt,t){kb(lt,R(18)-R(14),1.0,1.12,540,1100,540,1250,()=>{x.fillStyle=
   qmarks(lt,[[540,600,-.1]]);tape('बेलें और साँप… क्यों?',540,250,66,cl(lt/.25));if(lt>R(16)-R(14))lab('जवाब: एक भाई से युद्ध…',540,420,46,(lt-(R(16)-R(14)))/.35)}
 function S8(lt,t){kb(lt,R(21)-R(18),1.06,1.0,540,1000,540,1000,()=>{deccan(t,1);ground('#8a8070');statue(540,1300,760,t,{vines:1});putLive(LV.p,lt,t,300,1500,620,1);putLive(LV.p2,lt,t,780,1500,640,1)})}
 function S9(lt,t){const T=R(23)-R(21);x.fillStyle='#3a2a20';x.fillRect(0,0,W,H);skyV(['#3a2a28','#8a5a3a','#d8a060','#e8c890']);x.fillStyle='#8a6a44';x.fillRect(-200,1360,W+400,700);motes(t,40,'rgba(220,180,120,');
-  putLive(LV.b,lt,t,330,1500,720,1);putLive(LV.h,lt,t,750,1500,720,1);lab('बाहुबली',300,600,42,lt/.4);lab('भरत',780,600,42,(lt-.3)/.4,'#FFD27A');tape(lt<T?'भाई से युद्ध':'…और जीत गए',540,250,72,cl(lt/.25));if(lt>T)lab('विजय',330,700,46,(lt-T)/.35,'#9BE07A')}
+  putLive(LV.b,lt,t,290,1500,720,1);putLive(LV.h,lt,t,800,1500,720,1);lab('बाहुबली',290,600,42,lt/.4);lab('भरत',800,600,42,(lt-.3)/.4,'#FFD27A');tape(lt<T?'भाई से युद्ध':'…और जीत गए',540,250,72,cl(lt/.25));if(lt>T)lab('विजय',330,700,46,(lt-T)/.35,'#9BE07A')}
 function S10(lt,t){const T=R(26)-R(24);kb(lt,R(27)-R(24),1.0,1.1,540,1000,540,960,()=>{forest(t);putLive(lt<T*.6?LV.b:LV.bm,lt,t,540,1500,820,1)});
   if(lt<T*.8){const p=ss(lt/(T*.8));x.save();x.globalAlpha=1-p;x.translate(540+p*160,560+p*820);x.rotate(p*2);x.fillStyle='#e0b020';x.beginPath();x.moveTo(-40,0);x.lineTo(-30,-50);x.lineTo(0,-20);x.lineTo(30,-50);x.lineTo(40,0);x.closePath();x.fill();x.restore()}
   tape(lt<R(25)-R(24)?'मन बदला…':(lt<T?'राज्य छोड़ा':'खड़े-खड़े ध्यान'),540,250,70,cl(lt/.25))}
 function S11(lt,t){const T=R(31)-R(27);const k=ss(lt/T);kb(lt,T,1.0,1.08,540,1000,540,1040,()=>{forest(t);putLive(LV.bm,lt,t,540,1500,820,1);const fh=820*1.7*.92;x.save();x.translate(540,1770);vineOn(fh/8.2*.75,k,t);x.restore();antHill(780,1770,180,ss((lt-(R(30)-R(27)))/.8))});
   countTo(365,' दिन',540,480,96,lt/(R(29)-R(27)));tape(lt<R(28)-R(27)?'पूरा एक साल…':'बिना हिले!',540,250,70,cl(lt/.25));if(lt>R(30)-R(27))lab('पैरों के पास बाँबी',540,620,42,(lt-(R(30)-R(27)))/.35,'#FFD27A')}
 function S12(lt,t){kb(lt,R(33)-R(31),1.15,1.0,540,1000,540,960,()=>{deccan(t,1);ground('#8a8070');statue(540,1380,1060,t,{vines:1,hill_ant:1})});factCard('✓','तपस्या की निशानी',540,560,(lt-.3)/.4,42);tape('मूर्ति की बेलें',540,250,70,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{deccan(t,1);ground('#8a8070');statue(540,1380,1000,t,{vines:1,hill_ant:1});putLive(LV.p,9,t,190,1500,560,1);putLive(LV.p2,9,t,890,1500,580,1)},{cmt:'जय जिनेंद्र',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(33)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{deccan(t,1);ground('#8a8070');statue(540,1380,780,t,{vines:1,hill_ant:1});putLive(LV.p,9,t,190,1500,560,1);putLive(LV.p2,9,t,890,1500,580,1)},{cmt:'जय जिनेंद्र',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(33)})}
 const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'match',d:.5},{at:R(5),f:S3,tr:'push',d:.5},{at:R(7),f:S4,tr:'leak',d:.5},{at:R(10),f:S5,tr:'whip',d:.4},{at:R(12),f:S6,tr:'fade',d:.5},{at:R(14),f:S7,tr:'iris2',d:.6},{at:R(18),f:S8,tr:'dip',d:.6},{at:R(21),f:S9,tr:'leak',d:.5},{at:R(24),f:S10,tr:'push',d:.5},{at:R(27),f:S11,tr:'whip',d:.4},{at:R(31),f:S12,tr:'match',d:.5},{at:R(33),f:OUT,tr:'fade',d:.6}];
 function events(){ev(0,'drone',.5);ev(.1,'hit',.6);ev(R(2),'hit',.7);ev(R(3)-.3,'whoosh',.4);ev(R(3),'wind',.4);ev(R(4),'boom',.45);ev(R(5)-.3,'whoosh',.4);ev(R(6),'hit',.6);ev(R(7)-.3,'whoosh',.35);ev(R(8),'bell',.45);ev(R(10)-.2,'whoosh',.4);ev(R(11),'tick',.4);
   ev(R(12),'stone',.4);ev(R(13),'hit',.5);ev(R(14),'riser',.5);ev(R(15),'hit',.6);ev(R(16),'boom',.4);ev(R(18),'bell',.35);ev(R(21)-.3,'whoosh',.4);ev(R(22),'rumble',.5);ev(R(23),'hit',.6);ev(R(24),'swell',.4);ev(R(26),'bell',.4);ev(R(27)-.2,'whoosh',.4);ev(R(28),'hit',.55);ev(R(30),'tick',.4);ev(R(31),'shankh',.35);outroHumanEv(R(33),{c:.5})}

@@ -6,8 +6,8 @@ KEYW=['साँप-सीढ़ी','खेल','सीढ़ी','अच्छ
 const GYAN=person({skin:'#b07a50',top:'bare',shawl:'#e07a20',bottom:'dhoti',botCol:'#f0a030',hair:RH.short('#16110c'),tilak:'#f4e3b0',necklace:'#6a3a1a',u:150});
 const BOY=person({skin:'#b8865e',top:'kurta',topCol:'#3a7ac8',bottom:'pants',botCol:'#3a3a48',hair:RH.short('#14100c'),u:105,shoe:'#2a2018'});
 const GIRL=person({female:1,skin:'#c08e64',top:'kurta',topCol:'#e0406a',bottom:'pants',botCol:'#f0d8a0',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),bindi:1,u:105,shoe:'#2a2018'});
-const LV={};
-function setup(){LV.g=LIVE(GYAN,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.4)/.8)),t,1,.5));LV.gp=LIVE(GYAN,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.3)/.6)),t,2,.5));
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
+function setup(){LV.g=LIVE(GYAN,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.4)/.8)),t,1,.5));LV.gp=LIVE(GYAN,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.6)),t,2,.5));
   LV.b=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:1.1,rel:-.9+.5*Math.sin(t*5),head:.1},ss(lt/.5)),t,3,.6));LV.bw=LIVE(BOY,(lt,t)=>idle({rsh:2.4,rel:.2,lsh:.2,head:-.2},t,4,.6));
   LV.gi=LIVE(GIRL,(lt,t)=>idle(smoothPose({},{lsh:.4,lel:-1.6,rsh:.4,rel:-1.6,head:-.1},ss(lt/.5)),t,5,.6));LV.gc=LIVE(GIRL,(lt,t)=>idle(POSE.raise,t,6,.7))}
 // ---- world ----
@@ -62,10 +62,10 @@ function S9(lt,t){const T=R(30)-R(26);kb(lt,T,1.0,1.12,540,860,540,820,()=>{nigh
   factCard('🐍','साँप ≈ सीढ़ी × 2',540,420,(lt-(R(27)-R(26)))/.4,52);tape(lt<R(28)-R(26)?'साँप… दोगुने!':(lt<R(29)-R(26)?'बुराई का रास्ता आसान':'अच्छाई का मुश्किल!'),540,250,62,cl(lt/.25))}
 function S10(lt,t){const T=R(34)-R(30),b=R(32)-R(30);kb(lt,T,1.0,1.1,540,940,540,900,()=>{skyV(['#1a2028','#3a4450','#6a6a6a','#8a8070']);glowAt(540,700,500,'rgba(230,220,190,.3)');floorW('#4a3a30');
   board(540,880,700,t,{cloth:lt<b+.4,moksha:lt<b?1:0});if(lt>b){x.save();x.globalAlpha=ss((lt-b)/.5);WORDS.slice(0,6).forEach((w,i)=>{const yy=600+i*90+(lt-b)*420*(1+hash(i));chip(w,260+hash(i+3)*560,yy,40,1,'#e8c890','#7a2a12',hash(i)-.5)});x.restore()}});
-  stamp('PATENT 1892',540,1330,74,(lt-.5)/1.2,'#E23B3B');tape(lt<b?'1892 • इंग्लैंड':'सबक हटा… बस खेल',540,250,64,cl(lt/.25))}
-function S11(lt,t){kb(lt,R(36)-R(34),1.1,1.0,540,960,540,1000,()=>{ashram(t);board(540,1230,380,t,{moksha:1,lg:.6});putLive(LV.g,lt,t,540,1500,640,1);putLive(LV.b,lt,t,150,1500,440,1);putLive(LV.gi,lt,t,930,1500,440,1)});
+  stamp('PATENT 1892',540,900,74,(lt-.5)/1.2,'#E23B3B');tape(lt<b?'1892 • इंग्लैंड':'सबक हटा… बस खेल',540,250,64,cl(lt/.25))}
+function S11(lt,t){kb(lt,R(36)-R(34),1.1,1.0,540,960,540,1000,()=>{ashram(t);board(370,900,380,t,{moksha:1,lg:.6});putLive(LV.g,lt,t,770,1500,540,1);putLive(LV.b,lt,t,170,1500,420,1);putLive(LV.gi,lt,t,490,1500,420,1)});
   tape(lt<R(35)-R(34)?'असली मतलब…':'पता था?',540,250,70,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{ashram(t);board(540,1150,460,t,{cloth:1,moksha:1,lg:.6});putLive(LV.g,9,t,540,1500,640,1);putLive(LV.gc,9,t,150,1500,440,1);putLive(LV.b,9,t,930,1500,440,1)},{cmt:'ज्ञान चौपड़',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(36)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{ashram(t);board(370,880,380,t,{cloth:1,moksha:1,lg:.6});putLive(LV.g,9,t,770,1500,540,1);putLive(LV.gc,9,t,170,1500,420,1);putLive(LV.b,9,t,480,1500,420,1)},{cmt:'ज्ञान चौपड़',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(36)})}
 const SCN=[{at:0,f:S1},{at:R(2),f:S2,tr:'whip',d:.4},{at:R(6),f:S3,tr:'push',d:.5},{at:R(8),f:S4,tr:'leak',d:.5},{at:R(11),f:S5,tr:'match',d:.5},{at:R(15),f:S6,tr:'whip',d:.4},{at:R(19),f:S7,tr:'iris2',d:.6},{at:R(22),f:S8,tr:'push',d:.5},{at:R(26),f:S9,tr:'whip',d:.4},{at:R(30),f:S10,tr:'leak',d:.5},{at:R(34),f:S11,tr:'match',d:.5},{at:R(36),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'drone',.45);ev(.1,'hit',.6);ev(.6,'click',.4);ev(R(1),'hit',.7);ev(R(2)-.25,'whoosh',.4);ev(R(2)+.4,'sparkle',.45);ev(R(4),'hit',.5);ev(R(4)+.3,'slap',.45);ev(R(6)-.25,'whoosh',.4);ev(R(7),'bell',.55);ev(R(7)+.1,'sparkle',.5);
   ev(R(8)-.3,'whoosh',.35);ev(R(9),'page',.45);ev(R(11)-.2,'whoosh',.35);ev(R(12),'riser',.55);ev(R(13),'hit',.55);ev(R(15)-.25,'whoosh',.4);ev(R(15)+.1,'click',.5);ev(R(15)+.5,'click',.4);ev(R(19)-.3,'whoosh',.35);ev(R(19),'bell',.4);

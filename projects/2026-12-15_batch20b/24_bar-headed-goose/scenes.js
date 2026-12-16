@@ -9,7 +9,7 @@ const BOY=person({skin:'#9a6a46',top:'kurta',topCol:'#e8b040',bottom:'pants',bot
 const LV={};
 function setup(){LV.c=LIVE(CLIMB,(lt,t)=>idle({lean:.22,head:.25,rsh:.15,rel:-.9,lsh:.2,lel:-.6,lkn:.3,rkn:.1,mouth:.6+.4*Math.sin(t*8)},t,1,1.6));
   LV.w=LIVE(WATCH,(lt,t)=>idle(smoothPose({},{rsh:1.2,rel:-2.3,lsh:1.1,lel:-2.2,head:.2},ss((lt-.2)/.5)),t,2,.6));LV.w0=LIVE(WATCH,(lt,t)=>idle({rsh:.3,lsh:.2,head:-.05},t,3,.6));
-  LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,4,.6))}
+  LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:.85,rel:-1.1,head:.1},ss((lt-.4)/.5)),t,4,.6))}
 // ---- world ----
 function nightHim(t,moon=1){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#050a20');g.addColorStop(1,'#1a2a50');x.fillStyle=g;x.fillRect(-300,-300,W+600,H+600);
   for(let i=0;i<120;i++){x.fillStyle='rgba(255,255,255,'+(.3+.5*Math.abs(Math.sin(t+i)))+')';x.beginPath();x.arc(hash(i)*(W+400)-200,hash(i+7)*1100,1+hash(i+3)*2,0,6.28);x.fill()}
@@ -42,13 +42,13 @@ function S4(lt,t){const T=R(10)-R(8);if(lt<1.2){x.fillStyle='#0a1430';x.fillRect
   const l=lt-1.2;kb(l,T,1.15,1.0,560,1000,540,1000,()=>{lake(t);goose(500,1250,1.35,t,{});goose(860,1240,.6,t,{flip:1,ph:1})});tape('बार हेडेड गूज़',540,250,72,cl(l/.25));if(l>.4){x.save();x.globalAlpha=ss((l-.4)/.4);x.strokeStyle=CAPC[1];x.lineWidth=5;x.beginPath();x.arc(640,1170,90,0,6.28);x.stroke();x.restore();lab('सिर पर दो काली पट्टियाँ',540,560,44,(l-.6)/.4)}}
 function S5(lt,t){const T=R(14)-R(10);kb(lt,T,1.0,1.15,540,960,600,900,()=>{nightHim(t);goose(520,960,1.7,t,{fly:1,breath:1})});qmarks(lt,[[200,620,-.1],[900,600,.15]]);
   tape(lt<R(12)-R(10)?'साँस क्यों नहीं फूलती?':'जवाब: इसके खून में!',540,250,62,cl(lt/.25))}
-function S6(lt,t){const T=R(17)-R(14);kb(lt,T,1.08,1.0,540,960,540,1000,()=>{lake(t);goose(860,1180,.5,t,{flip:1});goose(700,1210,.45,t,{flip:1,ph:2});putLive(LV.w,lt,t,330,1500,620,1);putLive(LV.k,lt,t,720,1500,440,1)});
+function S6(lt,t){const T=R(17)-R(14);kb(lt,T,1.08,1.0,540,960,540,1000,()=>{lake(t);goose(915,1385,.38,t,{flip:1});goose(985,1410,.34,t,{flip:1,ph:2});putLive(LV.w,lt,t,405,1500,620,1);putLive(LV.k,lt,t,665,1500,440,1)});
   tape('आपका अंदाज़ा?',540,250,70,cl(lt/.25))}
 function S7(lt,t){const T=R(20)-R(17);kb(lt,T,1.0,1.08,540,960,540,960,()=>{x.fillStyle='#3a0a10';x.fillRect(-300,-300,W+600,H+600);glowAt(540,960,700,'rgba(255,80,80,.25)');
-    for(let i=0;i<6;i++)cell(170+(i%3)*360,700+Math.floor(i/3)*330,120,t,lt>R(18)-R(17)?Math.min(6,Math.floor((lt-(R(18)-R(17)))*4)+1):0,i)});
-  x.save();x.globalAlpha=ss((lt-.4)/.4);x.fillStyle='rgba(0,0,0,.55)';rr(140,1180,800,200,30);x.fill();x.restore();cell(330,1280,60,t,2,9);cell(750,1280,60,t,lt>R(19)-R(17)?6:3,11);lab('दूसरे पक्षी',330,1180,34,(lt-.6)/.3);lab('बार हेडेड गूज़',750,1180,34,(lt-.8)/.3,CAPC[0]);
+    for(let i=0;i<6;i++)cell(170+(i%3)*360,560+Math.floor(i/3)*300,120,t,lt>R(18)-R(17)?Math.min(6,Math.floor((lt-(R(18)-R(17)))*4)+1):0,i)});
+  x.save();x.globalAlpha=ss((lt-.4)/.4);x.fillStyle='rgba(0,0,0,.55)';rr(140,1010,800,220,30);x.fill();x.restore();cell(330,1150,60,t,2,9);cell(750,1150,60,t,lt>R(19)-R(17)?6:3,11);lab('दूसरे पक्षी',330,1050,34,(lt-.6)/.3);lab('बार हेडेड गूज़',750,1050,34,(lt-.8)/.3,CAPC[0]);
   tape('लाल रक्त कोशिकाएँ',540,250,66,cl(lt/.25))}
-function S8(lt,t){const T=R(23)-R(20),sp=R(21)-R(20);kb(lt,T,1.05,1.0,540,960,540,960,()=>{x.fillStyle='#4a1418';x.fillRect(-300,-300,W+600,H+600);const p=ss(lt/(sp+.5));x.strokeStyle='#ff4a5a';x.lineCap='round';
+function S8(lt,t){const T=R(23)-R(20),sp=R(21)-R(20);kb(lt,T,1.05,1.0,540,960,540,960,()=>{x.fillStyle='#4a1418';x.fillRect(-300,-300,W+600,H+600);const p=Math.min(1,.25+.75*ss(lt/(sp+.5)));x.strokeStyle='#ff4a5a';x.lineCap='round';
     function br(x0,y0,a,l,d){if(d>5)return;const k=Math.min(1,Math.max(0,p*6-d));if(k<=0)return;const x1=x0+Math.cos(a)*l*k,y1=y0+Math.sin(a)*l*k;x.lineWidth=14-d*2;x.beginPath();x.moveTo(x0,y0);x.lineTo(x1,y1);x.stroke();if(k>=1){br(x1,y1,a-.5,l*.7,d+1);br(x1,y1,a+.45,l*.7,d+1)}}
     br(540,1400,-Math.PI/2,280,0);if(lt>sp){const b=1+.12*Math.sin(t*9);x.save();x.translate(540,700);x.scale(b,b);x.fillStyle='rgba(255,150,170,.85)';x.beginPath();x.ellipse(-90,0,80,130,.1,0,6.28);x.ellipse(90,0,80,130,-.1,0,6.28);x.fill();x.restore()}});
   tape(lt<sp?'ज़्यादा बारीक नलियाँ':'तेज़ साँस… बिना चक्कर!',540,250,62,cl(lt/.25))}
@@ -57,7 +57,7 @@ function S9(lt,t){const T=R(26)-R(23);const day=lt>R(25)-R(23)-.6;kb(lt,T,1.0,1.
   tape(lt<R(24)-R(23)?'उड़ता है रात में…':'जब हवा शांत होती है',540,250,62,cl(lt/.25))}
 function S10(lt,t){const T=R(28)-R(26);if(lt<T*.5){x.fillStyle='#0a1430';x.fillRect(0,0,W,H);indiaMap(540,1000,560,1,null,'');const p=ss(lt/(T*.45));x.save();x.strokeStyle=CAPC[0];x.lineWidth=8;x.setLineDash([18,12]);x.beginPath();x.moveTo(700,420);x.quadraticCurveTo(520,600,500,620+380*p);x.stroke();x.setLineDash([]);x.restore();lab('मंगोलिया',720,380,44,lt/.3,CAPC[0]);goose(700-200*p,420+560*p,.3,t,{fly:1,flip:1});tape('मंगोलिया → भारत',540,250,64,cl(lt/.25));return}
   const l=lt-T*.5;kb(l,T*.5,1.1,1.0,540,1000,540,1000,()=>{lake(t);goose(420,1260,1.2,t,{});goose(780,1230,.7,t,{flip:1,ph:2});goose(640,900-l*40,.5,t,{fly:1,flip:1})});tape('भारत की झीलों में सर्दियाँ',540,250,58,cl(l/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{lake(t);goose(840,1300,.6,t,{flip:1});goose(640,1260,.5,t,{flip:1,ph:3});putLive(LV.w0,9,t,300,1500,560,1);putLive(LV.k,9,t,640,1500,420,1)},{cmt:'उड़ान',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(28)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{lake(t);goose(900,1370,.42,t,{flip:1});goose(990,1400,.38,t,{flip:1,ph:3});putLive(LV.w0,9,t,340,1500,560,1);putLive(LV.k,9,t,640,1500,420,1)},{cmt:'उड़ान',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(28)})}
 const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'whip',d:.4},{at:R(5),f:S3,tr:'push',d:.5},{at:R(8),f:S4,tr:'leak',d:.5},{at:R(10),f:S5,tr:'iris2',d:.6},{at:R(14),f:S6,tr:'match',d:.5},{at:R(17),f:S7,tr:'whip',d:.4},{at:R(20),f:S8,tr:'push',d:.5},{at:R(23),f:S9,tr:'leak',d:.6},{at:R(26),f:S10,tr:'whip',d:.4},{at:R(28),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'wind',.55);ev(.1,'flap',.6);ev(R(2),'hit',.7);ev(R(3)-.3,'whoosh',.4);for(let i=0;i<4;i++)ev(R(3)+.2+i*.3,'tick',.35);ev(R(4),'hit',.55);ev(R(5)-.2,'whoosh',.45);ev(R(5)+.3,'riser',.5);ev(R(7),'hit',.6);ev(R(8)-.3,'whoosh',.4);ev(R(9),'flap',.5);ev(R(9)+.2,'hit',.5);
   ev(R(10)-.3,'whoosh',.4);ev(R(11),'hit',.55);ev(R(12),'riser',.55);ev(R(13),'boom',.55);ev(R(14)-.3,'whoosh',.35);ev(R(14),'water',.35);ev(R(17)-.2,'whoosh',.45);ev(R(18),'bubble',.5);ev(R(19),'pop',.45);ev(R(20)-.3,'whoosh',.4);ev(R(21),'zap',.4);ev(R(22),'hit',.5);

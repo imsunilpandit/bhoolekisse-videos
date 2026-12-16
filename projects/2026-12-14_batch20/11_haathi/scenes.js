@@ -31,7 +31,7 @@ function S3(lt,t){x.fillStyle='#181a14';x.fillRect(0,0,W,H);const T6=R(6)-R(5);f
   countTo(5,' बार!',540,720,120,(lt-T6)/.8,'#FFD27A');tape('एक बार नहीं…',540,250,72,cl(lt/.25))}
 function S4(lt,t){const T8=R(8)-R(7);if(lt<1.4){x.fillStyle='#12160f';x.fillRect(0,0,W,H);indiaMap(540,880,700,lt/.9,[.62,.30],'उत्तर बंगाल');tape('उत्तर बंगाल',540,250,76,cl(lt/.25))}
   else{const l=lt-1.4;kb(l,3,1.0,1.08,540,1100,540,1060,()=>{scene(t,0,{mound:0});putLive(LV.w,l,t,780,1500,600,1)});tape('चाय बागान',540,250,80,cl(l/.25));if(lt>T8)lab('2022 और 2023',540,420,52,(lt-T8)/.35,'#FFD27A')}}
-function S5(lt,t){const T10=R(10)-R(9),T11=R(11)-R(9);const tr=ss((lt-T11+.2)/.4);kb(lt,R(12)-R(9),1.0,1.1,540,1150,540,1100,()=>{scene(t,1,{mound:0});x.save();x.translate(lerp(-300,0,ss(lt/1.6)),0);herd(t,{walk:lt<1.6,trunk:tr,calf:1});x.restore()});
+function S5(lt,t){const T10=R(10)-R(9),T11=R(11)-R(9);const tr=ss((lt-T11+.2)/.4);kb(lt,R(12)-R(9),1.0,1.1,540,1400,540,1360,()=>{scene(t,1,{mound:0});x.save();x.translate(lerp(-300,0,ss(lt/1.6)),0);herd(t,{walk:lt<1.6,trunk:tr,calf:1});x.restore()});
   tape(lt<T11?'पूरा झुंड आया…':'ज़ोर-ज़ोर से चिंघाड़!',540,250,66,cl(lt/.25));if(lt>T10)lab('30+ मिनट',540,420,56,(lt-T10)/.35,'#FFD27A')}
 function S6(lt,t){const kk=1+.05*ss(lt/4);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);scene(t,1,{mound:1});herd(t,{trunk:.1});x.restore();qmarks(lt,[[540,820,-.1]]);
   tape('कब्र क्यों?',540,250,76,cl(lt/.25));if(lt>R(14)-R(12))lab('जवाब: उसी चिंघाड़ में…',540,420,48,(lt-(R(14)-R(12)))/.35,'#FFD27A')}

@@ -6,7 +6,7 @@ KEYW=['पुलिस','सलामी','राजा','मंदिर','ओ�
 const RAM=person({skin:'#4a6a9a',top:'bare',bottom:'dhoti',botCol:'#f0b020',border:'#b81e18',crown:mukut('#e0b020','#b0182a'),kundal:1,necklace:'#d4a017',garland:1,armband:'#d4a017',hair:RH.short('#0e0c10'),tilak:'#f4e3b0',u:95,prop:PROP.bow});
 const RANI=person({female:1,skin:'#c8946a',top:'blouse',topCol:'#8a1a3a',bottom:'saree',botCol:'#c8402a',border:'#e0b020',pallu:'#e8a040',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),necklace:'#d4a017',bindi:1,crown:tiara()});
 const GUARD=person({skin:'#9a6a46',top:'kurta',topCol:'#8a7a52',bottom:'pants',botCol:'#7a6a46',crown:railCap('#5a4a30'),mous:'#1a1410',hair:RH.short('#14100c'),shoe:'#1a1410'});
-const SAL={rsh:2.1,rel:2.6,lsh:.08,lel:.05,head:-.02};
+const SAL={rsh:2.5,rel:2.0,lsh:.08,lel:.05,head:-.02};
 const LV={};
 function setup(){LV.g=[0,1,2].map(i=>LIVE(GUARD,(lt,t)=>idle(smoothPose({},SAL,ss((lt-.25-i*.12)/.35)),t,i+1,.4)));
   LV.ram=LIVE(RAM,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.3)/.8)),t,4,.5));

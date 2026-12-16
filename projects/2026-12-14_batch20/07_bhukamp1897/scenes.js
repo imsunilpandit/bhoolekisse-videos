@@ -32,11 +32,11 @@ function S4(lt,t){const T8=R(8)-R(7);if(lt<T8+.2){x.fillStyle='#1a2226';x.fillRe
 function S5(lt,t){const kk=1+.06*ss(lt/3.5);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);skyV(['#5a6a72','#9aa8a8']);strata(1500);x.fillStyle='#4e7a3e';x.fillRect(-200,1470,W+400,30);plateau(560,1500,700,220+8*Math.sin(t*3));x.restore();
   putLive(LV.mq,lt,t,800,1500,560,1);qmarks(lt,[[560,900,-.1]]);tape('एक पल में… क्यों?',540,250,72,cl(lt/.25));if(lt>R(12)-R(10))lab('जवाब: 45 किलोमीटर नीचे…',540,420,46,(lt-(R(12)-R(10)))/.35,'#FFB347')}
 function S6(lt,t){kb(lt,R(17)-R(14),1.06,1.0,540,980,540,1000,()=>{hills(t);x.fillStyle='#4a6a3e';x.fillRect(-200,1300,W+400,800);putLive(LV.m,lt,t,380,1500,640,1);putLive(LV.w,lt,t,720,1500,600,1)})}
-function S7(lt,t){x.fillStyle='#1c2428';x.fillRect(0,0,W,H);const y0=700;skyV(['#2a3438','#3a484c'],0,y0);strata(y0);x.fillStyle='#4e7a3e';x.fillRect(-200,y0-24,W+400,28);
+function S7(lt,t){x.fillStyle='#2e2218';x.fillRect(0,0,W,H);const y0=700;skyV(['#2a3438','#3a484c'],0,y0);strata(y0);x.fillStyle='#4e7a3e';x.fillRect(-200,y0-24,W+400,28);
   x.fillStyle='#8a7050';x.fillRect(320,y0-200,500,200);x.fillStyle='#4e7a3e';x.fillRect(320,y0-220,500,24);lab('पठार',570,y0-280,40,lt/.4);
-  const pa=ss(lt/1);for(let i=0;i<3;i++){const ax=80+i*60+((t*60)%60);x.save();x.globalAlpha=pa;arrowL(ax-40,1200+i*60,ax+180,1150+i*60,1,'#FFB347',10);x.restore()}lab('भारत की प्लेट →',260,1100,40,(lt-.3)/.4,'#FFB347');
+  const pa=ss(lt/1);for(let i=0;i<3;i++){const ax=80+i*60+((t*60)%60);x.save();x.globalAlpha=pa;arrowL(ax-40,1040+i*60,ax+180,990+i*60,1,'#FFB347',10);x.restore()}lab('भारत की प्लेट →',260,930,40,(lt-.3)/.4,'#FFB347');
   const sq=(lt-(R(18)-R(17)))/.5;if(sq>0){x.save();x.globalAlpha=ss(sq);arrowL(150,y0-100,300,y0-100,1,'#ff6a4a',10);arrowL(990,y0-100,840,y0-100,1,'#ff6a4a',10);x.restore();lab('दबाव',570,y0-360,40,sq,'#ff8a6a')}
-  const fp=(lt-(R(19)-R(17)))/.6;if(fp>0){x.save();x.globalAlpha=ss(fp)*(.7+.3*Math.sin(t*6));x.strokeStyle='#ff4a2a';x.shadowColor='#ff4a2a';x.shadowBlur=24;x.lineWidth=8;x.setLineDash([22,12]);x.beginPath();x.moveTo(300,y0+40);x.lineTo(420,1240);x.stroke();x.restore();lab('छिपी दरार • ~45 km नीचे',560,1240,40,fp,'#ff8a6a')}
+  const fp=(lt-(R(19)-R(17)))/.6;if(fp>0){x.save();x.globalAlpha=ss(fp)*(.7+.3*Math.sin(t*6));x.strokeStyle='#ff4a2a';x.shadowColor='#ff4a2a';x.shadowBlur=24;x.lineWidth=8;x.setLineDash([22,12]);x.beginPath();x.moveTo(300,y0+40);x.lineTo(420,1170);x.stroke();x.restore();lab('छिपी दरार • ~45 km नीचे',600,1190,40,fp,'#ff8a6a')}
   tape('ज़मीन के नीचे',540,250,72,cl(lt/.25))}
 function S8(lt,t){const T22=R(22)-R(20),T23=R(23)-R(20);const pop=ss((lt-T22+.4)/.5),lift=200*pop,tilt=-.08*pop;skyV(['#5a6a72','#9aa8a8']);strata(1500);x.fillStyle='#4e7a3e';x.fillRect(-200,1470,W+400,30);
   const sh=lt>T22-.5&&lt<T22+1.5?10:2;x.save();x.translate(SH(t,sh),SH(t+3,sh));plateau(600,1500,640,lift,tilt);x.restore();

@@ -39,7 +39,7 @@ function pinDrop(cx,cy,label,p){if(p<=0)return;const k=back?back(cl(p/.5)):ss(p)
 // India outline (simplified, drawn in code) for place reveals; pos = [u,v] in 0..1 of the box
 const INDIA=[[.30,.02],[.42,.0],[.50,.07],[.47,.14],[.56,.20],[.70,.22],[.80,.18],[.95,.22],[.98,.30],[.86,.34],[.80,.32],[.74,.38],[.66,.44],[.60,.52],[.56,.62],[.50,.74],[.45,.86],[.40,.98],[.34,.86],[.30,.72],[.26,.58],[.22,.50],[.10,.47],[.02,.40],[.10,.34],[.18,.34],[.16,.26],[.22,.18],[.27,.10]];
 function indiaMap(cx,cy,w,p,pin,label,col='rgba(240,225,195,.92)'){if(p<=0)return;const h=w*1.1;x.save();x.globalAlpha=ss(p*2);x.translate(cx-w/2,cy-h/2);x.beginPath();INDIA.forEach(([u,v],i)=>{const px=u*w,py=v*h;i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();
-  x.fillStyle='rgba(20,18,14,.55)';x.fill();x.strokeStyle=col;x.lineWidth=5;x.setLineDash([2400]);x.lineDashOffset=2400*(1-ss(p*1.4));x.stroke();x.setLineDash([]);x.restore();
+  x.fillStyle='rgba(20,18,14,.55)';x.fill();x.strokeStyle=col;x.lineWidth=5;x.setLineDash([9000]);x.lineDashOffset=9000*(1-ss(p*1.4));x.stroke();x.setLineDash([]);x.restore();
   if(pin)pinDrop(cx-w/2+pin[0]*w,cy-h/2+pin[1]*h,label,(p-.35)/.65)}
 // ---- transitions ----
 TRX.whip=(A,B,p)=>{const e=p<.5?ss(p*2):ss((p-.5)*2);const dir=p<.5?-1:1;const off=(p<.5?e:1-e)*W*.9*dir;const f=p<.5?A:B;for(let i=0;i<6;i++){x.save();x.globalAlpha=i?.16:1;x.translate(off+(i*28*dir*(p<.5?e:1-e)),0);f();x.restore()}};
@@ -60,7 +60,7 @@ function outroHuman(lt,t,draw,o){x.save();const s=1+.05*ss(lt/6);x.translate(540
     const tw=x.measureText(s1).width;x.shadowBlur=0;x.fillStyle=CAPC[0];x.fillRect(540-tw/2*ss(c/.7),472,tw*ss(c/.7),4);x.restore()}
   const sv=lt-(o.s??1.6);if(sv>0){x.save();x.globalAlpha=ss(sv/.5);x.font=F(800,40);x.textAlign='center';x.textBaseline='middle';x.fillStyle='rgba(247,235,211,.92)';x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=16;
     x.fillText(window.IGV?'फ़ॉलो करें  •  @bhoolekisse':'सब्सक्राइब करें  •  भूले किस्से',540,530);x.restore()}
-  if(o.loop&&o.end){const L=lt-(o.end-.55);if(L>0){x.save();x.globalAlpha=ss(L/.55);o.loop(0.0,t);x.restore()}}}
+  if(o.loop&&o.end){const L=lt-(o.end-.55);if(L>0){const k=Math.min(1,L/.55);x.save();if(k<.5){x.globalAlpha=ss(k*2);x.fillStyle='#000';x.fillRect(-50,-50,W+100,H+100)}else{x.fillStyle='#000';x.fillRect(-50,-50,W+100,H+100);x.globalAlpha=ss((k-.5)*2);o.loop(0.0,t)}x.restore()}}}
 function outroHumanEv(at,o){ev(at,'swell',.35);ev(at+(o.c??.4),'tick',.25)}
 // ---- 14 Dec (user): bigger characters, faces clearly visible, zoom on faces, expressions ----
 var BIGK=2.15,BIGCAP=1560;

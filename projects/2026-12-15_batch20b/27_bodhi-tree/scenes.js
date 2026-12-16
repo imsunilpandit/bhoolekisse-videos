@@ -13,8 +13,8 @@ const LV={};
 function setup(){LV.g=LIVE(GUARD,(lt,t)=>idle({rsh:.15,rel:-.2,lsh:.15,lel:-.2,head:.1*Math.sin(t*.7)},t,1,.6));LV.g2=LIVE(GUARD2,(lt,t)=>idle({rsh:.2,rel:-.3,head:-.1*Math.sin(t*.6)},t,2,.6));
   LV.gp=LIVE(GUARD,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,3,.6));
   LV.bud=LIVE(BUDDHA,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.3)/.8)),t,4,.4));
-  LV.monk=LIVE(MONK,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.4)/.7)),t,5,.5));LV.monkP=LIVE(MONK,(lt,t)=>idle({rsh:.9,rel:-.8,lsh:.9,lel:-.8,lean:.08,head:.25},t,6,.5));
-  LV.nun=LIVE(NUN,(lt,t)=>idle({lsh:.6,lel:-1.6,rsh:.6,rel:-1.6,head:-.05},t,7,.5));
+  LV.monk=LIVE(MONK,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.4)/.7)),t,5,.5));LV.monkP=LIVE(MONK,(lt,t)=>idle({rsh:.45,rel:-1.5,lsh:.45,lel:-1.5,lean:.08,head:.25},t,6,.5));
+  LV.nun=LIVE(NUN,(lt,t)=>idle({lsh:.4,lel:-2.25,rsh:.4,rel:-2.25,head:-.05},t,7,.5));
   LV.ashok=LIVE(ASHOK,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.5)/.7)),t,8,.5))}
 // ---- world ----
 function dawn(t,o={}){skyV(o.gold?['#3a5a6a','#a8b090','#f0d090','#f8e0a8']:['#5a8a9a','#a8c8b8','#e8e8c8','#f0e0b0']);glowAt(800,560,360,'rgba(255,230,160,.5)');cloudBank(t,420,'rgba(255,255,255,.22)',5,6);mist(t,1100,.18)}
@@ -27,15 +27,15 @@ function peepal(cx,by,s,t,o={}){x.save();x.translate(cx,by);x.scale(s,s);const s
 function grille(cx,by,w,h,p=1){if(p<=0)return;x.save();x.globalAlpha=ss(p);x.strokeStyle='#2a2e34';x.lineWidth=7;for(let i=0;i<=Math.round(w/40);i++){const px=cx-w/2+i*40;x.beginPath();x.moveTo(px,by);x.lineTo(px,by-h);x.stroke();x.fillStyle='#2a2e34';x.beginPath();x.moveTo(px-8,by-h);x.lineTo(px,by-h-18);x.lineTo(px+8,by-h);x.fill()}
   x.lineWidth=10;for(const yy of[by-12,by-h*.5,by-h+10]){x.beginPath();x.moveTo(cx-w/2,yy);x.lineTo(cx+w/2,yy);x.stroke()}x.restore()}
 function stupa(cx,by,s){x.save();x.translate(cx,by);x.scale(s,s);x.fillStyle='#c8a478';x.fillRect(-260,-60,520,60);x.fillStyle='#d8b488';x.beginPath();x.ellipse(0,-60,230,200,0,Math.PI,0);x.fill();x.fillStyle='rgba(0,0,0,.1)';x.beginPath();x.ellipse(60,-60,170,190,0,Math.PI,0);x.fill();
-  x.fillStyle='#b8946a';x.fillRect(-40,-290,80,30);x.fillRect(-6,-340,12,50);x.fillRect(-40,-330,80,10);x.restore()}
+  x.fillStyle='#b8946a';x.fillRect(-40,-290,80,30);x.fillRect(-5,-352,10,64);x.beginPath();x.ellipse(0,-300,40,9,0,0,6.28);x.ellipse(0,-322,30,8,0,0,6.28);x.ellipse(0,-342,20,7,0,0,6.28);x.fill();x.restore()}
 function sea(t,top){river(t,top,'#3a7a9a','#1a3a5a',6);for(let i=0;i<8;i++){x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=3;const px=((i*160+t*40)%(W+200))-100;x.beginPath();x.moveTo(px,top+40+i*30);x.lineTo(px+60,top+40+i*30);x.stroke()}}
 function goldPot(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#d4a017';x.beginPath();x.ellipse(0,0,46,40,0,0,6.28);x.fill();x.fillStyle='#e8c040';x.fillRect(-40,-44,80,14);x.strokeStyle='#5a7a2a';x.lineWidth=5;x.beginPath();x.moveTo(0,-44);x.lineTo(0,-120);x.stroke();for(let i=0;i<5;i++)leaf(Math.sin(i*1.7)*26,-80-i*12,.7,(i%2?.7:-.7)+Math.sin(t*2+i)*.1);glowAt(0,-40,140,'rgba(255,220,120,.4)');x.restore()}
 function driftLeaves(t,n=8){for(let i=0;i<n;i++){const px=(hash(i)*W+t*30*(1+hash(i+3)))%(W+100)-50,py=(hash(i+5)*H+t*60)%H;leaf(px,py,1.3,t*1.5+i,'rgba(120,190,80,.75)')}}
 // ---- scenes ----
 function S1(lt,t){kb(lt,R(3),1.15,1.0,540,900,540,1000,()=>{dawn(t);hill(t);peepal(540,1360,1.0,t);grille(540,1380,700,330,1);putLive(LV.g,lt,t,260,1500,560,1)});driftLeaves(t,6);
   tape(lt<R(1)?'एक पेड़…':'चौबीस घंटे पहरा!',540,250,74,cl(lt/.25));if(lt>R(2)){countTo(24,' घंटे',540,440,110,(lt-R(2))/.6,'#F5C542')}}
-function S2(lt,t){const T=R(7)-R(3);kb(lt,T,1.0,1.12,540,1000,540,960,()=>{dawn(t);hill(t);peepal(540,1360,.85,t);grille(540,1420,1100,520,1);putLive(LV.g,lt,t,330,1500,580,1);putLive(LV.g2,lt,t,760,1500,560,1)});
-  factCard('1','चार गार्ड',380,430,lt/.35,44);factCard('2','पंद्रह फ़ुट ऊँची जाली',380,550,(lt-(R(4)-R(3)))/.35,44);if(lt>R(5)-R(3)){factCard('3','हर साल',380,670,(lt-(R(5)-R(3)))/.35,44);countTo(12,' लाख ₹',540,820,104,(lt-(R(6)-R(3)))/.7,'#F5C542')}}
+function S2(lt,t){const T=R(7)-R(3);kb(lt,T,1.0,1.12,540,1000,540,960,()=>{dawn(t);hill(t);peepal(540,1360,.85,t);grille(540,1420,1100,520,1);putLive(LV.g,lt,t,290,1500,490,1);putLive(LV.g2,lt,t,800,1500,475,1)});
+  factCard('1','चार गार्ड',380,370,lt/.35,44);factCard('2','पंद्रह फ़ुट ऊँची जाली',380,470,(lt-(R(4)-R(3)))/.35,44);if(lt>R(5)-R(3)){factCard('3','हर साल',380,570,(lt-(R(5)-R(3)))/.35,44);countTo(12,' लाख ₹',540,690,104,(lt-(R(6)-R(3)))/.7,'#F5C542')}}
 function S3(lt,t){const T=R(8)-R(7);dawn(t);x.fillStyle='rgba(20,30,20,.35)';x.fillRect(0,0,W,H);
   if(lt<T+.2){indiaMap(540,860,620,lt/1.0,[.41,.47],'सलामतपुर • मध्य प्रदेश');tape('सलामतपुर की पहाड़ी',540,250,66,cl(lt/.25))}
   else{const l=lt-T;kb(l,3,1.25,1.05,540,820,540,900,()=>{dawn(t,{gold:1});hill(t);peepal(540,1360,1.05,t,{glow:.4});grille(540,1380,720,330,1)});tape('एक पीपल',540,250,80,cl(l/.25))}}
@@ -54,8 +54,8 @@ function S8(lt,t){kb(lt,R(21)-R(19),1.0,1.1,540,1000,500,960,()=>{dawn(t);sea(t,
 function S9(lt,t){kb(lt,R(24)-R(21),1.0,1.12,540,960,540,880,()=>{dawn(t,{gold:1});x.fillStyle='#e8e0d0';x.fillRect(-200,1330,W+400,800);peepal(540,1330,1.1,t,{glow:.5});
     x.fillStyle='#d4a017';x.fillRect(180,1240,720,18);for(let i=0;i<19;i++)x.fillRect(180+i*40,1240,8,100);putLive(LV.monk,lt,t,820,1500,540,1)});
   tape('अनुराधापुर • आज भी ज़िंदा',540,250,62,cl(lt/.25));if(lt>R(22)-R(21))lab('दुनिया का सबसे पुराना',540,430,50,(lt-(R(22)-R(21)))/.35,'#F5C542');if(lt>R(23)-R(21))lab('इंसान का लगाया पेड़!',540,530,50,(lt-(R(23)-R(21)))/.35)}
-function S10(lt,t){const T=R(27)-R(24);kb(lt,T,1.0,1.1,540,1000,540,940,()=>{dawn(t);hill(t);stupa(860,1300,.7);peepal(420,1380,.55,t,{small:1});grille(420,1390,420,200,ss((lt-2)/.6));putLive(LV.monkP,lt,t,640,1500,560,1)});
-  tape(lt<R(25)-R(24)?'दो हज़ार बारह…':(lt<R(26)-R(24)?'उसी का पौधा':'साँची के पास लगा!'),540,250,66,cl(lt/.25));lab('साँची स्तूप',860,560,42,(lt-.6)/.4)}
+function S10(lt,t){const T=R(27)-R(24);kb(lt,T,1.0,1.1,540,1000,540,940,()=>{dawn(t);hill(t);stupa(840,1300,.7);peepal(300,1380,.55,t,{small:1});grille(300,1390,420,200,ss((lt-2)/.6));putLive(LV.monkP,lt,t,560,1500,540,1)});
+  tape(lt<R(25)-R(24)?'दो हज़ार बारह…':(lt<R(26)-R(24)?'उसी का पौधा':'साँची के पास लगा!'),540,250,66,cl(lt/.25));lab('साँची स्तूप',850,1000,42,(lt-.6)/.4)}
 function S11(lt,t){const T=R(30)-R(27);dawn(t,{gold:1});x.fillStyle='rgba(10,20,10,.45)';x.fillRect(0,0,W,H);hill(t);
   const pts=[[230,1150,'बोधगया'],[540,1500,'अनुराधापुर'],[850,1150,'साँची']];pts.forEach(([px,py,l],i)=>{const p=ss((lt-i*.6)/.6);if(p<=0)return;x.save();x.globalAlpha=p;peepal(px,py,.7,t,{small:1,glow:.6});x.restore();lab(l,px,py+70,38,(lt-i*.6)/.4,'#F5C542')});
   x.save();x.strokeStyle='#F5C542';x.lineWidth=7;x.setLineDash([18,12]);x.lineDashOffset=-t*40;const k=ss(lt/(T*.7));x.beginPath();x.moveTo(230,900);x.quadraticCurveTo(380,1250,540,1250);x.quadraticCurveTo(700,1250,230+620*k,900);x.stroke();x.restore();

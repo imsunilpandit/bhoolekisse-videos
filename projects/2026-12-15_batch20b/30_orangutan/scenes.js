@@ -6,9 +6,9 @@ KEYW=['ओरंगुटान!','पाँच','ओरंगुटान','द
 const OFF=person({skin:'#9a6a46',top:'kurta',topCol:'#7a7a4a',bottom:'pants',botCol:'#5a5a3a',crown:railCap('#5a5a3a'),mous:'#14100c',hair:RH.short('#14100c'),shoe:'#1a1410'});
 const VET=person({female:1,skin:'#c8946a',top:'kurta',topCol:'#f0f0f0',bottom:'pants',botCol:'#2a4a6a',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),shoe:'#1a1a1a'});
 const VILL=person({female:1,skin:'#a8714a',top:'blouse',topCol:'#2a6a3a',bottom:'saree',botCol:'#e0a030',border:'#c0392b',pallu:'#e0a030',hair:RH.bun('#14100c'),hairBack:RH.bunBack('#14100c'),bindi:1});
-const LV={};
-function setup(){LV.off=LIVE(OFF,(lt,t)=>idle({rsh:.6,rel:-1.5,lsh:.3,lel:-.5,head:.2},t,1,.6));LV.offP=LIVE(OFF,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,2,.6));
-  LV.vet=LIVE(VET,(lt,t)=>idle({rsh:.5,rel:-1.3,lsh:.5,lel:-1.3,head:.15},t,3,.6));LV.vetP=LIVE(VET,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,4,.6));
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
+function setup(){LV.off=LIVE(OFF,(lt,t)=>idle({rsh:.6,rel:-1.5,lsh:.3,lel:-.5,head:.2},t,1,.6));LV.offP=LIVE(OFF,(lt,t)=>idle(smoothPose({},PT,ss((lt-.4)/.5)),t,2,.6));
+  LV.vet=LIVE(VET,(lt,t)=>idle({rsh:.5,rel:-1.3,lsh:.5,lel:-1.3,head:.15},t,3,.6));LV.vetP=LIVE(VET,(lt,t)=>idle(smoothPose({},PT,ss((lt-.4)/.5)),t,4,.6));
   LV.vil=LIVE(VILL,(lt,t)=>idle({rsh:.9,rel:-1.9,lsh:.2,head:.1},t,5,.6))}
 // orangutan: direct draw, s=scale, pose: 'sit','hang','walk'; o.k=look
 function ora(cx,by,s,t,ph=0,o={}){x.save();x.translate(cx,by);x.scale(s*(o.flip||1),s);const br=Math.sin(t*2+ph)*3,sw=Math.sin(t*1.6+ph);const C='#c4501a',C2='#a03c12',Cl='#e07a3a';
@@ -32,9 +32,9 @@ function village(t){skyV(['#7a8a9a','#b8c0c0','#e8e0c8']);mist(t,1000,.3);ridge(
 function zoo(t){skyV(['#5a8aa0','#a8c8b8','#e8e8c8']);for(let i=0;i<7;i++){x.fillStyle=shd('#2e6a3e',(hash(i)-.5)*.3);x.beginPath();x.ellipse(hash(i+8)*W,900+hash(i)*200,220,160,0,0,6.28);x.fill()}x.fillStyle='#7a9a4a';x.fillRect(-300,1300,W+600,900);
   x.strokeStyle='#6a4a2a';x.lineWidth=16;x.beginPath();x.moveTo(200,1300);x.lineTo(200,700);x.lineTo(880,700);x.lineTo(880,1300);x.stroke();x.lineWidth=6;x.strokeStyle='#c8a070';for(let i=0;i<6;i++){x.beginPath();x.moveTo(300+i*100,700);x.quadraticCurveTo(320+i*100,820,300+i*100,900);x.stroke()}}
 function mapAsia(t,p,route){x.save();x.globalAlpha=ss(p);x.fillStyle='#0e2a3a';x.fillRect(0,0,W,H);x.fillStyle='rgba(240,225,195,.9)';
-  x.beginPath();x.moveTo(140,420);x.lineTo(470,380);x.lineTo(560,520);x.lineTo(470,560);x.lineTo(400,900);x.lineTo(330,720);x.lineTo(200,600);x.closePath();x.fill();
-  x.beginPath();x.moveTo(640,1150);x.lineTo(760,1220);x.lineTo(880,1380);x.lineTo(840,1400);x.lineTo(700,1260);x.closePath();x.fill();x.beginPath();x.ellipse(960,1180,80,110,.3,0,6.28);x.fill();
-  lab('भारत',330,500,40,p,'#0e2a3a');lab('सुमात्रा',760,1440,36,p-.3,'#FF9F43');lab('बोर्नियो',960,1330,34,p-.4,'#FF9F43');
+  x.save();x.globalAlpha=1;x.restore();indiaMap(380,640,460,p*2,null,'');
+  x.beginPath();x.ellipse(760,1270,190,55,.85,0,6.28);x.fill();x.beginPath();x.ellipse(960,1180,80,110,.3,0,6.28);x.fill();
+  lab('भारत',380,600,40,p,'#F0E1C3');lab('सुमात्रा',640,1090,36,p-.3,'#FF9F43');lab('बोर्नियो',960,1010,34,p-.4,'#FF9F43');
   if(route>0){x.strokeStyle='#FF9F43';x.lineWidth=7;x.setLineDash([16,12]);x.lineDashOffset=-t*40;x.beginPath();x.moveTo(760,1260);const k=ss(route);x.quadraticCurveTo(700,900,lerp(760,500,k),lerp(1260,560,k));x.stroke();x.setLineDash([]);pinDrop(500,560,'',(route-.8)*2)}x.restore()}
 function crate(cx,by,s,t){x.save();x.translate(cx,by);x.scale(s,s);x.fillStyle='#a07a4a';x.fillRect(-150,-200,300,200);x.strokeStyle='#6a4a2a';x.lineWidth=8;x.strokeRect(-150,-200,300,200);x.beginPath();x.moveTo(-150,-200);x.lineTo(150,0);x.moveTo(150,-200);x.lineTo(-150,0);x.stroke();x.restore()}
 // ---- scenes ----
@@ -51,10 +51,10 @@ function S6(lt,t){const kk=1+.06*ss(lt/3);x.save();x.translate(540,960);x.scale(
   tape('जवाब…',540,250,74,cl(lt/.25));if(lt>R(11)-R(10))lab('समंदर के उस पार',540,420,54,(lt-(R(11)-R(10)))/.35,'#FF9F43')}
 function S7(lt,t){kb(lt,R(17)-R(12),1.0,1.1,540,1000,540,950,()=>{jungle(t);putLive(LV.offP,lt,t,300,1500,600,1);five(t,720,1430,.9)});
   tape(lt<R(13)-R(12)?'आपको क्या लगता है?':(lt<R(14)-R(12)?'ये आए कैसे?':(lt<R(15)-R(12)?'कमेंट में बताइए':'सब्सक्राइब कीजिए!')),540,250,66,cl(lt/.25))}
-function S8(lt,t){kb(lt,R(18)-R(17),1.15,1.0,540,900,540,1000,()=>{jungle(t);x.strokeStyle='#5a3a22';x.lineWidth=30;x.beginPath();x.moveTo(-100,560);x.quadraticCurveTo(540,620,1200,520);x.stroke();ora(560,950,1.6,t,6,{pose:'hang'});ora(760,1000,.8,t,7,{pose:'hang',flip:-1})});
+function S8(lt,t){kb(lt,R(18)-R(17),1.15,1.0,540,900,540,1000,()=>{jungle(t);x.strokeStyle='#5a3a22';x.lineWidth=30;x.beginPath();x.moveTo(-100,560);x.quadraticCurveTo(540,620,1200,520);x.stroke();ora(560,1102,1.6,t,6,{pose:'hang'});ora(760,825,.8,t,7,{pose:'hang',flip:-1})});
   tape('सिर्फ़ सुमात्रा और बोर्नियो',540,250,62,cl(lt/.25));lab('इंडोनेशिया के जंगल',540,420,48,(lt-.4)/.35,'#7FE0B0')}
 function S9(lt,t){const T=R(22)-R(18);kb(lt,T,1.0,1.08,540,1000,540,960,()=>{skyV(['#4a5a6a','#8a9aa0','#c8ccc0']);river(t,1150,'#3a5a7a','#1a2a3a',5);x.fillStyle='#6a6a5a';x.fillRect(-300,1380,W+600,900);putLive(LV.offP,lt,t,300,1500,600,1);crate(780,1700,1.1,t);qmarks(lt,[[780,1340,0]])});
-  tape('वन अधिकारियों के मुताबिक',540,250,60,cl(lt/.25));factCard('1','कोई जंगली रास्ता नहीं',400,440,(lt-(R(19)-R(18)))/.35,42);factCard('2','यानी इंसान लाए',400,560,(lt-(R(20)-R(18)))/.35,42);factCard('3','तस्करी के शक में जाँच',400,680,(lt-(R(21)-R(18)))/.35,42)}
+  tape('वन अधिकारियों के मुताबिक',540,250,60,cl(lt/.25));factCard('1','कोई जंगली रास्ता नहीं',560,400,(lt-(R(19)-R(18)))/.35,42);factCard('2','यानी इंसान लाए',560,510,(lt-(R(20)-R(18)))/.35,42);factCard('3','तस्करी के शक में जाँच',560,620,(lt-(R(21)-R(18)))/.35,42)}
 function S10(lt,t){const T=R(25)-R(22);kb(lt,T,1.0,1.1,540,1000,540,950,()=>{jungle(t);putLive(LV.vet,lt,t,330,1500,580,1);shadowE(780,1430,120);ora(780,1430,1.5,t,8,{k:-1})});
   tape(lt<R(23)-R(22)?'इंडोनेशिया की टीम ने…':'सुमात्रा के ओरंगुटान',540,250,62,cl(lt/.25));if(lt>R(24)-R(22)){lab('जंगल में बचे सिर्फ़',540,420,46,(lt-(R(24)-R(22)))/.35);countTo(11700,'',540,540,110,(lt-(R(24)-R(22)))/.8,'#FF9F43')}}
 function S11(lt,t){kb(lt,R(27)-R(25),1.0,1.1,540,1000,560,960,()=>{zoo(t);putLive(LV.vetP,lt,t,280,1500,580,1);five(t,700,1420,.85)});

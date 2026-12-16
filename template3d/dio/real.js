@@ -172,7 +172,7 @@ function liveFig(per,poseFn){const [c,g]=mk(RFW,RFH);return {img:c,draw:(lt,t)=>
 const POSE={
  stand:{},
  namaste:{lsh:.32,lel:-2.55,rsh:.32,rel:-2.55},
- point:{rsh:1.25,rel:.1},
+ point:{rsh:.6,rel:1.05},
  raise:{lsh:2.6,lel:.2,rsh:2.6,rel:.2},// both arms up (celebration)
  pray1:{lsh:.25,lel:-2.3,rsh:.15,rel:.05},
  holdGada:{rsh:.28,rel:-2.15,lsh:.12,lel:.1,gadaA:.42},
@@ -219,4 +219,4 @@ function trainArt(n=3,col='#7a2a1a',w=1600){const [c,g]=mk(w,300);const cw=w/n;f
     g.fillStyle='rgba(0,0,0,.25)';g.fillRect(x0,200,cw-16,10);for(let k=0;k<6;k++){g.fillStyle='#1c1a18';g.fillRect(x0+30+k*(cw-60)/6,90,(cw-60)/6-18,56)}g.fillStyle='#d8b048';g.fillRect(x0,170,cw-16,8);
     [x0+50,x0+110,x0+cw-130,x0+cw-70].forEach(wx=>{g.beginPath();g.arc(wx,250,26,0,2*PI);g.fillStyle='#1a1816';g.fill();g.beginPath();g.arc(wx,250,10,0,2*PI);g.fillStyle='#5a5650';g.fill()})}return c}
 function rr2(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
-Object.assign(POSE,{flute:{lsh:.55,lel:-2.35,rsh:.2,rel:-2.0,head:-.12},strikeUp:{rsh:2.9,rel:.25,lsh:2.7,lel:.3,gadaA:-.15},strikeDown:{rsh:.18,rel:-.35,lsh:.35,lel:-.9,lean:.05,gadaA:2.75},faint:{lean:-.22,head:.35,lsh:.2,rsh:.05,lel:.1,rel:.1},warn:{rsh:2.2,rel:-.2,lsh:.15,lel:.1},offer:{lsh:.7,lel:-1.3,rsh:.7,rel:-1.3}});
+Object.assign(POSE,{flute:{lsh:.55,lel:-2.35,rsh:.2,rel:-2.0,head:-.12},strikeUp:{rsh:2.9,rel:.25,lsh:2.7,lel:.3,gadaA:-.15},strikeDown:{rsh:.18,rel:-.35,lsh:.35,lel:-.9,lean:.05,gadaA:2.75},faint:{lean:-.22,head:.35,lsh:.2,rsh:.05,lel:.1,rel:.1},warn:{rsh:1.9,rel:.9,lsh:.15,lel:.1},offer:{lsh:.7,lel:-1.3,rsh:.7,rel:-1.3}});

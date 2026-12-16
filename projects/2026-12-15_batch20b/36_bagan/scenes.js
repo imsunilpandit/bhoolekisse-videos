@@ -8,13 +8,13 @@ const PLK2=person({female:1,skin:'#7a4e32',top:'blouse',topCol:'#2a6a9a',bottom:
 const SAHIB=person({skin:'#e8c0a0',top:'kurta',topCol:'#ece4d0',bottom:'pants',botCol:'#b8a880',crown:railCap('#d8cca8'),mous:'#7a5a3a',hair:RH.short('#7a5a3a'),shoe:'#3a2a1a'});
 const BABU=person({skin:'#9a6a46',top:'kurta',topCol:'#3a6a8a',bottom:'dhoti',botCol:'#ece4d4',hair:RH.short('#120e0c'),mous:'#120e0c',shoe:'#2a2018'});
 const PLUCK=(t,s)=>({rsh:.95+.18*Math.sin(t*3+s),rel:-.7+.25*Math.sin(t*3+s+1),lsh:.7,lel:-.9,head:.12});
-const LV={};
+const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
 function setup(){LV.p=LIVE(PLK,(lt,t)=>idle(PLUCK(t,0),t,1,.6));LV.p2=LIVE(PLK2,(lt,t)=>idle(PLUCK(t,2),t,2,.6));
   LV.pq=LIVE(PLK,(lt,t)=>idle({head:-.12,lsh:.3,lel:-1.6,rsh:.25,rel:-.2},t,3,.6));
   LV.pw=LIVE(PLK,(lt,t)=>idle(smoothPose({},{lsh:.9,lel:-2.3,rsh:.2,rel:.1,head:.05},ss((lt-.3)/.5)),t,4,.6));
   LV.s=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.9,lsh:.15,lel:.1,head:.1},ss((lt-.3)/.6)),t,5,.5));
-  LV.sp=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,6,.5));
-  LV.b=LIVE(BABU,(lt,t)=>idle(smoothPose({},{rsh:2.2,rel:.3,lsh:.2,head:-.1},ss((lt-.3)/.6)),t,7,.5));
+  LV.sp=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},PT,ss((lt-.4)/.5)),t,6,.5));
+  LV.b=LIVE(BABU,(lt,t)=>idle(smoothPose({},{rsh:2.0,rel:1.15,lsh:.2,head:-.1},ss((lt-.3)/.6)),t,7,.5));
   LV.bw=LIVE(BABU,(lt,t)=>idle({rsh:.2,lsh:.2,head:-.05},t,8,.5))}
 // ---- world ----
 function teaSky(t,k){// k: 0 morning, 1 noon, 2 winter dusk
@@ -60,7 +60,7 @@ function sunRace(cx,cy,w,p,t){// arc from right(east) to left(west)
   x.save();x.strokeStyle='rgba(255,230,160,.5)';x.lineWidth=4;x.setLineDash([12,14]);x.beginPath();x.ellipse(cx,cy,w/2,w*.32,0,Math.PI,0);x.stroke();x.setLineDash([]);
   const a=Math.PI*2-p*Math.PI;const sx=cx+Math.cos(a)*w/2,sy=cy+Math.sin(a)*w*.32;glowAt(sx,sy,160,'rgba(255,210,120,.7)');x.fillStyle='#fff0b0';x.beginPath();x.arc(sx,sy,46,0,6.28);x.fill();
   for(let i=0;i<5;i++){x.globalAlpha=.15*(5-i)/5;x.beginPath();x.arc(sx+(i+1)*30,sy+(i+1)*8,40-i*5,0,6.28);x.fill()}x.restore()}
-function S6(lt,t){const T=R(18)-R(13);kb(lt,T,1.0,1.06,540,960,540,1000,()=>{teaSky(t,1);teaHills(t);putLive(LV.p,lt,t,260,1500,560,1);putLive(LV.b,lt,t,820,1500,560,1)});
+function S6(lt,t){const T=R(18)-R(13);kb(lt,T,1.0,1.06,540,960,540,1000,()=>{teaSky(t,1);teaHills(t);putLive(LV.p,lt,t,260,1500,560,1);putLive(LV.b,lt,t,740,1500,560,1)});
   sunRace(540,700,820,(lt*.35)%1,t);tape(lt<R(15)-R(13)?'जवाब… सूरज की दौड़!':'आपका अंदाज़ा?',540,250,70,cl(lt/.25))}
 function S7(lt,t){const T=R(22)-R(18),u=ss(lt/(T*.85));x.fillStyle='#0a1420';x.fillRect(0,0,W,H);
   const cx=540,cy=880,w=720,h=w*1.1;x.save();x.translate(cx-w/2,cy-h/2);x.beginPath();INDIA.forEach(([a,b],i)=>{i?x.lineTo(a*w,b*h):x.moveTo(a*w,b*h)});x.closePath();x.fillStyle='#1a2a3a';x.fill();x.clip();
@@ -71,13 +71,13 @@ function S7(lt,t){const T=R(22)-R(18),u=ss(lt/(T*.85));x.fillStyle='#0a1420';x.f
 function S8(lt,t){const T=R(24)-R(22);x.fillStyle='#0e1814';x.fillRect(0,0,W,H);glowAt(540,800,600,'rgba(255,220,150,.25)');
   indiaMap(540,900,620,1,[.55,.36],'प्रयागराज के पास');x.save();x.strokeStyle='#FFC24A';x.lineWidth=5;x.setLineDash([16,12]);const lx=540-310+.55*620;x.beginPath();x.moveTo(lx,560);x.lineTo(lx,560+700*ss(lt/.8));x.stroke();x.setLineDash([]);x.restore();
   clock(540,560,120,9,Math.floor(lt*8)%60,{lbl:'IST'});putLive(LV.bw,lt,t,880,1500,520,1);tape('पूरे देश की घड़ी एक',540,250,68,cl(lt/.25))}
-function S9(lt,t){const T=R(27)-R(24),u=ss(lt/T);kb(lt,T,1.0,1.08,540,1000,500,980,()=>{teaSky(t,2);teaHills(t,2);putLive(LV.p,lt,t,560,1500,660,1);putLive(LV.p2,lt,t,880,1520,520,1)});
-  x.fillStyle='rgba(40,20,40,'+(.35*u)+')';x.fillRect(0,0,W,H);clock(820,560,120,4,30,{lbl:'4:30'});
+function S9(lt,t){const T=R(27)-R(24),u=ss(lt/T);kb(lt,T,1.0,1.08,540,1000,500,980,()=>{teaSky(t,2);teaHills(t,2);putLive(LV.p,lt,t,370,1500,640,1);putLive(LV.p2,lt,t,880,1520,520,1)});
+  x.fillStyle='rgba(40,20,40,'+(.35*u)+')';x.fillRect(0,0,W,H);clock(230,450,95,4,30,{lbl:'4:30'});
   tape(lt<R(26)-R(24)?'असम… सर्दियों में':'4:30 बजे ही अँधेरा!',540,250,66,cl(lt/.25))}
 function S10(lt,t){const T=R(31)-R(27),j=ss((lt-(R(28)-R(27)))/.8);kb(lt,T,1.0,1.06,540,980,540,1000,()=>{teaSky(t,j>.5?0:2);teaHills(t,j>.5?0:2);putLive(LV.s,lt,t,280,1500,600,1);putLive(LV.p,lt,t,800,1500,560,1)});
-  clock(600,560,150,9+j,0,{lbl:j>.9?'बागान टाइम':''});if(j>0&&j<1){x.save();x.strokeStyle='#FFC24A';x.lineWidth=6;x.beginPath();x.arc(600,560,190,-1.57,-1.57+6.28*j);x.stroke();x.restore()}
+  clock(540,450,110,9+j,0,{lbl:j>.9?'बागान टाइम':''});if(j>0&&j<1){x.save();x.strokeStyle='#FFC24A';x.lineWidth=6;x.beginPath();x.arc(540,450,140,-1.57,-1.57+6.28*j);x.stroke();x.restore()}
   tape(lt<R(28)-R(27)?'तो बागान वालों ने…':(lt<R(29)-R(27)?'घड़ी 1 घंटा आगे!':'काम… धूप के साथ'),540,250,66,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{teaSky(t,0);teaHills(t);clock(540,700,130,10,0);putLive(LV.p,9,t,260,1500,560,1);putLive(LV.b,9,t,540,1500,600,1);putLive(LV.p2,9,t,830,1500,540,1)},{cmt:'चाय',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(31)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{teaSky(t,0);teaHills(t);putLive(LV.p,9,t,210,1500,560,1);putLive(LV.b,9,t,490,1500,600,1);putLive(LV.p2,9,t,900,1500,540,1)},{cmt:'चाय',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(31)})}
 const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'whip',d:.4},{at:R(6),f:S3,tr:'dip',d:.5},{at:R(8),f:S4,tr:'leak',d:.5},{at:R(11),f:S5,tr:'push',d:.5},{at:R(13),f:S6,tr:'match',d:.5},{at:R(18),f:S7,tr:'iris2',d:.6},{at:R(22),f:S8,tr:'push',d:.5},{at:R(24),f:S9,tr:'fade',d:.6},{at:R(27),f:S10,tr:'whip',d:.4},{at:R(31),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'tick',.5);ev(.4,'tick',.45);ev(.8,'tick',.45);ev(R(2),'hit',.7);ev(R(2)+.3,'bell',.5);ev(R(3)-.3,'whoosh',.4);ev(R(5),'hit',.65);ev(R(6)-.3,'whoosh',.35);ev(R(7),'boom',.4);ev(R(8)-.3,'whoosh',.4);ev(R(9),'hit',.6);ev(R(10),'tick',.4);
   ev(R(11)-.3,'whoosh',.35);ev(R(12),'riser',.5);ev(R(13),'hit',.55);ev(R(14),'sparkle',.4);ev(R(18)-.3,'whoosh',.4);ev(R(20),'swell',.4);ev(R(21),'hit',.55);ev(R(22)-.3,'whoosh',.35);ev(R(23),'tick',.4);ev(R(24),'wind',.35);ev(R(26),'boom',.45);ev(R(27)-.3,'whoosh',.4);ev(R(28),'tick',.45);ev(R(28)+.5,'bell',.45);ev(R(30),'sparkle',.4);outroHumanEv(R(31),{c:.5})}

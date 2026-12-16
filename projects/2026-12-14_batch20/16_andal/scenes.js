@@ -11,7 +11,7 @@ function setup(){LV.a=LIVE(ANDAL,(lt,t)=>idle({lsh:.5,lel:-2.0,rsh:.45,rel:-1.9,
   LV.an=LIVE(ANDAL,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.7)),t,2,.6));
   LV.p=LIVE(PERI,(lt,t)=>idle({head:-.05},t,3,.5));
   LV.pp=LIVE(PERI,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.2)/.4)),t,4,.5));
-  LV.pn=LIVE(PERI,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.7)),t,5,.5));
+  LV.pq=LIVE(PERI,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.2)/.5)),t,7,.5));LV.pn=LIVE(PERI,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.7)),t,5,.5));
   LV.v=LIVE(VISHNU,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.3)/.8)),t,6,.5))}
 // ---- world ----
 function dawnSky(t,night){skyV(night?['#0e1030','#2a2a5a','#5a3a6a','#8a5a6a']:['#5a3a5a','#c86a6a','#f0a878','#f8dcb0']);if(night){stars(t,70,800);moon(820,380,40,t)}else glowAt(540,980,700,'rgba(255,200,140,.5)');cloudBank(t,520,night?'rgba(180,170,230,.12)':'rgba(255,220,200,.25)',5,5)}
@@ -30,7 +30,7 @@ function palmLeaf(cx,cy,w,p){if(p<=0)return;x.save();x.globalAlpha=ss(p);x.trans
 // ---- scenes ----
 function S1(lt,t){kb(lt,R(2),1.14,1.0,540,960,540,1000,()=>{dawnSky(t,0);gopuram(250,1300,.75);shrine(760,1380,1.05,t);stoneFloor();lampRow(t,1380);putLive(LV.a,lt,t,520,1500,720,1)});
   tape(lt<R(1)?'भगवान की माला…':'लड़की ने पहले ख़ुद पहनी!',540,250,68,cl(lt/.25))}
-function S2(lt,t){const l3=R(3)-R(2);kb(lt,R(4)-R(2),1.0,1.08,540,1000,540,980,()=>{dawnSky(t,0);shrine(540,1300,.8,t,.7);stoneFloor();putLive(LV.a,lt,t,330,1500,640,1);putLive(LV.pp,lt,t,760,1500,680,1)});
+function S2(lt,t){const l3=R(3)-R(2);kb(lt,R(4)-R(2),1.0,1.08,540,1000,540,980,()=>{dawnSky(t,0);shrine(540,1300,.8,t,.7);stoneFloor();putLive(LV.a,lt,t,330,1500,640,1);putLive(LV.pq,lt,t,760,1500,680,1)});
   tape(lt<l3?'और पकड़ी गई…':'भगवान ने वही माला माँगी!',540,250,64,cl(lt/.25));if(lt<l3)qmarks(lt,[[560,640,.1]])}
 function S3(lt,t){const k=ss(lt/(R(7)-R(4)));dawnSky(t,0);hills(t,'#6a7a5a','#4a5a3a');gopuram(760,1150,.55,'#e8c890');x.fillStyle='#7a8a5a';x.fillRect(-200,1300,W+400,800);
   garland(120,760,760,620,90,k,t);lab('श्रीविल्लिपुत्तूर',200,700,40,lt/.4);lab('तिरुमला • बालाजी',760,520,44,(lt-(R(6)-R(4)))/.4,'#FFD24A');tape(lt<R(5)-R(4)?'आज भी…':'उसकी माला तिरुमला तक',540,250,64,cl(lt/.25))}
@@ -39,7 +39,7 @@ function S4(lt,t){const T8=R(8)-R(7);dawnSky(t,0);x.fillStyle='rgba(20,14,10,.35
   else{const l=lt-T8;kb(l,3,1.0,1.08,540,1000,540,980,()=>{dawnSky(t,0);gopuram(540,1300,.85);stoneFloor();lampRow(t,1385);putLive(LV.an,l,t,540,1500,720,ss(l/.4))});tape('आंडाल',540,250,80,cl(l/.25))}}
 function S5(lt,t){kb(lt,R(12)-R(10),1.0,1.1,540,1050,480,1050,()=>{dawnSky(t,0);x.fillStyle='#8a7a5a';x.fillRect(-200,1380,W+400,700);tulsi(330,1380,1.3,t);glowAt(330,1240,260,'rgba(255,230,160,'+(.5*ss((lt-.8)/.8))+')');putLive(LV.pn,lt,t,760,1500,700,1)});
   tape('कहते हैं…',540,250,68,cl(lt/.25));lab('तुलसी के पौधे के नीचे',540,420,46,(lt-(R(11)-R(10)))/.4,'#9BE08A')}
-function S6(lt,t){const kk=1+.06*ss(lt/4);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);dawnSky(t,1);shrine(540,1300,.8,t,.5);stoneFloor('#6a5a50');putLive(LV.pp,lt,t,330,1500,640,1);putLive(LV.a,lt,t,760,1500,620,1);x.restore();
+function S6(lt,t){const kk=1+.06*ss(lt/4);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);dawnSky(t,1);shrine(540,1300,.8,t,.5);stoneFloor('#6a5a50');putLive(LV.pq,lt,t,290,1500,640,1);putLive(LV.a,lt,t,790,1500,620,1);x.restore();
   qmarks(lt,[[540,640,-.1]]);tape('वही पहनी माला… क्यों?',540,250,64,cl(lt/.25));if(lt>R(14)-R(12))lab('जवाब: आंडाल का प्रेम…',540,420,46,(lt-(R(14)-R(12)))/.35,'#FFD24A')}
 function S7(lt,t){kb(lt,R(19)-R(16),1.06,1.0,540,980,540,1000,()=>{dawnSky(t,0);gopuram(800,1250,.6);x.fillStyle='#4a6a7a';x.fillRect(-200,1200,W+400,130);for(let i=0;i<5;i++){x.fillStyle='rgba(255,230,190,.25)';x.fillRect(80+i*200+Math.sin(t+i)*20,1240+i%2*30,90,4)}x.fillStyle='#b09070';x.fillRect(-200,1330,W+400,700);putLive(LV.an,lt+3,t,420,1480,680,1)})}
 function S8(lt,t){const T21=R(21)-R(19),T23=R(23)-R(19);dawnSky(t,1);x.fillStyle='#2a2430';x.fillRect(-200,1380,W+400,700);putLive(LV.p,lt,t,300,1500,600,1);

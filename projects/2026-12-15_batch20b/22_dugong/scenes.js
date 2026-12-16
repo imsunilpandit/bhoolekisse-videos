@@ -7,7 +7,7 @@ const FISH=person({skin:'#7a4a2a',top:'bare',bottom:'dhoti',botCol:'#2a5a8a',bor
 const FISH2=person({skin:'#8a5a36',top:'kurta',topCol:'#e8dcc0',bottom:'dhoti',botCol:'#c8402a',hair:RH.short('#14100c'),mous:'#14100c'});
 const GIRL=person({female:1,skin:'#9a6a46',top:'blouse',topCol:'#1a7a7a',bottom:'saree',botCol:'#e8a020',border:'#b81e18',pallu:'#d8402a',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),bindi:1});
 const LV={};
-function setup(){LV.f=LIVE(FISH,(lt,t)=>idle(smoothPose({},{rsh:1.35,rel:-.9,lsh:.9,lel:-1.2,head:.1},ss((lt-.2)/.5)),t,1,.6));LV.f2=LIVE(FISH2,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.4)/.5)),t,2,.6));
+function setup(){LV.f=LIVE(FISH,(lt,t)=>idle(smoothPose({},{rsh:.6,rel:-1.2,lsh:.5,lel:-1.0,head:.1},ss((lt-.2)/.5)),t,1,.6));LV.f2=LIVE(FISH2,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.0},ss((lt-.4)/.5)),t,2,.6));
   LV.f0=LIVE(FISH,(lt,t)=>idle({rsh:.3,rel:-.5,lsh:.25,head:-.1},t,3,.6));LV.g=LIVE(GIRL,(lt,t)=>idle(smoothPose({},POSE.raise,ss((lt-.4)/.6)),t,4,.6));LV.g0=LIVE(GIRL,(lt,t)=>idle({lsh:.2,rsh:.3,head:-.1},t,5,.6))}
 // ---- world ----
 function sea(t,bed=1500,dark=0){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3ac8c0');g.addColorStop(.45,'#1a8a9a');g.addColorStop(1,'#0a4a5a');x.fillStyle=g;x.fillRect(-300,-300,W+600,H+600);
@@ -26,7 +26,7 @@ function dugong(cx,cy,s,t,o={}){const sw=Math.sin(t*2.2+(o.ph||0));x.save();x.tr
   if(o.eat){for(let i=0;i<5;i++){x.strokeStyle='#4aa84a';x.lineWidth=5;x.beginPath();x.moveTo(262,96);x.lineTo(262+Math.cos(i)*40,110+i*10);x.stroke()}}x.restore()}
 function surfaceTop(t,dusk=0){skyV(dusk?['#2a3a5a','#c87a6a','#f0b080']:['#4a9ad0','#9ad0e8','#e8f4f0']);glowAt(820,700,300,'rgba(255,240,200,.45)');cloudBank(t,420,'rgba(255,255,255,.3)',5,5);
   x.fillStyle='#2aa0b0';x.fillRect(-300,1000,W+600,1200);for(let i=0;i<16;i++){x.fillStyle='rgba(255,255,255,.25)';x.fillRect(((i*150+t*40)%(W+300))-150,1030+i*36,120,4)}}
-function vallam(cx,cy,s,t,col='#2a6a8a'){x.save();x.translate(cx,cy+Math.sin(t*1.5)*6);x.rotate(Math.sin(t*1.1)*.015);x.scale(s,s);x.fillStyle=col;x.beginPath();x.moveTo(-380,-40);x.lineTo(380,-60);x.quadraticCurveTo(350,50,260,70);x.lineTo(-260,70);x.quadraticCurveTo(-350,50,-380,-40);x.fill();x.fillStyle='#e8c040';x.fillRect(-370,-46,750,14);x.fillStyle='#f0e8d8';x.fillRect(-120,-10,90,30);x.restore()}
+function vallam(cx,cy,s,t,col='#2a6a8a'){x.save();x.translate(cx,cy+Math.sin(t*1.5)*6);x.rotate(Math.sin(t*1.1)*.015);x.scale(s,s*1.6);x.fillStyle=col;x.beginPath();x.moveTo(-380,-40);x.lineTo(380,-60);x.quadraticCurveTo(350,50,260,70);x.lineTo(-260,70);x.quadraticCurveTo(-350,50,-380,-40);x.fill();x.fillStyle='#e8c040';x.fillRect(-370,-46,750,14);x.fillStyle='#f0e8d8';x.fillRect(-120,-10,90,30);x.restore();const wy=cy+Math.sin(t*1.5)*6+50*s;x.fillStyle='#2aa0b0';x.fillRect(-300,wy,W+600,1600);x.fillStyle='rgba(255,255,255,.3)';for(let i=0;i<10;i++)x.fillRect(((i*170+t*50)%(W+300))-150,wy+8+i*40,130,4)}
 function trawler(cx,cy,s,t){x.save();x.translate(cx,cy+Math.sin(t*1.2)*5);x.scale(s,s);x.fillStyle='#6a2a20';x.beginPath();x.moveTo(-300,-60);x.lineTo(300,-60);x.lineTo(240,60);x.lineTo(-260,60);x.closePath();x.fill();x.fillStyle='#e8e0d0';x.fillRect(-120,-170,180,110);x.fillStyle='#3a3a40';x.fillRect(-90,-140,40,30);x.fillRect(-20,-140,40,30);
   x.strokeStyle='#3a3a3a';x.lineWidth=8;x.beginPath();x.moveTo(200,-60);x.lineTo(260,-260);x.stroke();x.restore()}
 function net(cx,cy,w,h,t,a=1){x.save();x.globalAlpha=a;x.strokeStyle='rgba(230,230,210,.7)';x.lineWidth=2;for(let i=0;i<=12;i++){x.beginPath();x.moveTo(cx-w/2+i*w/12,cy-h/2+Math.sin(t+i)*6);x.lineTo(cx-w/2+i*w/12+20,cy+h/2);x.stroke()}for(let j=0;j<=8;j++){x.beginPath();x.moveTo(cx-w/2,cy-h/2+j*h/8);x.quadraticCurveTo(cx,cy-h/2+j*h/8+20*Math.sin(t*.8+j),cx+w/2,cy-h/2+j*h/8);x.stroke()}x.restore()}
@@ -37,7 +37,7 @@ function S1(lt,t){kb(lt,R(3),1.18,1.0,560,1000,540,1000,()=>{sea(t,1500);grass(1
   tape(lt<R(1)?'समुद्र में घास चरने वाली गाय!':'भारत में बस…',540,250,62,cl(lt/.25));if(lt>R(1))countTo(250,'',540,560,150,(lt-R(1))/.9,CAPC[0])}
 function S2(lt,t){const T=R(5)-R(3);kb(lt,T,1.0,1.1,540,960,540,1000,()=>{sea(t,1550);grass(1550,t);dugong(560,1080,1.3,t,{rot:-.08,eat:lt>T*.5})});
   tape(lt<R(4)-R(3)?'अकेला समुद्री स्तनधारी…':'…जो सिर्फ़ घास खाता है!',540,250,60,cl(lt/.25))}
-function S3(lt,t){const T=R(7)-R(5);kb(lt,T,1.05,1.0,540,980,540,980,()=>{surfaceTop(t);const [c2,f2,h2]=bigT(380,1500,560);putLive(LV.f,lt,t,380,1500,560,1);putLive(LV.f2,lt,t,760,1500,520,1);vallam(540,f2-h2*.2,1.55,t)});
+function S3(lt,t){const T=R(7)-R(5);kb(lt,T,1.05,1.0,540,980,540,980,()=>{surfaceTop(t);const [c2,f2,h2]=bigT(380,1500,560);putLive(LV.f,lt,t,380,1500,560,1);putLive(LV.f2,lt,t,760,1500,520,1);vallam(540,f2-h2*.34,1.55,t)});
   tape('मछुआरों का कैमरा…',540,250,66,cl(lt/.25))}
 function S4(lt,t){const T=R(9)-R(7);kb(lt,T,1.12,1.0,560,1000,540,980,()=>{sea(t,1520);grass(1520,t);dugong(520,1020,1.15,t,{smile:1});dugong(640,1260,.55,t,{ph:1.5,smile:1})});phoneFrame(540,1000,900,760,lt/.3);
   tape(lt<R(8)-R(7)?'एक माँ…':'…अपने बच्चे के साथ!',540,250,66,cl(lt/.25))}
@@ -45,7 +45,7 @@ function S5(lt,t){const T=R(11)-R(9);if(lt<1.3){sea(t,1600,.4);indiaMap(540,900,
   const l=lt-1.3;kb(l,T,1.15,1.0,540,960,540,1000,()=>{sea(t,1500);grass(1500,t);dugong(520,1060,1.45,t,{flip:0})});tape('डुगोंग!',540,250,84,cl(l/.25))}
 function S6(lt,t){const T=R(15)-R(11);kb(lt,T,1.0,1.12,540,1000,560,980,()=>{sea(t,1500,.25);grass(1500,t,.6);dugong(540,1060,1.2,t)});qmarks(lt,[[220,640,-.1],[880,600,.15]]);
   tape(lt<R(13)-R(11)?'ख़त्म क्यों हो रहा है?':'जवाब: इसकी थाली',540,250,62,cl(lt/.25))}
-function S7(lt,t){const T=R(18)-R(15);kb(lt,T,1.05,1.0,540,960,540,980,()=>{surfaceTop(t,1);const [c2,f2,h2]=bigT(320,1500,560);putLive(LV.f0,lt,t,320,1500,560,1);putLive(LV.g,lt,t,770,1500,520,1);vallam(540,f2-h2*.2,1.55,t,'#8a3a2a')});
+function S7(lt,t){const T=R(18)-R(15);kb(lt,T,1.05,1.0,540,960,540,980,()=>{surfaceTop(t,1);const [c2,f2,h2]=bigT(320,1500,560);putLive(LV.f0,lt,t,320,1500,560,1);putLive(LV.g,lt,t,770,1500,520,1);vallam(540,f2-h2*.34,1.55,t,'#8a3a2a')});
   tape('आपका जवाब?',540,250,70,cl(lt/.25))}
 function S8(lt,t){const T=R(20)-R(18);kb(lt,T,1.2,1.0,600,1150,540,1050,()=>{sea(t,1500);grass(1500,t,1.3);dugong(520,1250,1.3,t,{eat:1,rot:.12})});
   countTo(40,' किलो',540,560,140,lt/1.2,CAPC[1]);tape('रोज़ घास',540,250,70,cl(lt/.25))}
@@ -61,7 +61,7 @@ function S12(lt,t){const T=R(29)-R(26);kb(lt,T,1.0,1.1,540,980,540,980,()=>{sea(
   tape('भारत का पहला डुगोंग रिज़र्व',540,250,58,cl(lt/.25));factCard('★','पाक खाड़ी, तमिलनाडु',540,1620,(lt-(R(27)-R(26)))/.4,40)}
 function S13(lt,t){const T=R(31)-R(29);kb(lt,T,1.1,1.0,560,1000,540,1000,()=>{sea(t,1520);grass(1520,t,1.2);dugong(500,1000,1.15,t,{smile:1});dugong(660,1250,.6,t,{ph:1.2,smile:1})});
   tape('बहुत अच्छी ख़बर!',540,250,68,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{surfaceTop(t);const [c2,f2,h2]=bigT(300,1500,520);putLive(LV.g0,9,t,300,1500,520,1);putLive(LV.f0,9,t,780,1500,540,1);vallam(540,f2-h2*.2,1.55,t);x.save();x.beginPath();x.rect(0,0,W,1060);x.clip();x.restore()},{cmt:'डुगोंग बचाओ',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(31)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{surfaceTop(t);const [c2,f2,h2]=bigT(300,1500,520);putLive(LV.g0,9,t,300,1500,520,1);putLive(LV.f0,9,t,780,1500,540,1);vallam(540,f2-h2*.34,1.55,t);x.save();x.beginPath();x.rect(0,0,W,1060);x.clip();x.restore()},{cmt:'डुगोंग बचाओ',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(31)})}
 const SCN=[{at:0,f:S1},{at:R(3),f:S2,tr:'push',d:.5},{at:R(5),f:S3,tr:'whip',d:.4},{at:R(7),f:S4,tr:'match',d:.5},{at:R(9),f:S5,tr:'leak',d:.5},{at:R(11),f:S6,tr:'iris2',d:.6},{at:R(15),f:S7,tr:'whip',d:.4},{at:R(18),f:S8,tr:'push',d:.5},{at:R(20),f:S9,tr:'match',d:.5},{at:R(22),f:S10,tr:'whip',d:.4},{at:R(24),f:S11,tr:'dip',d:.5},{at:R(26),f:S12,tr:'leak',d:.6},{at:R(29),f:S13,tr:'iris2',d:.6},{at:R(31),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'water',.5);ev(.15,'hit',.6);ev(R(1),'bubble',.4);ev(R(2),'hit',.7);ev(R(3)-.3,'whoosh',.4);ev(R(4),'hit',.55);ev(R(5)-.2,'whoosh',.45);ev(R(5),'wave',.4);ev(R(7),'click',.6);ev(R(8),'sparkle',.5);ev(R(9)-.3,'whoosh',.4);ev(R(10),'hit',.6);
   ev(R(11)-.3,'whoosh',.4);ev(R(12),'hit',.5);ev(R(13),'riser',.55);ev(R(14),'hit',.55);ev(R(15)-.2,'whoosh',.4);ev(R(18)-.3,'whoosh',.4);ev(R(18),'bubble',.45);ev(R(20)-.3,'whoosh',.35);ev(R(22)-.2,'whoosh',.45);ev(R(22)+.4,'rumble',.6);ev(R(23),'hit',.55);
