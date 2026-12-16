@@ -374,3 +374,12 @@ Voice Viraj, eleven_v4, 1 take each incl. IG फ़ॉलो lines. Credits 11,4
 | 40_gol-gumbaz | physics/acoustics | 569 | गोल गुंबज़: एक ताली, सात गूँज! 400 साल पुराना साउंड सिस्टम 🔊 #shorts |
 QA all 40 finals: -14.3…-14.5 LUFS, TP ≤ -1.0 dB, silences 0, caption onset mean 0.04-0.07 s, line spread 1.0-2.6 (whisper lines lower); frame check: only one black frame in 38_blind-fish at 15.5 s.
 Uploads: YouTube throttled 15 Dec (daily cap) → all 20 added to videos/queue.md.
+
+## 2026-12-16 — "daily 20 continue" run
+No projects/daily/*_batch/STATE.md exists (no new daily batch started yet), so nothing to resume; only the upload queue was drained.
+QA before upload (loudness + fresh sub-agent contact-sheet review): all checked finals -14.3…-14.4 LUFS. Visual: 07_bhukamp1897, 11_haathi, 05_mukhauta(IG), 06_annapurna(IG) only minor issues → uploaded. 13 other queued videos still have SEVERE visual defects (stick arms, broken transition frames, labels over captions) even after the 16 Dec fix commit → held (see videos/queue.md, projects/daily/2026-12-16_continue_qa.md).
+Uploads (YouTube via Zapier, private + publishAt, cat 27, not for kids, hi, containsSyntheticMedia=true):
+- 07_bhukamp1897 AdLX6MShLBY 2026-12-26T07:15Z · IG Buffer 6b228363da34eb853dbbbaa0 same time
+- 11_haathi vDNereE0_tk 2026-12-30T07:11Z · IG Buffer 6b228364510f451b2dcab334 same time
+- IG only (YT already scheduled): 05_mukhauta 6b2283621c9b4bb50e176664 2026-12-24T07:13Z; 06_annapurna 6b22836372d72990ef2f0ef2 2026-12-24T14:15Z
+Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used this run).
