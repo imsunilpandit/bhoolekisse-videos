@@ -8,7 +8,7 @@ const MAN=person({skin:'#a07450',top:'kurta',topCol:'#e8dcc0',bottom:'pants',bot
 const BOY=person({skin:'#b8865e',top:'kurta',topCol:'#d8a040',bottom:'pants',botCol:'#3a3a40',hair:RH.short('#14100c'),u:105,shoe:'#2a2018'});
 const LV={};
 function setup(){LV.b=LIVE(BOT,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.6)/.6)),t,1,.6));LV.b0=LIVE(BOT,(lt,t)=>idle({head:-.15,lsh:.2,rsh:.25,rel:-.6},t,2,.6));
-  LV.m=LIVE(MAN,(lt,t)=>idle({head:-.25,rsh:.3,lsh:.2},t,3,.6));LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:2.4,rel:.2,head:-.3},ss((lt-.8)/.8)),t,4,.6))}
+  LV.m=LIVE(MAN,(lt,t)=>idle({head:-.25,rsh:.3,lsh:.2},t,3,.6));LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:2.0,rel:.85,head:-.3},ss((lt-.8)/.8)),t,4,.6))}
 // ---- world ----
 function morning(t,storm){x.fillStyle='#5a8aa0';x.fillRect(-1200,-1200,W+2400,H+2400);skyV(storm?['#1a2228','#3a4a50','#5a6a6a','#7a8478']:['#5a8aa0','#a8c8b8','#e8e0b0','#f0d898']);glowAt(820,560,420,storm?'rgba(160,180,200,.15)':'rgba(255,230,160,.5)');cloudBank(t,380,storm?'rgba(30,40,46,.6)':'rgba(255,255,255,.2)',6,storm?28:5)}
 function lawn(col='#5a7a3a'){x.fillStyle=col;x.fillRect(-1200,1370,W+2400,2000);x.fillStyle='rgba(0,0,0,.12)';for(let i=0;i<40;i++){x.fillRect(hash(i)*W,1380+hash(i+3)*500,26,3)}}

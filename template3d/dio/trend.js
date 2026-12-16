@@ -64,7 +64,7 @@ function outroHuman(lt,t,draw,o){x.save();const s=1+.05*ss(lt/6);x.translate(540
 function outroHumanEv(at,o){ev(at,'swell',.35);ev(at+(o.c??.4),'tick',.25)}
 // ---- 14 Dec (user): bigger characters, faces clearly visible, zoom on faces, expressions ----
 var BIGK=2.15,BIGCAP=1560;
-function bigT(cx,feet,h){if(typeof BIGF!=='undefined'&&BIGF&&feet>=1380){const h2=Math.min(BIGCAP,h*BIGK);let f2;if(h2>1000){f2=545+h2*.985}else{f2=1770-(1500-feet)*.5}cx=Math.max(190,Math.min(890,540+(cx-540)*1.22));return [cx,f2,h2]}return [cx,feet,h]}
+function bigT(cx,feet,h){if(typeof BIGF!=='undefined'&&BIGF&&feet>=1380){const h2=Math.min(BIGCAP,h*BIGK);let f2;if(h2>1000){f2=545+h2*.985}else{f2=1770-(1500-feet)*.5}cx=Math.max(235,Math.min(845,540+(cx-540)*1.1));return [cx,f2,h2]}return [cx,feet,h]}
 function putLive(L,lt,t,cx,feet,h,a=1){L.draw(lt,t);const [c2,f2,h2]=bigT(cx,feet,h);putFig(L.img,c2,f2,h2,a)}
 // expression timeline from the narration tags (make.sh injects EXTL=[[t0,t1,'tag'],...])
 var EXTL=window.EXTL||[];var CUREX='calm';

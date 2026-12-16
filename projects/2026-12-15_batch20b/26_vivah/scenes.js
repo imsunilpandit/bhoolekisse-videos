@@ -16,7 +16,7 @@ function setup(){
   LV.ram=LIVE(RAM,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.3)/.7)),t,1,.5));
   LV.ramN=LIVE(RAMn,(lt,t)=>idle({rsh:.3,rel:-.5,lsh:.2,lel:-.3},t,2,.5));
   LV.ramW=LIVE(RAMn,(lt,t)=>idle({rsh:.2,rel:-.3,lsh:.25,lel:-.2,lhip:.14*Math.sin(t*4),rhip:-.14*Math.sin(t*4)},t,3,.5));
-  LV.ramLift=LIVE(RAMn,(lt,t)=>idle(smoothPose({rsh:.3,rel:-.4,lsh:.3,lel:-.4},POSE.raise,ss((lt-.2)/.9)),t,4,.4));
+  LV.ramLift=LIVE(RAMn,(lt,t)=>idle(smoothPose({rsh:.3,rel:-.4,lsh:.3,lel:-.4},{lsh:2.3,lel:.9,rsh:2.3,rel:.9},ss((lt-.2)/.5)),t,4,.4));
   LV.sita=LIVE(SITA,(lt,t)=>idle({lsh:.45,lel:-1.7,rsh:.4,rel:-1.6,head:-.12},t,5,.6));
   LV.sitaG=LIVE(SITA,(lt,t)=>idle(smoothPose({lsh:.3,lel:-1.2,rsh:.3,rel:-1.2},{lsh:.75,lel:-1.9,rsh:.75,rel:-1.9},ss((lt-.5)/.8)),t,6,.5));
   LV.sitaV=LIVE(SITAv,(lt,t)=>idle({lsh:.3,lel:-.4,rsh:.35,rel:-.5,head:-.1,lhip:.12*Math.sin(t*4),rhip:-.12*Math.sin(t*4)},t,7,.6));

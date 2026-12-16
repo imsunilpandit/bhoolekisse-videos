@@ -23,7 +23,7 @@ x.strokeStyle='#d4a017';x.lineWidth=2.5;x.beginPath();x.moveTo(22,-30);x.quadrat
 x.strokeStyle=c;x.lineWidth=3;x.beginPath();x.moveTo(-38,-14);x.quadraticCurveTo(-46,-6,-42,0);x.stroke();x.restore()}
 function setup(){LV.h=LIVE(HAN,(lt,t)=>idle(POSE.bless,t,1,.5));LV.b=LIVE(BHIM,(lt,t)=>idle(smoothPose(POSE.holdGada,POSE.namaste,ss((lt-.6)/.8)),t,2,.5));
   LV.bq=LIVE(BHIM,(lt,t)=>idle(POSE.holdGada,t,3,.5));LV.k=LIVE(KING,(lt,t)=>idle(smoothPose({},POSE.bless,ss((lt-.5)/.7)),t,4,.5));LV.p=LIVE(PUJ,(lt,t)=>idle({rsh:.9,rel:-1.2,lsh:.8,lel:-1.3,head:-.15},t,5,.6));
-  LV.pn=LIVE(PUJ,(lt,t)=>idle(POSE.namaste,t,6,.6));LV.c=LIVE(CARV,(lt,t)=>idle({rsh:1.4+.5*Math.sin(t*5),rel:-1.6,lsh:.5,lel:-1.2,head:-.2},t,7,.4))}
+  LV.pn=LIVE(PUJ,(lt,t)=>idle(POSE.namaste,t,6,.6));LV.c=LIVE(CARV,(lt,t)=>idle({rsh:.75+.3*Math.sin(t*5),rel:-1.5,lsh:.3,lel:-1.0,head:-.2},t,7,.4))}
 function forest(t){skyV(['#2a3a30','#4a6a56','#8aa890']);mist(t,520,.2);ridge(820,140,3,'#2e4a38',2,t);pineForest(900,'#1e3628',26,7,.9)}
 function riverbed(t,level,o={}){x.fillStyle='#4a4a46';x.fillRect(-200,1000,W+400,1000);for(let i=0;i<9;i++){x.fillStyle=i%2?'#5a5852':'#625f58';x.beginPath();x.ellipse(hash(i)*W,1060+i*48,260,40,0,0,6.28);x.fill()}
   const pos=[];for(let r=0;r<4;r++)for(let c=0;c<6;c++)pos.push([90+c*180+(r%2)*80+hash(r*7+c)*40,1080+r*90,.32+r*.06]);

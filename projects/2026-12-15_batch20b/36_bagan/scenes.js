@@ -12,9 +12,9 @@ const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
 function setup(){LV.p=LIVE(PLK,(lt,t)=>idle(PLUCK(t,0),t,1,.6));LV.p2=LIVE(PLK2,(lt,t)=>idle(PLUCK(t,2),t,2,.6));
   LV.pq=LIVE(PLK,(lt,t)=>idle({head:-.12,lsh:.3,lel:-1.6,rsh:.25,rel:-.2},t,3,.6));
   LV.pw=LIVE(PLK,(lt,t)=>idle(smoothPose({},{lsh:.9,lel:-2.3,rsh:.2,rel:.1,head:.05},ss((lt-.3)/.5)),t,4,.6));
-  LV.s=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.9,lsh:.15,lel:.1,head:.1},ss((lt-.3)/.6)),t,5,.5));
+  LV.s=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},{rsh:.15,rel:.3,lsh:.15,lel:.1,head:.1},ss((lt-.3)/.6)),t,5,.5));
   LV.sp=LIVE(SAHIB,(lt,t)=>idle(smoothPose({},PT,ss((lt-.4)/.5)),t,6,.5));
-  LV.b=LIVE(BABU,(lt,t)=>idle(smoothPose({},{rsh:2.0,rel:1.15,lsh:.2,head:-.1},ss((lt-.3)/.6)),t,7,.5));
+  LV.b=LIVE(BABU,(lt,t)=>idle(smoothPose({},{rsh:2.7,rel:.35,lsh:.2,head:-.1},ss((lt-.3)/.6)),t,7,.5));
   LV.bw=LIVE(BABU,(lt,t)=>idle({rsh:.2,lsh:.2,head:-.05},t,8,.5))}
 // ---- world ----
 function teaSky(t,k){// k: 0 morning, 1 noon, 2 winter dusk

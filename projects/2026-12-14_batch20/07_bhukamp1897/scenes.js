@@ -6,8 +6,8 @@ KEYW=['भूकंप','पत्थर,','हवा','ग्यारह','द
 const MAN=person({skin:'#b88a62',top:'kurta',topCol:'#e8e0d0',bottom:'dhoti',botCol:'#d8d0c0',shawl:'#8a2a24',hair:RH.short('#14100c'),u:150});
 const WOM=person({female:1,skin:'#c49470',top:'blouse',topCol:'#6a1a2a',bottom:'saree',botCol:'#7a2a3a',border:'#d8b060',pallu:'#a04050',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),necklace:'#c8a040'});
 const LV={};
-function setup(){LV.m=LIVE(MAN,(lt,t)=>idle({rsh:.22,rel:.1,lsh:.18,lel:.05,head:-.1},t,1,.6));LV.w=LIVE(WOM,(lt,t)=>idle({lsh:.4,lel:-1.6,rsh:.4,rel:-1.6,head:-.12},t,2,.6));
-  LV.mq=LIVE(MAN,(lt,t)=>idle({lsh:.3,lel:-1.9,rsh:.6,rel:-2.4,head:.1},t,3,.6))}
+function setup(){LV.m=LIVE(MAN,(lt,t)=>idle({rsh:.22,rel:.1,lsh:.18,lel:.05,head:-.1},t,1,.6));LV.w=LIVE(WOM,(lt,t)=>idle({lsh:.15,lel:.3,rsh:.15,rel:.3,head:-.12},t,2,.6));
+  LV.mq=LIVE(MAN,(lt,t)=>idle({lsh:.14,lel:.3,rsh:.55,rel:1.0,head:.1},t,3,.6))}
 const SH=(t,a)=>a*(Math.sin(t*37)*.6+Math.sin(t*53)*.4);
 function hills(t,k=0){skyV(['#5a6a72','#8a9aa0','#c8d0c8']);mist(t,520,.22);ridge(820,160,2,'#5a7a68',2,t);mist(t,820,.25);ridge(1040,150,4,'#3e604c',4,t);pineForest(1100,'#244232',22,5,.7)}
 function village(t,shake){x.save();x.translate(SH(t,shake),SH(t+1,shake*.6));for(let i=0;i<4;i++)hut(170+i*250,1300,.85,'#b89a74','#5a4a3a');x.restore();x.fillStyle='#4a6a3e';x.fillRect(-200,1300,W+400,800);x.fillStyle='rgba(0,0,0,.12)';x.fillRect(-200,1300,W+400,8)}
@@ -17,7 +17,7 @@ function plateau(cx,by,w,lift,tilt=0){x.save();x.translate(cx,by-lift);x.rotate(
   for(let i=0;i<6;i++){x.fillStyle='#2e5a32';x.beginPath();x.moveTo(-w/2+40+i*w/6,-h-26);x.lineTo(-w/2+60+i*w/6,-h-90);x.lineTo(-w/2+80+i*w/6,-h-26);x.closePath();x.fill()}x.restore()}
 function strata(y0){const c=['#6a5440','#5a4634','#4a3828','#3a2a1e','#2a1e16'];c.forEach((col,i)=>{x.fillStyle=col;x.fillRect(-200,y0+i*140,W+400,140)})}
 // ---- scenes ----
-function S1(lt,t){const sh=8*ss(lt/.3);kb(lt,R(3),1.1,1.0,540,1000,540,1020,()=>{x.save();x.translate(SH(t,sh),SH(t+2,sh*.7));hills(t);x.restore();village(t,sh*1.4);if(lt>R(1)-.2)rocks(lt-R(1)+.2,26,540,1300,900,3);if(lt>R(2))rocks(lt-R(2),18,700,1300,700,9);putLive(LV.mq,lt,t,230,1500,620,1);putLive(LV.w,lt,t,860,1500,580,1)});
+function S1(lt,t){const sh=8*ss(lt/.3);kb(lt,R(3),1.1,1.0,540,1000,540,1020,()=>{x.save();x.translate(SH(t,sh),SH(t+2,sh*.7));hills(t);x.restore();village(t,sh*1.4);if(lt>R(1)-.2)rocks(lt-R(1)+.2,26,540,1300,900,3);if(lt>R(2))rocks(lt-R(2),18,700,1300,700,9);putLive(LV.mq,lt,t,230,1500,620,1);putLive(LV.w,lt,t,780,1500,580,1)});
   tape(lt<R(1)?'एक भूकंप…':'पत्थर हवा में उछले!',540,250,74,cl(lt/.25))}
 function S2(lt,t){const T4=R(4)-R(3);const lift=220*ss((lt-T4)/1.2);skyV(['#6a7a82','#9aa8a8']);strata(1500);x.fillStyle='#4e7a3e';x.fillRect(-200,1470,W+400,30);
   plateau(560,1500,700,lift);x.save();x.strokeStyle='rgba(255,255,255,.85)';x.lineWidth=4;x.setLineDash([12,10]);x.beginPath();x.moveTo(140,1240);x.lineTo(140,1240-lift);x.stroke();x.setLineDash([]);x.restore();
@@ -30,7 +30,7 @@ function S3(lt,t){x.fillStyle='#141a1c';x.fillRect(0,0,W,H);const cx=540,cy=880,
 function S4(lt,t){const T8=R(8)-R(7);if(lt<T8+.2){x.fillStyle='#1a2226';x.fillRect(0,0,W,H);indiaMap(540,880,700,lt/1.0,[.80,.31],'शिलांग पठार • मेघालय');tape('मेघालय',540,250,80,cl(lt/.25))}
   else{const l=lt-T8;kb(l,4,1.0,1.08,540,1000,540,960,()=>{hills(t);village(t,0);putLive(LV.m,l,t,320,1500,620,1);putLive(LV.w,l,t,760,1500,580,1)});tape('शिलांग पठार',540,250,72,cl(l/.25));factCard('1','12 जून 1897',540,440,(l-(R(8)-R(7)-T8))/.35,48)}}
 function S5(lt,t){const kk=1+.06*ss(lt/3.5);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-960);skyV(['#5a6a72','#9aa8a8']);strata(1500);x.fillStyle='#4e7a3e';x.fillRect(-200,1470,W+400,30);plateau(560,1500,700,220+8*Math.sin(t*3));x.restore();
-  putLive(LV.mq,lt,t,800,1500,560,1);qmarks(lt,[[560,900,-.1]]);tape('एक पल में… क्यों?',540,250,72,cl(lt/.25));if(lt>R(12)-R(10))lab('जवाब: 45 किलोमीटर नीचे…',540,420,46,(lt-(R(12)-R(10)))/.35,'#FFB347')}
+  putLive(LV.mq,lt,t,740,1500,560,1);qmarks(lt,[[560,900,-.1]]);tape('एक पल में… क्यों?',540,250,72,cl(lt/.25));if(lt>R(12)-R(10))lab('जवाब: 45 किलोमीटर नीचे…',540,420,46,(lt-(R(12)-R(10)))/.35,'#FFB347')}
 function S6(lt,t){kb(lt,R(17)-R(14),1.06,1.0,540,980,540,1000,()=>{hills(t);x.fillStyle='#4a6a3e';x.fillRect(-200,1300,W+400,800);putLive(LV.m,lt,t,380,1500,640,1);putLive(LV.w,lt,t,720,1500,600,1)})}
 function S7(lt,t){x.fillStyle='#2e2218';x.fillRect(0,0,W,H);const y0=700;skyV(['#2a3438','#3a484c'],0,y0);strata(y0);x.fillStyle='#4e7a3e';x.fillRect(-200,y0-24,W+400,28);
   x.fillStyle='#8a7050';x.fillRect(320,y0-200,500,200);x.fillStyle='#4e7a3e';x.fillRect(320,y0-220,500,24);lab('पठार',570,y0-280,40,lt/.4);

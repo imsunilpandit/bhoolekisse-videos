@@ -10,7 +10,7 @@ const TOUR=person({female:1,skin:'#d8a878',top:'kurta',topCol:'#e86a5a',bottom:'
 const LV={};
 function setup(){LV.h=LIVE(HUNT,(lt,t)=>idle({rsh:1.2+.2*Math.sin(t*2),rel:-.4,lsh:.4,lel:-.6,head:-.2},t,1,.6));
   LV.hDrop=LIVE(HUNT,(lt,t)=>idle(smoothPose({rsh:1.0,rel:-.4},{rsh:.1,rel:-.1,head:.15},ss((lt-.4)/.8)),t,2,.6));
-  LV.g=LIVE(GUIDE,(lt,t)=>idle({rsh:.8,rel:-2.3,lsh:.8,lel:-2.3,head:-.15},t,3,.5));LV.gp=LIVE(GUIDE,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.1,head:.1},ss((lt-.4)/.5)),t,4,.6));
+  LV.g=LIVE(GUIDE,(lt,t)=>idle({rsh:.8,rel:-2.3,lsh:.8,lel:-2.3,head:-.15},t,3,.5));LV.gp=LIVE(GUIDE,(lt,t)=>idle(smoothPose({},{rsh:.15,rel:.3,lsh:.15,lel:.3,head:.1},ss((lt-.4)/.5)),t,4,.6));
   LV.gn=LIVE(GUIDE,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3)/.6)),t,5,.5));
   LV.f=[0,1,2].map(i=>LIVE(FRIEND,(lt,t)=>idle(smoothPose({},POSE.namaste,ss((lt-.3-i*.15)/.6)),t,6+i,.5)));LV.fl=LIVE(FRIEND,(lt,t)=>idle({rsh:.3,lsh:.3,head:.2},t,9,.6));
   LV.tour=LIVE(TOUR,(lt,t)=>idle({rsh:.7,rel:-2.0,lsh:.7,lel:-2.0,head:-.1},t,10,.5))}

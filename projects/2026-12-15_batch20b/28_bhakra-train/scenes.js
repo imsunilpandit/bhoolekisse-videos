@@ -14,7 +14,7 @@ function setup(){LV.el=LIVE(ELDER,(lt,t)=>idle({rsh:.3,rel:-.6,lsh:.2,head:.05},
   LV.boy=LIVE(BOY,(lt,t)=>idle({rsh:2.3+.25*Math.sin(t*6),rel:.3,head:-.1},t,3,.7));LV.girl=LIVE(GIRL,(lt,t)=>idle({lsh:2.2+.25*Math.sin(t*6+1),lel:.3,head:.1},t,4,.7));
   LV.boyS=LIVE(BOY,(lt,t)=>idle({rsh:.2,lsh:.2,head:-.15},t,5,.6));LV.wo=LIVE(WOMAN,(lt,t)=>idle({rsh:.5,rel:-1.4,lsh:.2,head:-.08},t,6,.6));
   LV.tt=LIVE(TT,(lt,t)=>idle({rsh:.6,rel:-1.5,lsh:.2},t,7,.5));
-  LV.w=[0,1].map(i=>LIVE(WORK,(lt,t)=>idle({rsh:2.6,rel:-.6,lsh:2.5,lel:-.6,lean:.05,lhip:.12*Math.sin(t*3.5+i),rhip:-.12*Math.sin(t*3.5+i)},t,8+i,.5)))}
+  LV.w=[0,1].map(i=>LIVE(WORK,(lt,t)=>idle({rsh:2.5,rel:.7,lsh:.15,lel:.25,lean:.05,lhip:.12*Math.sin(t*3.5+i),rhip:-.12*Math.sin(t*3.5+i)},t,8+i,.5)))}
 // ---- world ----
 function hills(t,o={}){skyV(o.dusk?['#2a2a4a','#7a4a5a','#e08a5a','#f8c080']:o.sep?['#6a5a44','#a89070','#d8c098']:['#4a86b8','#9ac0d8','#e8e8d0']);glowAt(820,520,320,o.dusk?'rgba(255,180,100,.5)':'rgba(255,240,200,.4)');cloudBank(t,430,'rgba(255,255,255,.22)',5,5);
   ridge(1000,140,2,o.sep?'#7a6a52':'#6a7a5a',0,t);ridge(1120,100,5,o.sep?'#6a5a44':'#4f6a42',0,t)}
@@ -58,7 +58,7 @@ function S6(lt,t){kb(lt,R(14)-R(12),1.25,1.0,540,800,540,960,()=>{hills(t);dam(5
 function S7(lt,t){kb(lt,R(19)-R(14),1.0,1.1,540,1000,540,960,()=>{hills(t);ground('#a09070');rails(1240,t,0);train(t,1240,0,1.0,{heads:1,off:200+lt*30});putLive(LV.girl,lt,t,360,1500,530,1);putLive(LV.boy,lt,t,720,1500,540,1)});
   tape(lt<R(15)-R(14)?'सोचिए…':(lt<R(16)-R(14)?'खर्चा कौन देता है?':(lt<R(17)-R(14)?'कमेंट में लिखिए':'सब्सक्राइब दबाइए!')),540,250,66,cl(lt/.25))}
 function S8(lt,t){const T=R(22)-R(19);kb(lt,T,1.0,1.1,540,1000,500,960,()=>{hills(t,{sep:1});ground('#9a8460');rails(1260,t,0);train(t,1260,0,.95,{sep:1,off:120+lt*90});
-    [0,1].forEach(i=>{putLive(LV.w[i],lt,t,320+i*420,1500,560,1);const [cx,f,h]=bigT(320+i*420,1500,560);x.fillStyle='#d8ccb0';rr(cx-80,f-h*1.06,160,70,10);x.fill();x.fillStyle='#8a7a5a';x.font=F(800,26);x.textAlign='center';x.fillText('सीमेंट',cx,f-h*1.06+44)})});
+    [0,1].forEach(i=>{putLive(LV.w[i],lt,t,290+i*500,1500,560,1);const [cx,f,h]=bigT(290+i*500,1500,560);x.fillStyle='#d8ccb0';rr(cx-80,f-h*1.06,160,70,10);x.fill();x.fillStyle='#8a7a5a';x.font=F(800,26);x.textAlign='center';x.fillText('सीमेंट',cx,f-h*1.06+44)})});
   x.save();x.fillStyle='rgba(120,90,50,.15)';x.fillRect(0,0,W,H);x.restore();lab('१९४८ • 1948',540,440,90,lt/.5,'#FFC23A');tape(lt<R(20)-R(19)?'भाखड़ा बाँध बन रहा था':(lt<R(21)-R(19)?'मज़दूर और सामान…':'ये पटरी बिछी'),540,250,64,cl(lt/.25))}
 function S9(lt,t){const T=R(26)-R(22);kb(lt,T,1.0,1.12,540,960,540,900,()=>{hills(t);dam(540,1120,.75,t,{water:1});sutlej(t,1120);x.fillStyle='#8a8a5a';x.fillRect(-300,1300,W+600,700);rails(1300,t,0);train(t,1300,300,.9,{heads:1})});
   tape(lt<R(23)-R(22)?'बाँध बन गया…':(lt<R(24)-R(22)?'ट्रेन नहीं रुकी':'भारतीय रेल नहीं…'),540,250,68,cl(lt/.25));if(lt>R(25)-R(22))lab('भाखड़ा ब्यास प्रबंधन बोर्ड',540,420,46,(lt-(R(25)-R(22)))/.35,'#5FD4D0')}

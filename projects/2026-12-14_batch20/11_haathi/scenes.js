@@ -6,7 +6,7 @@ KEYW=['हाथियों','दफ़ना','पैर','सिर,','मि
 const WORK=person({female:1,skin:'#9a6a46',top:'blouse',topCol:'#2a6a4a',bottom:'saree',botCol:'#c84a2a',border:'#e0b020',pallu:'#d8a030',hair:RH.bun('#120e0c'),hairBack:RH.bunBack('#120e0c'),necklace:'#c8a040'});
 const RES=person({skin:'#a8714a',top:'kurta',topCol:'#5a6a3a',bottom:'pants',botCol:'#3a3a32',hair:RH.short('#14100c'),mous:'#14100c',shoe:'#2a2a2a'});
 const LV={};
-function setup(){LV.w=LIVE(WORK,(lt,t)=>idle({rsh:.6,rel:-1.9,lsh:.3,lel:-.6,head:-.15},t,1,.5));LV.r=LIVE(RES,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.5)/.7)),t,2,.5))}
+function setup(){LV.w=LIVE(WORK,(lt,t)=>idle({rsh:.14,rel:.3,lsh:.14,lel:.3,head:-.15},t,1,.5));LV.r=LIVE(RES,(lt,t)=>idle(smoothPose({},POSE.point,ss((lt-.5)/.7)),t,2,.5))}
 // elephant side view (painted, code-drawn). trunk: 0=down .. 1=raised trumpet
 function eleph(cx,by,s,t,o={}){const f=o.flip||1,tr=o.trunk||0,wk=o.walk?Math.sin(t*3+(o.ph||0)):0;x.save();x.translate(cx,by);x.scale(s*f,s);const c=o.col||'#7a7470',d=shd(c,-.18);
   x.fillStyle='rgba(0,0,0,.25)';x.beginPath();x.ellipse(0,0,150,14,0,0,6.28);x.fill();
@@ -23,7 +23,7 @@ function drain(cy,mound=0,t=0){x.fillStyle='#8a4a2a';x.fillRect(-200,cy-30,W+400
   if(mound>0){x.fillStyle='#9a5430';x.beginPath();x.ellipse(540,cy+10,200*mound,70*mound,0,Math.PI,0);x.fill();x.fillStyle='rgba(255,255,255,.08)';for(let i=0;i<20;i++){x.beginPath();x.arc(400+hash(i)*280,cy-10-hash(i+3)*50*mound,4,0,6.28);x.fill()}
     for(let i=0;i<4;i++){x.fillStyle='#c84a6a';x.beginPath();x.arc(470+i*45,cy-40*mound,7,0,6.28);x.fill()}}}
 function scene(t,dusk,o={}){teaSky(t,dusk);ridge(900,120,3,dusk?'#4a4a52':'#6a8a7a',2,t);teaRows(1020,dusk?.12:0);x.fillStyle=dusk?'#5a5a3a':'#6a7a3a';x.fillRect(-200,1400,W+400,700);drain(1660,o.mound??1,t)}
-function herd(t,o={}){const tr=o.trunk||0;eleph(560,1500,.8,t,{trunk:tr*.6,col:'#6a6460',walk:o.walk,ph:3});eleph(80,1720,1.3,t,{trunk:tr*.8,walk:o.walk,ph:1});eleph(1000,1740,1.35,t,{trunk:tr,flip:-1,walk:o.walk,ph:2});if(o.calf)eleph(700,1780,.8,t,{col:'#8a8480',walk:o.walk,ph:4,flip:-1})}
+function herd(t,o={}){const tr=o.trunk||0;eleph(560,1500,.8,t,{trunk:tr*.6,col:'#6a6460',walk:o.walk,ph:3});eleph(80,1720,1.3,t,{trunk:Math.min(tr*.8,.35),walk:o.walk,ph:1});eleph(1000,1740,1.35,t,{trunk:Math.min(tr,.35),flip:-1,walk:o.walk,ph:2});if(o.calf)eleph(700,1780,.8,t,{col:'#8a8480',walk:o.walk,ph:4,flip:-1})}
 function S1(lt,t){kb(lt,R(2),1.12,1.0,540,1250,540,1200,()=>{scene(t,0,{mound:ss(lt/1.2)});herd(t,{trunk:.15+.1*Math.sin(t*2)})});tape(lt<R(1)?'हाथियों ने अपने बच्चे को…':'ज़मीन में दफ़ना दिया!',540,250,62,cl(lt/.25))}
 function S2(lt,t){const kk=1+.06*ss(lt/3);x.save();x.translate(540,960);x.scale(kk,kk);x.translate(-540,-1200);scene(t,0);x.restore();x.fillStyle='rgba(10,10,10,.35)';x.fillRect(0,0,W,H);
   tape('कैसे?',540,250,72,cl(lt/.25));factCard('1','पैर ऊपर',540,520,lt/.35,48);factCard('2','सिर मिट्टी के नीचे',540,660,(lt-(R(3)-R(2)))/.35,48)}
@@ -40,10 +40,10 @@ function S8(lt,t){const T21=R(21)-R(19);kb(lt,R(22)-R(19),1.0,1.08,540,1150,540,
   tape(lt<R(20)-R(19)?'बच्चे बीमारी से मरे थे':'झुंड उन्हें नाली तक लाया',540,250,62,cl(lt/.25));if(lt>T21){x.save();x.globalAlpha=.8*ss((lt-T21)/.4)*(0.6+.4*Math.sin(t*5));x.strokeStyle='#FFD27A';x.lineWidth=6;x.strokeRect(20,1620,W-40,100);x.restore();lab('सिंचाई वाली नाली',540,1560,42,(lt-T21)/.35,'#FFD27A')}}
 function S9(lt,t){const T25=R(25)-R(22);scene(t,0,{mound:ss(lt/2)});for(let i=0;i<3;i++){const px=[260,540,820][i];x.save();x.globalAlpha=.85;arrowL(px,1180,px+(540-px)*.5,1600,ss((lt-.3-i*.2)/.5),'#FFD27A',9);x.restore()}
   herd(t,{trunk:0});factCard('1','कई हाथी मिलकर मिट्टी डालें',540,430,(lt-(R(23)-R(22)))/.35,40);if(lt>T25)factCard('2','सिर पहले ढका — शायद बचाने को',540,540,(lt-T25)/.35,40);tape('पैर ऊपर क्यों?',540,250,70,cl(lt/.25))}
-function S10(lt,t){const tr=.4+.6*ss((lt-.4)/.8);kb(lt,R(32)-R(27),1.0,1.1,540,1150,540,1100,()=>{scene(t,1,{mound:1});herd(t,{trunk:tr,calf:1});putLive(LV.w,lt,t,980,1500,520,1)});
+function S10(lt,t){const tr=.4+.6*ss((lt-.4)/.8);kb(lt,R(32)-R(27),1.0,1.1,540,1150,540,1100,()=>{scene(t,1,{mound:1});herd(t,{trunk:tr,calf:1})});
   tape('और वो चिंघाड़…',540,250,70,cl(lt/.25));if(lt>R(29)-R(27))lab('शोक हो सकता है',540,420,54,(lt-(R(29)-R(27)))/.35,'#FFD27A');if(lt>R(30)-R(27))lab('जैसे हम रोते हैं',540,520,44,(lt-(R(30)-R(27)))/.35)}
 function S11(lt,t){kb(lt,R(34)-R(32),1.0,1.06,540,1150,540,1120,()=>{scene(t,1,{mound:1});herd(t,{trunk:.15})});tape('हाथी भी अपनों को विदा करते हैं',540,250,58,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{scene(t,1,{mound:1});herd(t,{trunk:.2,calf:1});putLive(LV.w,9,t,980,1500,520,1)},{cmt:'गजराज',c:.4,s:2.0,loop:S1,end:TOTAL+.9-R(34)})}
+function OUT(lt,t){outroHuman(lt,t,l=>{scene(t,1,{mound:1});herd(t,{trunk:.2,calf:1})},{cmt:'गजराज',c:.4,s:2.0,loop:S1,end:TOTAL+.9-R(34)})}
 const SCN=[{at:0,f:S1},{at:R(2),f:S2,tr:'dip',d:.5},{at:R(5),f:S3,tr:'whip',d:.4},{at:R(7),f:S4,tr:'match',d:.5},{at:R(9),f:S5,tr:'push',d:.5},{at:R(12),f:S6,tr:'leak',d:.5},{at:R(16),f:S7,tr:'fade',d:.6},{at:R(19),f:S8,tr:'iris2',d:.6},{at:R(22),f:S9,tr:'whip',d:.4},{at:R(27),f:S10,tr:'dip',d:.6},{at:R(32),f:S11,tr:'fade',d:.5},{at:R(34),f:OUT,tr:'leak',d:.6}];
 function events(){ev(0,'drone',.5);ev(.1,'hit',.5);ev(R(1),'boom',.55);ev(R(2)-.3,'whoosh',.4);ev(R(2),'tick',.4);ev(R(3),'tick',.4);ev(R(5)-.2,'whoosh',.4);ev(R(6),'hit',.6);ev(R(7)-.3,'whoosh',.35);ev(R(8),'wind',.35);
   ev(R(9)-.3,'whoosh',.35);ev(R(9)+.3,'rumble',.4);ev(R(11),'trumpet',.55);ev(R(12)-.3,'whoosh',.35);ev(R(13),'riser',.55);ev(R(14),'hit',.5);ev(R(16),'wind',.35);ev(R(19),'drone',.45);ev(R(22)-.2,'whoosh',.4);ev(R(23),'tick',.35);ev(R(25),'tick',.35);ev(R(27),'trumpet',.45);ev(R(29),'swell',.4);ev(R(32),'wind',.3);outroHumanEv(R(34),{c:.4})}

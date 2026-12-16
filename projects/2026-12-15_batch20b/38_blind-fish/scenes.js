@@ -7,7 +7,7 @@ const GARO=person({female:1,skin:'#a87a52',top:'blouse',topCol:'#2a3a7a',bottom:
 const DOC=person({skin:'#b08458',top:'kurta',topCol:'#e8eef0',bottom:'pants',botCol:'#33384a',hair:RH.short('#120e0c'),shoe:'#2a2018'});
 const BOY=person({skin:'#a87a52',top:'kurta',topCol:'#e0a020',bottom:'pants',botCol:'#2a3a4a',hair:RH.short('#0e0a08'),u:105,shoe:'#2a2018'});
 const LV={};const PT={rsh:.6,rel:1.05,lsh:.12,lel:.1};
-function setup(){LV.g=LIVE(GARO,(lt,t)=>idle({rsh:1.7+.35*Math.sin(t*2.4),rel:-.6,lsh:1.6+.35*Math.sin(t*2.4+3),lel:-.6,head:.15},t,1,.6));// pulling rope
+function setup(){LV.g=LIVE(GARO,(lt,t)=>idle({rsh:2.2+.3*Math.sin(t*2.4),rel:.6,lsh:2.0+.3*Math.sin(t*2.4+3),lel:.6,head:.15},t,1,.6));// pulling rope
   LV.gs=LIVE(GARO,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,2,.6));LV.d=LIVE(DOC,(lt,t)=>idle(smoothPose({},{rsh:.9,rel:-1.7,lsh:.15,head:.12},ss((lt-.2)/.5)),t,3,.6));
   LV.dp=LIVE(DOC,(lt,t)=>idle(smoothPose({},PT,ss((lt-.3)/.5)),t,4,.6));LV.dq=LIVE(DOC,(lt,t)=>idle({head:-.1,lsh:.3,lel:-1.6,rsh:.2},t,5,.6));
   LV.k=LIVE(BOY,(lt,t)=>idle(smoothPose({},{rsh:.6,rel:-1.8,lsh:.6,lel:-1.8,head:.2},ss((lt-.3)/.5)),t,6,.6))}

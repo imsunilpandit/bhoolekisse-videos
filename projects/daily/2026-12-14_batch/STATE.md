@@ -12,3 +12,9 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 | 25_frog 35_amber 37_yeti | visual_ok (audit OK) | |
 | 03 06 07 08 09 11 15 16 18 20 23 24 26 27 28 29 32 33 34 36 38 39 40 | scenes_fixed (03d0ed9) → rendering 17 Dec | |
 | 12_bargad 17_ghati 19_zawar | needs scene fix (continue_qa) | |
+
+## 17 Dec run log
+- Engine fixes (template3d/dio): real.js arm() — hands never cross body centre (no X arms), near-horizontal forearms on a hanging upper arm angled down (no sideways sticks); trend.js bigT — cx spread 1.1, clamp 235..845 (less edge cut-off).
+- Scene fixes: 03 (small man on rooftops removed), 06, 07, 11, 12, 17 (S7 push→dip), 09, 26, 28, 29, 32, 36, 38.
+- Stills (every 4 s) reviewed by fresh sub-agents twice; all SEVERE fixed → full render queue (/home/claude/v/q.txt).
+- Render order: 16 06 07 11 03 08 15 18 20 12 17 19 23 24 26 27 28 33 34 39 40 09 29 32 36 38. After render: contact-sheet review by fresh agent, then push to videos/.
