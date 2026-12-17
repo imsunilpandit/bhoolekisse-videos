@@ -2,7 +2,7 @@
 > FIX-SESSION HOLD (16 Dec): all 40 videos of batch20/batch20b are being re-rendered after a visual audit (another session). Do NOT upload any videos/2026-12-14_* or 2026-12-15_* file unless its slug is listed under 'FIXED + re-reviewed' below. Already-scheduled items using old (defective) files: YT 01,02,04,05,06,07,11 and Buffer 01,02,05,06,07,11 — the fix session replaces them.
 
 ## FIXED + re-reviewed (safe to upload)
-01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix)
+01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi; 17 Dec: 16_andal 06_annapurna 11_haathi 03_jharia 07_bhukamp1897 08_sohra 18_soons 20_ballast 12_bargad 15_kuttanad 17_ghati (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix)
 
 ## URGENT replacements (old defective YouTube uploads moved to private + publishAt 2027 with title "[OLD – delete]"; user should delete them in Studio)
 | slug | old YT id | new YT id | slot (UTC) | IG Buffer |
@@ -10,10 +10,10 @@
 | 01_ramraja | pMs6MRI7QF8 | giRsIqVJuh4 ✔ (synthetic flag set 17 Dec) | 2026-12-22T07:13Z | 6b1fd830799ad0f88f33f0e8 asset replaced ✔ |
 | 02_navkalevar | nJkbMkPbdyk | n1kC-beFwkU ✔ (17 Dec, synthetic set) | 2026-12-22T14:15Z | 6b1fd8319268188c781a7c89 asset replaced ✔ |
 | 04_chadar | 0knr-mK10U0 | MCgt4Xf-C5k ✔ (17 Dec, synthetic set) | 2026-12-23T14:17Z | none yet |
-| 05_mukhauta | BtRgppobntc | TODO upload (Zapier throttled 17 Dec after 2 uploads) | 2026-12-24T07:13Z | 6b2283621c9b4bb50e176664 asset replaced ✔ |
-| 06_annapurna | l0h41O3-QXc | TODO (after re-render + review) | 2026-12-24T14:15Z | 6b22836372d72990ef2f0ef2 moved to DRAFT (old file) |
-| 07_bhukamp1897 | AdLX6MShLBY | TODO (after re-render + review) | 2026-12-26T07:15Z | 6b228363da34eb853dbbbaa0 moved to DRAFT (old file) |
-| 11_haathi | vDNereE0_tk | TODO (after re-render + review) | 2026-12-30T07:11Z | 6b228364510f451b2dcab334 moved to DRAFT (old file) |
+| 05_mukhauta | BtRgppobntc | TODO upload (Zapier throttled again 17 Dec 05:50 IST; YT quota resets ~13:30 IST) | 2026-12-24T07:13Z | 6b2283621c9b4bb50e176664 asset replaced ✔ |
+| 06_annapurna | l0h41O3-QXc | TODO upload (fixed + reviewed 17 Dec) | 2026-12-24T14:15Z | 6b22836372d72990ef2f0ef2 DRAFT, fixed asset attached 17 Dec — reschedule when a Buffer slot frees |
+| 07_bhukamp1897 | AdLX6MShLBY | TODO upload (fixed + reviewed 17 Dec) | 2026-12-26T07:15Z | 6b228363da34eb853dbbbaa0 DRAFT, fixed asset attached 17 Dec — reschedule when a slot frees |
+| 11_haathi | vDNereE0_tk | TODO upload (fixed + reviewed 17 Dec) | 2026-12-30T07:11Z | 6b228364510f451b2dcab334 DRAFT, fixed asset attached 17 Dec — reschedule when a slot frees |
 Upload limits: Zapier YouTube ~5/day; Windsor youtube_upload_video only 1/day (free plan). 02 + 04 done 17 Dec; 05 next. Buffer full (10 scheduled) on 17 Dec 05:00 IST.
 YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned slots = 2 public/day (12:4x / 19:4x IST).
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
