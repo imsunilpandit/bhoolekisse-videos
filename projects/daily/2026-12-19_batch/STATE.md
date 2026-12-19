@@ -6,23 +6,28 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 
 | slug | type (follows) | stage | note |
 |---|---|---|---|
-| 01_tanot | deity+impossible (लेटे हनुमान) | script | 1965: shells fell, didn't explode |
-| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | script | flag changed daily, 800 yrs |
-| 03_kuber-karz | deity legend (सारंगपुर) | script | Venkateswara's loan from Kubera |
-| 04_bhojpur | deity+engineering (बृहदेश्वर) | script | giant monolithic linga, ramp |
-| 05_ganesh-doodh | deity+physics (माखन गेंद) | script | 21 Sep 1995 milk miracle, capillary |
-| 06_kanipakam | deity legend (सारंगपुर छड़ी) | script | growing idol, well |
-| 07_makardhwaj | deity shock (लेटे हनुमान) | script | Hanuman's son, Bet Dwarka |
-| 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | script | Kolhapur Mahalakshmi sun rays |
-| 09_kanakana-kindi | deity legend (सारंगपुर) | script | Udupi Krishna turned around |
-| 10_amarnath | deity+physics (माखन गेंद) | script | ice lingam formation |
-| 11_chenab | physics phir bhi (11,000 वोल्ट) | script | world's highest rail arch bridge |
-| 12_theemithi | physics/danger (कबूतर) | script | fire walking, why no burns |
-| 13_leh-airport | physics phir bhi (11,000 वोल्ट) | script | flights only in morning |
-| 14_howrah | physics/engineering (11,000 वोल्ट) | script | no nuts & bolts |
-| 15_silkyara | survival (ओंगे सुनामी) | script | 41 workers, 17 days |
-| 16_dras | danger/survival (ओंगे) | script | -60°C and people live |
-| 17_king-cobra | animal shock (हॉर्नबिल) | script | only snake that builds a nest |
-| 18_flying-snake | animal shock (हॉर्नबिल) | script | snake that glides |
-| 19_yellow-frog | animal shock (Similipal) | script | bullfrogs turn yellow |
-| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | script | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
+| 01_tanot | deity+impossible (लेटे हनुमान) | prep | 1965: shells fell, didn't explode |
+| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | prep | flag changed daily, 800 yrs |
+| 03_kuber-karz | deity legend (सारंगपुर) | prep | Venkateswara's loan from Kubera |
+| 04_bhojpur | deity+engineering (बृहदेश्वर) | prep | giant monolithic linga, ramp |
+| 05_ganesh-doodh | deity+physics (माखन गेंद) | prep | 21 Sep 1995 milk miracle, capillary |
+| 06_kanipakam | deity legend (सारंगपुर छड़ी) | prep | growing idol, well |
+| 07_makardhwaj | deity shock (लेटे हनुमान) | prep | Hanuman's son, Bet Dwarka |
+| 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | prep | Kolhapur Mahalakshmi sun rays |
+| 09_kanakana-kindi | deity legend (सारंगपुर) | prep | Udupi Krishna turned around |
+| 10_amarnath | deity+physics (माखन गेंद) | prep | ice lingam formation |
+| 11_chenab | physics phir bhi (11,000 वोल्ट) | prep | world's highest rail arch bridge |
+| 12_theemithi | physics/danger (कबूतर) | prep | fire walking, why no burns |
+| 13_leh-airport | physics phir bhi (11,000 वोल्ट) | prep | flights only in morning |
+| 14_howrah | physics/engineering (11,000 वोल्ट) | prep | no nuts & bolts |
+| 15_silkyara | survival (ओंगे सुनामी) | prep | 41 workers, 17 days |
+| 16_dras | danger/survival (ओंगे) | prep | -60°C and people live |
+| 17_king-cobra | animal shock (हॉर्नबिल) | prep | only snake that builds a nest |
+| 18_flying-snake | animal shock (हॉर्नबिल) | prep | snake that glides |
+| 19_yellow-frog | animal shock (Similipal) | prep | bullfrogs turn yellow |
+| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | prep | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
+
+## 19/20 Dec run log
+- 11_haathi YT uploaded via Windsor (nMEvuc-W8vs, 30 Dec 07:11Z); Zapier still throttled.
+- 20 scripts by 4 research agents (SCRIPT_BRIEF.md), all format-checked. 20_sundarban-mask replaced by 20_bhitarkanika-croc (mask topic = 05_mukhauta).
+- Voices: 20 × eleven_v4 Viraj, 1 take each, 575-631 credits each, 12,008 total (flows.txt). Prep (prep_voice→igsplit→levellines) done for all 20 in /home/claude/v (helper /home/claude/v/prep.sh, copy in this folder).
