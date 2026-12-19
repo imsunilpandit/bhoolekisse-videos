@@ -35,3 +35,4 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only; earlier SEVERE issues verified fixed): 39_srirangam 40_gol-gumbaz 09_sahasralinga 29_mangalajodi
 - visual_ok + pushed (19 Dec, fresh review PASS, earlier SEVERE verified fixed): 32_dhanu 36_bagan 38_blind-fish 14_kanyakumari 25_frog
 - ==> ALL 40 slugs of batch20 + batch20b are now pushed (fixed + fresh-reviewed). Remaining work = uploads only (see videos/queue.md). Next daily run may start a new 20-batch.
+- Uploads 19 Dec: YT 05 (2y3oEzArih8), 06 (VNBgRnNIE0k), 07 (gznfUvczZSw); IG Buffer 04/06/07/11 scheduled (Buffer full). Zapier throttled after 07. ElevenLabs: no generation this run; 152,303 credits left.
