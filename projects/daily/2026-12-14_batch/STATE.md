@@ -8,8 +8,9 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 | slug | stage | note |
 |---|---|---|
 | 01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi | pushed (visual_ok 16 Dec) | upload replacements 02,04,05 |
-| 14_kanyakumari | pushed, needs re-review | |
-| 25_frog 35_amber 37_yeti | visual_ok (audit OK) | |
+| 14_kanyakumari | scenes_fixed 19 Dec (label moved) → rendering | |
+| 35_amber 37_yeti | pushed (fresh review PASS 19 Dec) | |
+| 25_frog | scenes_fixed 19 Dec (bank under people) → rendering | |
 | 03 06 07 08 09 11 15 16 18 20 23 24 26 27 28 29 32 33 34 36 38 39 40 | scenes_fixed (03d0ed9) → rendering 17 Dec | |
 | 12_bargad 17_ghati 19_zawar | needs scene fix (continue_qa) | |
 
@@ -23,3 +24,8 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - visual_ok + pushed: 03_jharia 07_bhukamp1897 08_sohra 18_soons; 15_kuttanad FAIL (arm off-frame 24s, end-card overlap) → fixed, re-queued
 - visual_ok + pushed: 20_ballast; 15_kuttanad FAIL again (S6 overlap) → fixed, re-queued
 - visual_ok + pushed: 12_bargad 15_kuttanad 17_ghati
+
+## 19 Dec run log (continue task)
+- Uploads: 05_mukhauta YT 2y3oEzArih8 (Windsor; Zapier 429 twice → YT stopped for today). Buffer: 06/07/11 drafts scheduled, 04 IG created → Buffer full (10).
+- Fresh review of pushed files: 35_amber PASS, 37_yeti PASS (minor only) → pushed. 14_kanyakumari FAIL (नारद जी label on caption 20-22 s) → label moved below rooster. 25_frog FAIL (people standing on water 22-24 s + end card) → added river bank under people in S2/S6/S10/OUT. Both → render queue.
+- Rendering (container /home/claude/v): 19 23 24 26 27 28 33 34 39 40 09 29 32 36 38 14 25.

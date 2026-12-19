@@ -43,7 +43,7 @@ function S4(lt,t){const T10=R(10)-R(9);dawnSky(t,0);x.fillStyle='rgba(10,20,30,.
   tape(lt<T10?'भारत का आख़िरी छोर':'जहाँ तीन समुद्र मिलते हैं',540,250,64,cl(lt/.25))}
 function S5(lt,t){const T14=R(14)-R(12),k=ss(lt/(R(16)-R(12)));dawnSky(t,1);sea(t,1040);beach(t,[0,0,0],1380);
   putLive(LV.d,lt,t,240,1500,680,1);x.save();x.translate(-k*80,0);putLive(LV.s,lt,t,820,1500,700,ss(lt/.5));trishul(1000,1770,2.3);x.restore();
-  if(lt>T14){rooster(560,1770,1.5,t,lt>R(15)-R(12));lab('नारद जी',560,1480,40,(lt-T14)/.35,'#FFE2B0')}
+  if(lt>T14){rooster(560,1770,1.5,t,lt>R(15)-R(12));lab('नारद जी',560,1855,40,(lt-T14)/.35,'#FFE2B0')}
   tape(lt<R(13)-R(12)?'देवी का विवाह शिव जी से':(lt<T14?'बारात चली…':'मुर्गे ने बाँग दी!'),540,250,62,cl(lt/.25));lab('देवी',240,560,40,lt/.4);lab('शिव जी',820,560,40,(lt-.4)/.4)}
 function S6(lt,t){const T=R(17)-R(16);dawnSky(t,1);sea(t,1040);beach(t,[ss((lt-T-.8)/.8),ss((lt-T-1.0)/.8),ss((lt-T-1.2)/.8)],1380);
   x.save();x.globalAlpha=1-ss(lt/T);putLive(LV.s,lt,t,900+lt*40,1500,640,1);x.restore();putLive(LV.ds,lt-T,t,380,1500,700,1);
