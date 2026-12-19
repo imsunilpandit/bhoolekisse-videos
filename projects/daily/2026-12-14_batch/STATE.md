@@ -29,3 +29,4 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - Uploads: 05_mukhauta YT 2y3oEzArih8 (Windsor; Zapier 429 twice → YT stopped for today). Buffer: 06/07/11 drafts scheduled, 04 IG created → Buffer full (10).
 - Fresh review of pushed files: 35_amber PASS, 37_yeti PASS (minor only) → pushed. 14_kanyakumari FAIL (नारद जी label on caption 20-22 s) → label moved below rooster. 25_frog FAIL (people standing on water 22-24 s + end card) → added river bank under people in S2/S6/S10/OUT. Both → render queue.
 - Rendering (container /home/claude/v): 19 23 24 26 27 28 33 34 39 40 09 29 32 36 38 14 25.
+- visual_ok + pushed (19 Dec, fresh review PASS, minor only): 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah

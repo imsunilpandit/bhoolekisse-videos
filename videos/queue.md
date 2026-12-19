@@ -2,7 +2,7 @@
 > FIX-SESSION HOLD (16 Dec): all 40 videos of batch20/batch20b are being re-rendered after a visual audit (another session). Do NOT upload any videos/2026-12-14_* or 2026-12-15_* file unless its slug is listed under 'FIXED + re-reviewed' below. Already-scheduled items using old (defective) files: YT 01,02,04,05,06,07,11 and Buffer 01,02,05,06,07,11 — the fix session replaces them.
 
 ## FIXED + re-reviewed (safe to upload)
-01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi; 17 Dec: 16_andal 06_annapurna 11_haathi 03_jharia 07_bhukamp1897 08_sohra 18_soons 20_ballast 12_bargad 15_kuttanad 17_ghati (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix)
+01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi; 17 Dec: 16_andal 06_annapurna 11_haathi 03_jharia 07_bhukamp1897 08_sohra 18_soons 20_ballast 12_bargad 15_kuttanad 17_ghati (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix); 19 Dec: 35_amber 37_yeti 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah
 
 ## URGENT replacements (old defective YouTube uploads moved to private + publishAt 2027 with title "[OLD – delete]"; user should delete them in Studio)
 | slug | old YT id | new YT id | slot (UTC) | IG Buffer |
