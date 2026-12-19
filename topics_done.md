@@ -384,3 +384,4 @@ Uploads (YouTube via Zapier, private + publishAt, cat 27, not for kids, hi, cont
 - IG only (YT already scheduled): 05_mukhauta 6b2283621c9b4bb50e176664 2026-12-24T07:13Z; 06_annapurna 6b22836372d72990ef2f0ef2 2026-12-24T14:15Z
 Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used this run).
 - 2026-12-16 IG (Buffer) scheduled: kt, rt, kc, wz. gj, kn on 17 Dec and ck, jw on 18 Dec (send_later, Buffer 10-post limit).
+- 2026-12-19 (continue run): batch20 + batch20b backlog complete — all 40 re-rendered/fixed + fresh visual review PASS, pushed. YT uploaded: 05_mukhauta 2y3oEzArih8 (24 Dec 07:13Z), 06_annapurna VNBgRnNIE0k (24 Dec 14:15Z), 07_bhukamp1897 gznfUvczZSw (26 Dec 07:15Z). IG Buffer: 04 created, 06/07/11 scheduled (Buffer 10/10). ElevenLabs 152,303 left (none used).
