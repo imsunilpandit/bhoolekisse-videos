@@ -31,3 +31,4 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - Rendering (container /home/claude/v): 19 23 24 26 27 28 33 34 39 40 09 29 32 36 38 14 25.
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only): 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only): 27_bodhi-tree 28_bhakra-train 33_tiger 34_kuldhara
+- visual_ok + pushed (19 Dec, fresh review PASS, minor only; earlier SEVERE issues verified fixed): 39_srirangam 40_gol-gumbaz 09_sahasralinga 29_mangalajodi
