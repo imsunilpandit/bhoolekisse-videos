@@ -14,7 +14,7 @@
 | 06_annapurna | l0h41O3-QXc | VNBgRnNIE0k ✔ (19 Dec 14:55 IST, synthetic set) | 2026-12-24T14:15Z | 6b22836372d72990ef2f0ef2 scheduled ✔ (19 Dec) |
 | 07_bhukamp1897 | AdLX6MShLBY | gznfUvczZSw ✔ (19 Dec, synthetic set; desc '>' replaced by 'over' — YouTube rejects < >) | 2026-12-26T07:15Z | 6b228363da34eb853dbbbaa0 scheduled ✔ (19 Dec) |
 | 11_haathi | vDNereE0_tk | TODO upload — NEXT (Zapier 'throttled without retry' 19 Dec 15:00 IST after 06+07) | 2026-12-30T07:11Z | 6b228364510f451b2dcab334 scheduled ✔ (19 Dec) |
-19 Dec 11:45 IST: Zapier youtube_upload_video 429 (throttled) twice; Windsor used for 05 (its 1/day). Buffer now FULL (10 scheduled). Afternoon: Zapier worked again → 06, 07 uploaded; then throttled. Today's YT = 05, 06, 07. Next run: 11_haathi first, then 'YouTube pending' table (IG for those once Buffer slots free).
+19 Dec 11:45 IST: Zapier youtube_upload_video 429 (throttled) twice; Windsor used for 05 (its 1/day). Buffer now FULL (10 scheduled). Afternoon: Zapier worked again → 06, 07 uploaded; then throttled. Today's YT = 05, 06, 07. 19 Dec 17:46 IST (continue run): 11_haathi retry → Zapier still 'throttled without retry'; Buffer still full → nothing uploaded. Next run: 11_haathi first, then 'YouTube pending' table (IG for those once Buffer slots free).
 Upload limits: Zapier YouTube ~5/day; Windsor youtube_upload_video only 1/day (free plan). 02 + 04 done 17 Dec; 05 next. Buffer full (10 scheduled) on 17 Dec 05:00 IST.
 YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned slots = 2 public/day (12:4x / 19:4x IST).
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
