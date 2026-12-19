@@ -1,8 +1,8 @@
 # Upload queue (drain this first every run)
-> FIX-SESSION HOLD (16 Dec): all 40 videos of batch20/batch20b are being re-rendered after a visual audit (another session). Do NOT upload any videos/2026-12-14_* or 2026-12-15_* file unless its slug is listed under 'FIXED + re-reviewed' below. Already-scheduled items using old (defective) files: YT 01,02,04,05,06,07,11 and Buffer 01,02,05,06,07,11 — the fix session replaces them.
+> HOLD LIFTED 19 Dec: all 40 videos of batch20/batch20b are fixed + fresh-reviewed and pushed — all are safe to upload. (Old note follows.) FIX-SESSION HOLD (16 Dec): all 40 videos of batch20/batch20b are being re-rendered after a visual audit (another session). Do NOT upload any videos/2026-12-14_* or 2026-12-15_* file unless its slug is listed under 'FIXED + re-reviewed' below. Already-scheduled items using old (defective) files: YT 01,02,04,05,06,07,11 and Buffer 01,02,05,06,07,11 — the fix session replaces them.
 
 ## FIXED + re-reviewed (safe to upload)
-01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi; 17 Dec: 16_andal 06_annapurna 11_haathi 03_jharia 07_bhukamp1897 08_sohra 18_soons 20_ballast 12_bargad 15_kuttanad 17_ghati (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix); 19 Dec: 35_amber 37_yeti 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah 27_bodhi-tree 28_bhakra-train 33_tiger 34_kuldhara 39_srirangam 40_gol-gumbaz 09_sahasralinga 29_mangalajodi
+01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi; 17 Dec: 16_andal 06_annapurna 11_haathi 03_jharia 07_bhukamp1897 08_sohra 18_soons 20_ballast 12_bargad 15_kuttanad 17_ghati (files videos/2026-12-14_* / 2026-12-15_* pushed 16 Dec after the fix); 19 Dec: 35_amber 37_yeti 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah 27_bodhi-tree 28_bhakra-train 33_tiger 34_kuldhara 39_srirangam 40_gol-gumbaz 09_sahasralinga 29_mangalajodi 32_dhanu 36_bagan 38_blind-fish 14_kanyakumari 25_frog  → ALL 40 DONE
 
 ## URGENT replacements (old defective YouTube uploads moved to private + publishAt 2027 with title "[OLD – delete]"; user should delete them in Studio)
 | slug | old YT id | new YT id | slot (UTC) | IG Buffer |
@@ -20,7 +20,7 @@ YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned 
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
 After each YouTube upload: videos PUT part=status containsSyntheticMedia=true. Instagram: same slot as YouTube via Buffer (reel, isAiGenerated true) when a Buffer slot is free.
 
-## VISUAL HOLD (16 Dec, continue run): fresh-reviewer QA of the queued finals still shows SEVERE defects in
+## VISUAL HOLD — RESOLVED 19 Dec (all re-rendered + re-reviewed). Old note: fresh-reviewer QA of the queued finals still shows SEVERE defects in
 03_jharia 04_chadar(IG) 16_andal 17_ghati 20_ballast 08_sohra 09_sahasralinga 10_barren 13_bahubali 14_kanyakumari 15_kuttanad 18_soons 19_zawar
 (details: projects/daily/2026-12-16_continue_qa.md). Do NOT upload these until re-rendered and re-reviewed. 12_bargad: minor (stiff raised arm) — fix before upload too.
 batch20b (21-40) not re-reviewed yet in this run.

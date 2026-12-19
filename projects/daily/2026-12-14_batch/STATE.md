@@ -5,6 +5,7 @@ Prep helper: /home/claude/v/prep.sh logic = prep_voice.py → igsplit.py → lev
 Render ≈ 4.5 min per platform on 2 CPUs.
 
 Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
+**19 Dec: every slug below is at 'pushed' or later.**
 | slug | stage | note |
 |---|---|---|
 | 01_ramraja 02_navkalevar 04_chadar 05_mukhauta 10_barren 13_bahubali 21_chidambaram 22_dugong 30_orangutan 31_saanp_seedhi | pushed (visual_ok 16 Dec) | upload replacements 02,04,05 |
@@ -32,3 +33,5 @@ Stages: scenes_fixed → rendered → visual_ok → pushed → uploaded
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only): 19_zawar 23_hanuman-dhara 24_bar-headed-goose 26_vivah
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only): 27_bodhi-tree 28_bhakra-train 33_tiger 34_kuldhara
 - visual_ok + pushed (19 Dec, fresh review PASS, minor only; earlier SEVERE issues verified fixed): 39_srirangam 40_gol-gumbaz 09_sahasralinga 29_mangalajodi
+- visual_ok + pushed (19 Dec, fresh review PASS, earlier SEVERE verified fixed): 32_dhanu 36_bagan 38_blind-fish 14_kanyakumari 25_frog
+- ==> ALL 40 slugs of batch20 + batch20b are now pushed (fixed + fresh-reviewed). Remaining work = uploads only (see videos/queue.md). Next daily run may start a new 20-batch.
