@@ -85,3 +85,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 09_kanakana-kindi | videos/2026-12-19_09_kanakana-kindi_YT.mp4 | videos/2026-12-19_09_kanakana-kindi_IG.mp4 |
 | 10_amarnath | videos/2026-12-19_10_amarnath_YT.mp4 | videos/2026-12-19_10_amarnath_IG.mp4 |
 | 13_leh-airport | videos/2026-12-19_13_leh-airport_YT.mp4 | videos/2026-12-19_13_leh-airport_IG.mp4 |
+| 11_chenab | videos/2026-12-19_11_chenab_YT.mp4 | videos/2026-12-19_11_chenab_IG.mp4 |
+| 12_theemithi | videos/2026-12-19_12_theemithi_YT.mp4 | videos/2026-12-19_12_theemithi_IG.mp4 |

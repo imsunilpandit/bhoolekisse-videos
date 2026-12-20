@@ -1,0 +1,16 @@
+== /home/claude/v/11_chenab/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.4 dBFS
+music(ducked)     I:         -36.5 LUFS
+mean_volume: -37.4 dB
+silences_gt1.2s 0
+line LUFS [-15.1, -15.3, -15.0, -15.3, -15.2, -19.6, -15.1, -15.0, -15.0, -15.2, -14.6, -15.3, -15.2, -14.9, -14.4] spread(excl question) 0.9
+caption onset mean|off| 0.069 max 0.293
+frames 2045 (68.17s)  mean change/frame 2.32  max 57.9
+hard cuts at: 9.47s, 9.57s, 11.30s, 14.27s, 17.60s, 35.73s, 50.63s, 50.73s, 56.27s, 68.00s
+FRAME ISSUES:
+   BLACK frame 2038 (67.93s)
+   BLACK frame 2039 (67.97s)
+FIN
