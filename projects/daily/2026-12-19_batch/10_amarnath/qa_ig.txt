@@ -1,0 +1,15 @@
+== /home/claude/v/10_amarnath/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.5 dBFS
+music(ducked)     I:         -36.2 LUFS
+mean_volume: -36.1 dB
+silences_gt1.2s 0
+line LUFS [-16.0, -16.1, -15.0, -15.4, -15.1, -15.7, -14.8, -15.0, -15.7, -15.2, -15.3, -15.2, -15.0, -14.6, -14.6] spread(excl question) 1.5
+caption onset mean|off| 0.043 max 0.273
+frames 1951 (65.03s)  mean change/frame 1.58  max 114.5
+hard cuts at: 12.67s, 15.80s, 19.77s, 36.23s, 47.00s
+FRAME ISSUES:
+   BLACK frame 1943 (64.77s)
+FIN

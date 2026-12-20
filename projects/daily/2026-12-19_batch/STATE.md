@@ -14,8 +14,8 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 06_kanipakam | deity legend (सारंगपुर छड़ी) | pushed | growing idol, well |
 | 07_makardhwaj | deity shock (लेटे हनुमान) | pushed | Hanuman's son, Bet Dwarka |
 | 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | pushed | Kolhapur Mahalakshmi sun rays |
-| 09_kanakana-kindi | deity legend (सारंगपुर) | stills_ok | Udupi Krishna turned around |
-| 10_amarnath | deity+physics (माखन गेंद) | stills_ok | ice lingam formation |
+| 09_kanakana-kindi | deity legend (सारंगपुर) | pushed | Udupi Krishna turned around |
+| 10_amarnath | deity+physics (माखन गेंद) | pushed | ice lingam formation |
 | 11_chenab | physics phir bhi (11,000 वोल्ट) | stills_ok | world's highest rail arch bridge |
 | 12_theemithi | physics/danger (कबूतर) | stills_ok | fire walking, why no burns |
 | 13_leh-airport | physics phir bhi (11,000 वोल्ट) | stills_ok | flights only in morning |
@@ -40,3 +40,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - Audio note: line spread >1.5 in every video comes only from the [whispering] question line (~-17 LUFS, by design); other lines within ~1.2 LU.
 - 20 Dec 11:41 IST continue run: fresh container, setup + prep 06-20, render queue 06..20. YT uploads 03 16 17 20 13 via Zapier (working again). 06 re-rendered → fresh review: jet-through-face fixed; only flag = 1 zoom-punch transition frame at 56 s YT (title briefly cut, <0.3 s, transition) → judged MINOR → visual_ok + pushed.
 - 07 08: fresh review PASS (minor only) → visual_ok + pushed.
+- 09 10: fresh review PASS (minor only; 'पता थी' matches the spoken feminine line) → visual_ok + pushed.

@@ -82,3 +82,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 06_kanipakam | videos/2026-12-19_06_kanipakam_YT.mp4 | videos/2026-12-19_06_kanipakam_IG.mp4 |
 | 07_makardhwaj | videos/2026-12-19_07_makardhwaj_YT.mp4 | videos/2026-12-19_07_makardhwaj_IG.mp4 |
 | 08_kiranotsav | videos/2026-12-19_08_kiranotsav_YT.mp4 | videos/2026-12-19_08_kiranotsav_IG.mp4 |
+| 09_kanakana-kindi | videos/2026-12-19_09_kanakana-kindi_YT.mp4 | videos/2026-12-19_09_kanakana-kindi_IG.mp4 |
+| 10_amarnath | videos/2026-12-19_10_amarnath_YT.mp4 | videos/2026-12-19_10_amarnath_IG.mp4 |
