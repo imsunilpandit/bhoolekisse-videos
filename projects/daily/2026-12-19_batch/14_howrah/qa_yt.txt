@@ -1,0 +1,17 @@
+== /home/claude/v/14_howrah/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.3 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.8 LUFS
+mean_volume: -36.9 dB
+silences_gt1.2s 0
+line LUFS [-15.6, -15.5, -15.1, -15.0, -15.1, -17.5, -14.8, -15.0, -15.1, -15.0, -15.2, -15.0, -15.2, -15.1, -14.6] spread(excl question) 2.9
+caption onset mean|off| 0.056 max 0.282
+frames 2078 (69.27s)  mean change/frame 1.53  max 77.1
+hard cuts at: 13.67s, 16.73s, 34.43s
+FRAME ISSUES:
+   BLACK frame 2069 (68.97s)
+   BLACK frame 2070 (69.00s)
+   BLACK frame 2071 (69.03s)
+FIN

@@ -19,7 +19,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 11_chenab | physics phir bhi (11,000 वोल्ट) | pushed | world's highest rail arch bridge |
 | 12_theemithi | physics/danger (कबूतर) | pushed | fire walking, why no burns |
 | 13_leh-airport | physics phir bhi (11,000 वोल्ट) | pushed | flights only in morning |
-| 14_howrah | physics/engineering (11,000 वोल्ट) | stills_ok | no nuts & bolts |
+| 14_howrah | physics/engineering (11,000 वोल्ट) | pushed | no nuts & bolts |
 | 15_silkyara | survival (ओंगे सुनामी) | stills_ok | 41 workers, 17 days |
 | 16_dras | danger/survival (ओंगे) | stills_ok | -60°C and people live |
 | 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
@@ -44,3 +44,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 11 FAIL (end-card hard seam at y=330 from outroHuman gradient + bright sky) → engine trend.js outroHuman gradient now soft-edged (180→640) + 11 OUT darker top overlay. 12 FAIL (bare-feet hook drawn as posts) → bareFoot redrawn as shin+foot+toes+dhoti hem. Both stills checked → re-render queued.
 - 13: fresh review PASS (minor; '3,055 m' was the count-up mid-animation, ends at 3,256) → visual_ok + pushed.
 - 11 12 re-rendered → fresh re-review PASS (seam gone, feet fixed; minor only) → visual_ok + pushed.
+- 14: fresh review PASS (minor only) → visual_ok + pushed.
