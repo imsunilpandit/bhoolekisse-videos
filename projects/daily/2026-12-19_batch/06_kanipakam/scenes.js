@@ -120,8 +120,8 @@ function S8(lt,t){const T=R(27)-R(22);kb(lt,T,1.0,1.06,540,1000,540,980,()=>{day
   const d=R(25)-R(22);if(lt>d){lab('देख नहीं पाते',220,560,40,(lt-d)/.3,'#F7EBD3');lab('बोल नहीं पाते',540,470,40,(lt-d-.5)/.3,'#F7EBD3');lab('सुन नहीं पाते',860,560,40,(lt-d-1.0)/.3,'#F7EBD3')}
   factCard('2','अकाल • सूखा कुआँ',540,400,(lt-(R(23)-R(22)))/.4,44);tape(lt<R(24)-R(22)?'अकाल में…':'तीन भाई • एक कुआँ',540,250,70,cl(lt/.25))}
 function S9(lt,t){const T=R(31)-R(27),d=R(28)-R(27),c=R(29)-R(27);kb(lt,T,1.08,1.0,540,1000,540,1000,()=>{daySky(t,0);field(t,lt<c?1:0);
-    if(lt<c){putLive(LV.b1,lt,t,170,1500,460,1);putLive(LV.b3,lt,t,910,1500,460,1);kudal(LV.b1,170,1500,460,0,1,-1);kudal(LV.b3,910,1500,460,1,1,1)}else{const l=lt-c;putLive(LV.b1j,l,t,170,1500,460,1);putLive(LV.b2j,l,t,540,1500,480,ss(l/.4));putLive(LV.b3j,l,t,910,1500,460,1)}
-    wellTop(540,1330,120,t,'rgba(180,70,60,.85)');burst(540,1330,t,(lt-d+.2)/.8,1);if(lt>c)burst(540,1330,t,1-ss((lt-c-1)/1),1)});
+    const WB=()=>{wellTop(540,1330,120,t,'rgba(180,70,60,.85)');if(lt<c)burst(540,1330,t,(lt-d+.2)/.8,1)};
+    if(lt<c){putLive(LV.b1,lt,t,170,1500,460,1);putLive(LV.b3,lt,t,910,1500,460,1);kudal(LV.b1,170,1500,460,0,1,-1);kudal(LV.b3,910,1500,460,1,1,1);WB()}else{const l=lt-c;WB();putLive(LV.b1j,l,t,215,1500,440,1);putLive(LV.b2j,l,t,540,1560,460,1);putLive(LV.b3j,l,t,865,1500,440,1)}});
   if(lt>d-.2&&lt<d+.15){x.fillStyle='rgba(255,240,200,'+(1-Math.abs(lt-d+.03)/.17)*.8+')';x.fillRect(0,0,W,H)}
   if(lt>c)lab('तीनों ठीक!',540,470,60,(lt-c-.2)/.3,'#9CF06A');tape(lt<d?'कुदाल पत्थर से टकराई…':(lt<c?'लाल-सा पानी!':'कमी दूर हो गई!'),540,250,70,cl(lt/.25))}
 function S10(lt,t){const T=R(36)-R(31),c=R(32)-R(31),f=R(33)-R(31),n=R(34)-R(31);kb(lt,T,1.0,1.06,540,1000,540,980,()=>{daySky(t,0);field(t,0);

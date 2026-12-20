@@ -9,9 +9,9 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 01_tanot | deity+impossible (लेटे हनुमान) | pushed | 1965: shells fell, didn't explode |
 | 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | pushed | flag changed daily, 800 yrs |
 | 03_kuber-karz | deity legend (सारंगपुर) | pushed | Venkateswara's loan from Kubera |
-| 04_bhojpur | deity+engineering (बृहदेश्वर) | rendered | giant monolithic linga, ramp |
-| 05_ganesh-doodh | deity+physics (माखन गेंद) | stills_ok | 21 Sep 1995 milk miracle, capillary |
-| 06_kanipakam | deity legend (सारंगपुर छड़ी) | stills_ok | growing idol, well |
+| 04_bhojpur | deity+engineering (बृहदेश्वर) | pushed | giant monolithic linga, ramp |
+| 05_ganesh-doodh | deity+physics (माखन गेंद) | pushed | 21 Sep 1995 milk miracle, capillary |
+| 06_kanipakam | deity legend (सारंगपुर छड़ी) | scenes | growing idol, well |
 | 07_makardhwaj | deity shock (लेटे हनुमान) | stills_ok | Hanuman's son, Bet Dwarka |
 | 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | stills_ok | Kolhapur Mahalakshmi sun rays |
 | 09_kanakana-kindi | deity legend (सारंगपुर) | stills_ok | Udupi Krishna turned around |
@@ -36,3 +36,5 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - Uploads: Zapier YT still throttled; Windsor 1/day used → no YT. IG Buffer: 03_jharia, 16_andal scheduled (Buffer full again).
 - Fresh container: setup_env + prep.sh re-run for all 20 (needs pip soundfile pyloudnorm). Scenes by 4 sub-agents (SCENE_BRIEF.md) → scenes.js + audio.env for all 20, stills checked (≥17 per slug + IG ending). Gotchas: never name a scenes.js function like an engine one (foot, sky, dots, dark, SURYA…) — silent break; use PORT=<unique> for parallel stills.
 - Render queue started (q.txt order 01..20, yt then ig).
+- QA (fresh reviewer, contact sheets): 01 02 03 04 05 PASS (minor only) → pushed. 02 TP -0.9 → limiter. 06 FAIL (red jet through middle brother's face 42-44 s) → scene fixed (well/jet behind, jet stops at the cure), needs re-render.
+- Audio note: line spread >1.5 in every video comes only from the [whispering] question line (~-17 LUFS, by design); other lines within ~1.2 LU.
