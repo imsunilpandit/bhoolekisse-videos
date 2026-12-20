@@ -1,0 +1,17 @@
+== /home/claude/v/13_leh-airport/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.6 dBFS
+music(ducked)     I:         -36.0 LUFS
+mean_volume: -37.8 dB
+silences_gt1.2s 0
+line LUFS [-15.0, -14.9, -15.6, -15.2, -15.7, -17.4, -15.0, -14.9, -14.6, -15.4, -15.2, -15.2, -15.1, -15.1, -14.5] spread(excl question) 1.2
+caption onset mean|off| 0.043 max 0.190
+frames 1991 (66.37s)  mean change/frame 1.54  max 59.3
+hard cuts at: 6.57s, 10.13s, 12.00s, 43.07s, 43.13s, 66.17s
+FRAME ISSUES:
+   BLACK frame 956 (31.87s)
+   BLACK frame 1983 (66.10s)
+   BLACK frame 1984 (66.13s)
+FIN
