@@ -5,27 +5,28 @@ Voices: audio_vault/2026-12-20_batch/<slug>.mp3 ; per-slug files: projects/daily
 
 | slug | type (follows) | stage | note |
 |---|---|---|---|
-| 01_kailash | deity+impossible (लेटे हनुमान/बिजली महादेव) | script | Mount Kailash: never climbed, Shiva's abode |
-| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | script | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
-| 03_jagannath-rasoi | deity+physics (माखन गेंद) | script | Puri kitchen: 7 stacked pots, top cooks first |
-| 04_tirupati-baal | deity legend (खरमास) | script | why hair is offered at Tirumala (Neela Devi legend) |
-| 05_jakhu-hanuman | Hanuman legend (लेटे हनुमान) | script | Jakhu, Shimla: Sanjeevani stop legend, 108 ft |
-| 06_ekambareswarar | deity+number (लेटे हनुमान) | script | Kanchipuram 3,500-yr mango tree, 4 tastes |
-| 07_omkareshwar | deity+geography impossible (स्तंभेश्वर) | script | island shaped like ॐ on Narmada |
-| 08_tungnath | deity+record (बिजली महादेव) | script | world's highest Shiva temple, 3,680 m |
-| 09_kotilingeshwara | deity+number (लेटे हनुमान) | script | one crore lingas, 108 ft linga |
-| 10_uchchi-pillayar | deity legend (खरमास) | script | Trichy Rockfort Ganesha ran from Vibhishana |
-| 11_kamrunag | deity+impossible (लेटे हनुमान) | script | lake full of gold offerings, never looted |
-| 12_plane-bijli | physics phir bhi (11,000 वोल्ट) | script | lightning hits plane, passengers safe |
-| 13_kolkata-metro | physics/engineering phir bhi (11,000 वोल्ट) | script | metro under Hooghly river, no water inside |
-| 14_statue-unity | physics phir bhi (कबूतर) | script | 182 m statue, 180 km/h wind, why it doesn't fall |
-| 15_atal-tunnel | danger/engineering (ओंगे/11,000 वोल्ट) | script | 9 km tunnel at 3,000 m under snow |
-| 16_mumbai-2005 | danger/survival (ओंगे) | script | 944 mm rain in a day — how Mumbai survived |
-| 17_rajgir-glass | physics phir bhi (कबूतर) | script | glass skywalk, why glass doesn't break |
-| 18_purple-frog | animal shock (हॉर्नबिल) | script | frog underground ~364 days |
-| 19_gharial | animal shock (हॉर्नबिल) | script | male gharial carries babies, bulb nose |
-| 20_fishing-cat | animal shock (Similipal) | script | cat that swims and fishes |
+| 01_kailash | deity+impossible (लेटे हनुमान/बिजली महादेव) | voice | Mount Kailash: never climbed, Shiva's abode |
+| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | voice | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
+| 03_jagannath-rasoi | deity+physics (माखन गेंद) | voice | Puri kitchen: 7 stacked pots, top cooks first |
+| 04_tirupati-baal | deity legend (खरमास) | voice | why hair is offered at Tirumala (Neela Devi legend) |
+| 05_jakhu-hanuman | Hanuman legend (लेटे हनुमान) | voice | Jakhu, Shimla: Sanjeevani stop legend, 108 ft |
+| 06_ekambareswarar | deity+number (लेटे हनुमान) | voice | Kanchipuram 3,500-yr mango tree, 4 tastes |
+| 07_omkareshwar | deity+geography impossible (स्तंभेश्वर) | voice | island shaped like ॐ on Narmada |
+| 08_tungnath | deity+record (बिजली महादेव) | voice | world's highest Shiva temple, 3,680 m |
+| 09_kotilingeshwara | deity+number (लेटे हनुमान) | voice | one crore lingas, 108 ft linga |
+| 10_uchchi-pillayar | deity legend (खरमास) | voice | Trichy Rockfort Ganesha ran from Vibhishana |
+| 11_kamrunag | deity+impossible (लेटे हनुमान) | voice | lake full of gold offerings, never looted |
+| 12_plane-bijli | physics phir bhi (11,000 वोल्ट) | voice | lightning hits plane, passengers safe |
+| 13_kolkata-metro | physics/engineering phir bhi (11,000 वोल्ट) | voice | metro under Hooghly river, no water inside |
+| 14_statue-unity | physics phir bhi (कबूतर) | voice | 182 m statue, 180 km/h wind, why it doesn't fall |
+| 15_atal-tunnel | danger/engineering (ओंगे/11,000 वोल्ट) | voice | 9 km tunnel at 3,000 m under snow |
+| 16_mumbai-2005 | danger/survival (ओंगे) | voice | 944 mm rain in a day — how Mumbai survived |
+| 17_rajgir-glass | physics phir bhi (कबूतर) | voice | glass skywalk, why glass doesn't break |
+| 18_purple-frog | animal shock (हॉर्नबिल) | voice | frog underground ~364 days |
+| 19_gharial | animal shock (हॉर्नबिल) | voice | male gharial carries babies, bulb nose |
+| 20_fishing-cat | animal shock (Similipal) | voice | cat that swims and fishes |
 
 ## 20 Dec 23:24 IST daily run log
 - Analytics: projects/daily/2026-12-20_analytics.md (Windsor ok; खरमास + बिजली महादेव new top-5) → mix 11 deity / 6 physics-danger / 3 animal-shock. Topics checked vs topics_done + queue (skipped Ram Setu = political, dolphin/Vaikuntha = done).
 - 20 scripts by 4 research agents (SCRIPT_BRIEF.md), all format-checked; no topic replaced.
+- Voices: 20 × eleven_v4 Viraj, 1 take each, 625-680 credits each, 12,843 total (flows.txt); ~127,450 credits left. 12_plane-bijli 1963 line changed (fuel-tank rules, not wicks) before generation.
