@@ -1,0 +1,16 @@
+== /home/claude/v/06_kanipakam/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.5 dBFS
+music(ducked)     I:         -36.2 LUFS
+mean_volume: -36.8 dB
+silences_gt1.2s 0
+line LUFS [-15.2, -15.9, -14.8, -15.2, -15.7, -17.9, -14.8, -15.1, -15.6, -15.2, -15.1, -15.2, -14.8, -14.6, -14.7] spread(excl question) 3.3
+caption onset mean|off| 0.041 max 0.235
+frames 2019 (67.30s)  mean change/frame 1.64  max 55.9
+hard cuts at: 8.13s, 14.27s, 54.17s, 56.97s
+FRAME ISSUES:
+   BLACK frame 2011 (67.03s)
+   BLACK frame 2012 (67.07s)
+FIN

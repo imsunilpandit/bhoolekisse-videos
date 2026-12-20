@@ -79,3 +79,4 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 03_kuber-karz | videos/2026-12-19_03_kuber-karz_YT.mp4 | videos/2026-12-19_03_kuber-karz_IG.mp4 |
 | 04_bhojpur | videos/2026-12-19_04_bhojpur_YT.mp4 | videos/2026-12-19_04_bhojpur_IG.mp4 |
 | 05_ganesh-doodh | videos/2026-12-19_05_ganesh-doodh_YT.mp4 | videos/2026-12-19_05_ganesh-doodh_IG.mp4 |
+| 06_kanipakam | videos/2026-12-19_06_kanipakam_YT.mp4 | videos/2026-12-19_06_kanipakam_IG.mp4 |

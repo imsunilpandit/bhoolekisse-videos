@@ -11,7 +11,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 03_kuber-karz | deity legend (सारंगपुर) | pushed | Venkateswara's loan from Kubera |
 | 04_bhojpur | deity+engineering (बृहदेश्वर) | pushed | giant monolithic linga, ramp |
 | 05_ganesh-doodh | deity+physics (माखन गेंद) | pushed | 21 Sep 1995 milk miracle, capillary |
-| 06_kanipakam | deity legend (सारंगपुर छड़ी) | scenes | growing idol, well |
+| 06_kanipakam | deity legend (सारंगपुर छड़ी) | pushed | growing idol, well |
 | 07_makardhwaj | deity shock (लेटे हनुमान) | stills_ok | Hanuman's son, Bet Dwarka |
 | 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | stills_ok | Kolhapur Mahalakshmi sun rays |
 | 09_kanakana-kindi | deity legend (सारंगपुर) | stills_ok | Udupi Krishna turned around |
@@ -38,3 +38,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - Render queue started (q.txt order 01..20, yt then ig).
 - QA (fresh reviewer, contact sheets): 01 02 03 04 05 PASS (minor only) → pushed. 02 TP -0.9 → limiter. 06 FAIL (red jet through middle brother's face 42-44 s) → scene fixed (well/jet behind, jet stops at the cure), needs re-render.
 - Audio note: line spread >1.5 in every video comes only from the [whispering] question line (~-17 LUFS, by design); other lines within ~1.2 LU.
+- 20 Dec 11:41 IST continue run: fresh container, setup + prep 06-20, render queue 06..20. YT uploads 03 16 17 20 13 via Zapier (working again). 06 re-rendered → fresh review: jet-through-face fixed; only flag = 1 zoom-punch transition frame at 56 s YT (title briefly cut, <0.3 s, transition) → judged MINOR → visual_ok + pushed.
