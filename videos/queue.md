@@ -14,7 +14,7 @@
 | 06_annapurna | l0h41O3-QXc | VNBgRnNIE0k ✔ (19 Dec 14:55 IST, synthetic set) | 2026-12-24T14:15Z | 6b22836372d72990ef2f0ef2 scheduled ✔ (19 Dec) |
 | 07_bhukamp1897 | AdLX6MShLBY | gznfUvczZSw ✔ (19 Dec, synthetic set; desc '>' replaced by 'over' — YouTube rejects < >) | 2026-12-26T07:15Z | 6b228363da34eb853dbbbaa0 scheduled ✔ (19 Dec) |
 | 11_haathi | vDNereE0_tk | nMEvuc-W8vs ✔ (19 Dec 23:30 IST via Windsor, synthetic set; Zapier still throttled) | 2026-12-30T07:11Z | 6b228364510f451b2dcab334 scheduled ✔ (19 Dec) |
-19 Dec 11:45 IST: Zapier youtube_upload_video 429 (throttled) twice; Windsor used for 05 (its 1/day). Buffer now FULL (10 scheduled). Afternoon: Zapier worked again → 06, 07 uploaded; then throttled. Today's YT = 05, 06, 07. 19 Dec 17:46 IST (continue run): 11_haathi retry → Zapier still 'throttled without retry'; Buffer still full → nothing uploaded. 19 Dec 23:30 IST (daily run): Zapier still throttled; 11_haathi uploaded via Windsor. 20 Dec 05:45 IST (continue run): Zapier still 'throttled without retry'; Windsor 1/day already used (resets midnight PT = 13:30 IST) → no YT. Buffer had 8 → IG 03_jharia + 16_andal scheduled (Buffer full again). Next run: 'YouTube pending' table (IG for those once Buffer slots free).
+19 Dec 11:45 IST: Zapier youtube_upload_video 429 (throttled) twice; Windsor used for 05 (its 1/day). Buffer now FULL (10 scheduled). Afternoon: Zapier worked again → 06, 07 uploaded; then throttled. Today's YT = 05, 06, 07. 19 Dec 17:46 IST (continue run): 11_haathi retry → Zapier still 'throttled without retry'; Buffer still full → nothing uploaded. 19 Dec 23:30 IST (daily run): Zapier still throttled; 11_haathi uploaded via Windsor. 20 Dec 05:45 IST (continue run): Zapier still 'throttled without retry'; Windsor 1/day already used (resets midnight PT = 13:30 IST) → no YT. Buffer had 8 → IG 03_jharia + 16_andal scheduled (Buffer full again). 20 Dec 11:50 IST (continue run): Zapier works again → YT 03_jharia 4krOATVTqAU, 16_andal Jy9ykpj78Ls, 17_ghati prXZaDkwTWw, 20_ballast D_87XLTabJY, 13_bahubali fXeoc6Wiueg (all private + publishAt as in table, synthetic set) = 5/day cap reached. Buffer still full (10). Next run: 'YouTube pending' table from 10_barren (IG for those once Buffer slots free).
 Upload limits: Zapier YouTube ~5/day; Windsor youtube_upload_video only 1/day (free plan). 02 + 04 done 17 Dec; 05 next. Buffer full (10 scheduled) on 17 Dec 05:00 IST.
 YouTube cap ~5 uploads/day; Buffer free plan max 10 scheduled IG posts. Planned slots = 2 public/day (12:4x / 19:4x IST).
 Metadata: projects/2026-12-14_batch20/<slug>/meta.json (yt_title, yt_desc, tags, ig).
@@ -28,11 +28,11 @@ batch20b (21-40) not re-reviewed yet in this run.
 ## YouTube pending (planned publishAt)
 | slug | publishAt (UTC) | YT file | IG file |
 |---|---|---|---|
-| 03_jharia (IG Buffer 6b271dd8cdca2b4c2a4a86dd ✔ 20 Dec; YT pending) | 2026-12-25T07:11:00Z | videos/2026-12-14_03_jharia_YT.mp4 | videos/2026-12-14_03_jharia_IG.mp4 |
-| 16_andal (IG Buffer 6b271dd8425e7504c46c4aa8 ✔ 20 Dec; YT pending) | 2026-12-25T14:13:00Z | videos/2026-12-14_16_andal_YT.mp4 | videos/2026-12-14_16_andal_IG.mp4 |
-| 17_ghati | 2026-12-26T14:17:00Z | videos/2026-12-14_17_ghati_YT.mp4 | videos/2026-12-14_17_ghati_IG.mp4 |
-| 20_ballast | 2026-12-27T07:19:00Z | videos/2026-12-14_20_ballast_YT.mp4 | videos/2026-12-14_20_ballast_IG.mp4 |
-| 13_bahubali | 2026-12-27T14:11:00Z | videos/2026-12-14_13_bahubali_YT.mp4 | videos/2026-12-14_13_bahubali_IG.mp4 |
+| 03_jharia ✅ DONE (YT 4krOATVTqAU 20 Dec + IG Buffer 6b271dd8cdca2b4c2a4a86dd) | 2026-12-25T07:11:00Z | videos/2026-12-14_03_jharia_YT.mp4 | videos/2026-12-14_03_jharia_IG.mp4 |
+| 16_andal ✅ DONE (YT Jy9ykpj78Ls 20 Dec + IG Buffer 6b271dd8425e7504c46c4aa8) | 2026-12-25T14:13:00Z | videos/2026-12-14_16_andal_YT.mp4 | videos/2026-12-14_16_andal_IG.mp4 |
+| 17_ghati (YT prXZaDkwTWw ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-26T14:17:00Z | videos/2026-12-14_17_ghati_YT.mp4 | videos/2026-12-14_17_ghati_IG.mp4 |
+| 20_ballast (YT D_87XLTabJY ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-27T07:19:00Z | videos/2026-12-14_20_ballast_YT.mp4 | videos/2026-12-14_20_ballast_IG.mp4 |
+| 13_bahubali (YT fXeoc6Wiueg ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-27T14:11:00Z | videos/2026-12-14_13_bahubali_YT.mp4 | videos/2026-12-14_13_bahubali_IG.mp4 |
 | 10_barren | 2026-12-28T07:13:00Z | videos/2026-12-14_10_barren_YT.mp4 | videos/2026-12-14_10_barren_IG.mp4 |
 | 09_sahasralinga | 2026-12-28T14:15:00Z | videos/2026-12-14_09_sahasralinga_YT.mp4 | videos/2026-12-14_09_sahasralinga_IG.mp4 |
 | 12_bargad | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
