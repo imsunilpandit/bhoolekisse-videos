@@ -21,7 +21,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 13_leh-airport | physics phir bhi (11,000 वोल्ट) | pushed | flights only in morning |
 | 14_howrah | physics/engineering (11,000 वोल्ट) | pushed | no nuts & bolts |
 | 15_silkyara | survival (ओंगे सुनामी) | pushed | 41 workers, 17 days |
-| 16_dras | danger/survival (ओंगे) | stills_ok | -60°C and people live |
+| 16_dras | danger/survival (ओंगे) | pushed | -60°C and people live |
 | 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
 | 18_flying-snake | animal shock (हॉर्नबिल) | stills_ok | snake that glides |
 | 19_yellow-frog | animal shock (Similipal) | stills_ok | bullfrogs turn yellow |
@@ -46,3 +46,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 11 12 re-rendered → fresh re-review PASS (seam gone, feet fixed; minor only) → visual_ok + pushed.
 - 14: fresh review PASS (minor only) → visual_ok + pushed.
 - 15: fresh review PASS (minor only) → visual_ok + pushed.
+- 16: fresh review PASS (minor only) → visual_ok + pushed.
