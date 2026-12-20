@@ -6,28 +6,33 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 
 | slug | type (follows) | stage | note |
 |---|---|---|---|
-| 01_tanot | deity+impossible (लेटे हनुमान) | prep | 1965: shells fell, didn't explode |
-| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | prep | flag changed daily, 800 yrs |
-| 03_kuber-karz | deity legend (सारंगपुर) | prep | Venkateswara's loan from Kubera |
-| 04_bhojpur | deity+engineering (बृहदेश्वर) | prep | giant monolithic linga, ramp |
-| 05_ganesh-doodh | deity+physics (माखन गेंद) | prep | 21 Sep 1995 milk miracle, capillary |
-| 06_kanipakam | deity legend (सारंगपुर छड़ी) | prep | growing idol, well |
-| 07_makardhwaj | deity shock (लेटे हनुमान) | prep | Hanuman's son, Bet Dwarka |
-| 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | prep | Kolhapur Mahalakshmi sun rays |
-| 09_kanakana-kindi | deity legend (सारंगपुर) | prep | Udupi Krishna turned around |
-| 10_amarnath | deity+physics (माखन गेंद) | prep | ice lingam formation |
-| 11_chenab | physics phir bhi (11,000 वोल्ट) | prep | world's highest rail arch bridge |
-| 12_theemithi | physics/danger (कबूतर) | prep | fire walking, why no burns |
-| 13_leh-airport | physics phir bhi (11,000 वोल्ट) | prep | flights only in morning |
-| 14_howrah | physics/engineering (11,000 वोल्ट) | prep | no nuts & bolts |
-| 15_silkyara | survival (ओंगे सुनामी) | prep | 41 workers, 17 days |
-| 16_dras | danger/survival (ओंगे) | prep | -60°C and people live |
-| 17_king-cobra | animal shock (हॉर्नबिल) | prep | only snake that builds a nest |
-| 18_flying-snake | animal shock (हॉर्नबिल) | prep | snake that glides |
-| 19_yellow-frog | animal shock (Similipal) | prep | bullfrogs turn yellow |
-| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | prep | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
+| 01_tanot | deity+impossible (लेटे हनुमान) | stills_ok | 1965: shells fell, didn't explode |
+| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | stills_ok | flag changed daily, 800 yrs |
+| 03_kuber-karz | deity legend (सारंगपुर) | stills_ok | Venkateswara's loan from Kubera |
+| 04_bhojpur | deity+engineering (बृहदेश्वर) | stills_ok | giant monolithic linga, ramp |
+| 05_ganesh-doodh | deity+physics (माखन गेंद) | stills_ok | 21 Sep 1995 milk miracle, capillary |
+| 06_kanipakam | deity legend (सारंगपुर छड़ी) | stills_ok | growing idol, well |
+| 07_makardhwaj | deity shock (लेटे हनुमान) | stills_ok | Hanuman's son, Bet Dwarka |
+| 08_kiranotsav | deity+astronomy (बृहदेश्वर/मोढेरा) | stills_ok | Kolhapur Mahalakshmi sun rays |
+| 09_kanakana-kindi | deity legend (सारंगपुर) | stills_ok | Udupi Krishna turned around |
+| 10_amarnath | deity+physics (माखन गेंद) | stills_ok | ice lingam formation |
+| 11_chenab | physics phir bhi (11,000 वोल्ट) | stills_ok | world's highest rail arch bridge |
+| 12_theemithi | physics/danger (कबूतर) | stills_ok | fire walking, why no burns |
+| 13_leh-airport | physics phir bhi (11,000 वोल्ट) | stills_ok | flights only in morning |
+| 14_howrah | physics/engineering (11,000 वोल्ट) | stills_ok | no nuts & bolts |
+| 15_silkyara | survival (ओंगे सुनामी) | stills_ok | 41 workers, 17 days |
+| 16_dras | danger/survival (ओंगे) | stills_ok | -60°C and people live |
+| 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
+| 18_flying-snake | animal shock (हॉर्नबिल) | stills_ok | snake that glides |
+| 19_yellow-frog | animal shock (Similipal) | stills_ok | bullfrogs turn yellow |
+| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | stills_ok | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
 
 ## 19/20 Dec run log
 - 11_haathi YT uploaded via Windsor (nMEvuc-W8vs, 30 Dec 07:11Z); Zapier still throttled.
 - 20 scripts by 4 research agents (SCRIPT_BRIEF.md), all format-checked. 20_sundarban-mask replaced by 20_bhitarkanika-croc (mask topic = 05_mukhauta).
 - Voices: 20 × eleven_v4 Viraj, 1 take each, 575-631 credits each, 12,008 total (flows.txt). Prep (prep_voice→igsplit→levellines) done for all 20 in /home/claude/v (helper /home/claude/v/prep.sh, copy in this folder).
+
+## 20 Dec 05:41 IST continue run
+- Uploads: Zapier YT still throttled; Windsor 1/day used → no YT. IG Buffer: 03_jharia, 16_andal scheduled (Buffer full again).
+- Fresh container: setup_env + prep.sh re-run for all 20 (needs pip soundfile pyloudnorm). Scenes by 4 sub-agents (SCENE_BRIEF.md) → scenes.js + audio.env for all 20, stills checked (≥17 per slug + IG ending). Gotchas: never name a scenes.js function like an engine one (foot, sky, dots, dark, SURYA…) — silent break; use PORT=<unique> for parallel stills.
+- Render queue started (q.txt order 01..20, yt then ig).
