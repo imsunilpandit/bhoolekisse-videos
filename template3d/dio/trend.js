@@ -55,7 +55,7 @@ window.POSTFX=function(t){const f=Math.floor(t*24);x.save();x.globalAlpha=.035;x
 // ---- human editorial ending ----
 // draw(lt) = the story's own final scene (characters visible). o={cmt:'जय …', c:.4 (comment card at), s:1.6 (cta line at), loop:firstSceneFn}
 function outroHuman(lt,t,draw,o){x.save();const s=1+.05*ss(lt/6);x.translate(540,900);x.scale(s,s);x.translate(-540,-900);draw(lt);x.restore();
-  const g=x.createLinearGradient(0,330,0,640);g.addColorStop(0,'rgba(0,0,0,.45)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,330,W,310);
+  const g=x.createLinearGradient(0,180,0,640);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.33,'rgba(0,0,0,.45)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,180,W,460);
   const c=lt-(o.c??.4);if(c>0){x.save();const a=ss(c/.45);x.globalAlpha=a;x.font=F(800,50);x.textAlign='center';x.textBaseline='middle';const s1='कमेंट करें — "'+o.cmt+'"';x.fillStyle='#F7EBD3';x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=20;x.fillText(s1,540,430+(1-a)*14);
     const tw=x.measureText(s1).width;x.shadowBlur=0;x.fillStyle=CAPC[0];x.fillRect(540-tw/2*ss(c/.7),472,tw*ss(c/.7),4);x.restore()}
   const sv=lt-(o.s??1.6);if(sv>0){x.save();x.globalAlpha=ss(sv/.5);x.font=F(800,40);x.textAlign='center';x.textBaseline='middle';x.fillStyle='rgba(247,235,211,.92)';x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=16;

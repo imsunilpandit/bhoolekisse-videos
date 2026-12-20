@@ -41,3 +41,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 20 Dec 11:41 IST continue run: fresh container, setup + prep 06-20, render queue 06..20. YT uploads 03 16 17 20 13 via Zapier (working again). 06 re-rendered → fresh review: jet-through-face fixed; only flag = 1 zoom-punch transition frame at 56 s YT (title briefly cut, <0.3 s, transition) → judged MINOR → visual_ok + pushed.
 - 07 08: fresh review PASS (minor only) → visual_ok + pushed.
 - 09 10: fresh review PASS (minor only; 'पता थी' matches the spoken feminine line) → visual_ok + pushed.
+- 11 FAIL (end-card hard seam at y=330 from outroHuman gradient + bright sky) → engine trend.js outroHuman gradient now soft-edged (180→640) + 11 OUT darker top overlay. 12 FAIL (bare-feet hook drawn as posts) → bareFoot redrawn as shin+foot+toes+dhoti hem. Both stills checked → re-render queued.
