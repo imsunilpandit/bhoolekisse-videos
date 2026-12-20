@@ -93,3 +93,4 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 18_flying-snake | videos/2026-12-19_18_flying-snake_YT.mp4 | videos/2026-12-19_18_flying-snake_IG.mp4 |
 | 19_yellow-frog | videos/2026-12-19_19_yellow-frog_YT.mp4 | videos/2026-12-19_19_yellow-frog_IG.mp4 |
 | 20_bhitarkanika-croc | videos/2026-12-19_20_bhitarkanika-croc_YT.mp4 | videos/2026-12-19_20_bhitarkanika-croc_IG.mp4 |
+| 17_king-cobra | videos/2026-12-19_17_king-cobra_YT.mp4 | videos/2026-12-19_17_king-cobra_IG.mp4 |

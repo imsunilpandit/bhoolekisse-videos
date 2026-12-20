@@ -22,7 +22,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 14_howrah | physics/engineering (11,000 वोल्ट) | pushed | no nuts & bolts |
 | 15_silkyara | survival (ओंगे सुनामी) | pushed | 41 workers, 17 days |
 | 16_dras | danger/survival (ओंगे) | pushed | -60°C and people live |
-| 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
+| 17_king-cobra | animal shock (हॉर्नबिल) | pushed | only snake that builds a nest |
 | 18_flying-snake | animal shock (हॉर्नबिल) | pushed | snake that glides |
 | 19_yellow-frog | animal shock (Similipal) | pushed | bullfrogs turn yellow |
 | 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | pushed | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
@@ -52,3 +52,5 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 17 re-review FAIL again (head floated beside body end) → body now rises into a neck + small hood under the head (raised-cobra look); stills checked → re-render queued.
 - 19: fresh review PASS (minor only) → visual_ok + pushed.
 - 20: fresh review PASS (minor only) → visual_ok + pushed.
+- 17 re-rendered (v2) → fresh re-review PASS → visual_ok + pushed.
+- ==> 20 Dec ~15:20 IST: ALL 20 slugs of the 19 Dec batch are pushed (visual_ok). Remaining = uploads only (videos/queue.md). Next daily run may start a new 20-batch. ElevenLabs: none used this run, 140,295 credits left.
