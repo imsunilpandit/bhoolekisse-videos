@@ -6,10 +6,10 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 
 | slug | type (follows) | stage | note |
 |---|---|---|---|
-| 01_tanot | deity+impossible (लेटे हनुमान) | stills_ok | 1965: shells fell, didn't explode |
-| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | stills_ok | flag changed daily, 800 yrs |
-| 03_kuber-karz | deity legend (सारंगपुर) | stills_ok | Venkateswara's loan from Kubera |
-| 04_bhojpur | deity+engineering (बृहदेश्वर) | stills_ok | giant monolithic linga, ramp |
+| 01_tanot | deity+impossible (लेटे हनुमान) | pushed | 1965: shells fell, didn't explode |
+| 02_puri-dhwaja | deity+impossible (लेटे हनुमान) | pushed | flag changed daily, 800 yrs |
+| 03_kuber-karz | deity legend (सारंगपुर) | pushed | Venkateswara's loan from Kubera |
+| 04_bhojpur | deity+engineering (बृहदेश्वर) | rendered | giant monolithic linga, ramp |
 | 05_ganesh-doodh | deity+physics (माखन गेंद) | stills_ok | 21 Sep 1995 milk miracle, capillary |
 | 06_kanipakam | deity legend (सारंगपुर छड़ी) | stills_ok | growing idol, well |
 | 07_makardhwaj | deity shock (लेटे हनुमान) | stills_ok | Hanuman's son, Bet Dwarka |

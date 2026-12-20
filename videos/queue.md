@@ -70,3 +70,10 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 38_blind-fish | videos/2026-12-15_38_blind-fish_YT.mp4 | videos/2026-12-15_38_blind-fish_IG.mp4 |
 | 39_srirangam | videos/2026-12-15_39_srirangam_YT.mp4 | videos/2026-12-15_39_srirangam_IG.mp4 |
 | 40_gol-gumbaz | videos/2026-12-15_40_gol-gumbaz_YT.mp4 | videos/2026-12-15_40_gol-gumbaz_IG.mp4 |
+
+## 19 Dec batch pending (YT + IG; fresh visual review PASS; slots after batch20b)
+| slug | YT file | IG file |
+|---|---|---|
+| 01_tanot | videos/2026-12-19_01_tanot_YT.mp4 | videos/2026-12-19_01_tanot_IG.mp4 |
+| 02_puri-dhwaja | videos/2026-12-19_02_puri-dhwaja_YT.mp4 | videos/2026-12-19_02_puri-dhwaja_IG.mp4 |
+| 03_kuber-karz | videos/2026-12-19_03_kuber-karz_YT.mp4 | videos/2026-12-19_03_kuber-karz_IG.mp4 |

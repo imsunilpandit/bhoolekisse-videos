@@ -1,0 +1,16 @@
+== /home/claude/v/03_kuber-karz/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.2 dBFS
+music(ducked)     I:         -37.4 LUFS
+mean_volume: -36.6 dB
+silences_gt1.2s 0
+line LUFS [-14.8, -15.5, -15.5, -15.1, -15.2, -19.0, -15.1, -14.9, -14.9, -14.6, -15.3, -15.0, -14.8, -14.2, -14.6] spread(excl question) 1.3
+caption onset mean|off| 0.053 max 0.230
+frames 1879 (62.63s)  mean change/frame 1.63  max 66.2
+hard cuts at: 3.87s, 14.07s, 41.73s, 48.20s
+FRAME ISSUES:
+   BLACK frame 1870 (62.33s)
+   BLACK frame 1871 (62.37s)
+FIN

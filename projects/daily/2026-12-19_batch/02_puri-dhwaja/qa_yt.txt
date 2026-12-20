@@ -1,0 +1,17 @@
+== /home/claude/v/02_puri-dhwaja/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -0.9 dBFS
+music(ducked)     I:         -37.4 LUFS
+mean_volume: -35.5 dB
+silences_gt1.2s 0
+line LUFS [-15.5, -15.6, -15.2, -15.6, -15.1, -16.9, -15.0, -15.0, -15.7, -15.2, -15.5, -15.4, -14.9, -14.3, -14.9] spread(excl question) 2.6
+caption onset mean|off| 0.041 max 0.200
+frames 2064 (68.80s)  mean change/frame 1.65  max 50.5
+hard cuts at: 17.27s, 45.97s, 54.10s, 56.97s, 57.17s, 57.90s, 58.03s
+FRAME ISSUES:
+   BLACK frame 2055 (68.50s)
+   BLACK frame 2056 (68.53s)
+   BLACK frame 2057 (68.57s)
+FIN

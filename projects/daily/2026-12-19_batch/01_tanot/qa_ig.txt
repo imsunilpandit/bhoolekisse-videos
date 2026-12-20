@@ -1,0 +1,16 @@
+== /home/claude/v/01_tanot/ig
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.1 dBFS
+music(ducked)     I:         -34.8 LUFS
+mean_volume: -36.8 dB
+silences_gt1.2s 0
+line LUFS [-14.6, -15.5, -15.2, -15.2, -15.3, -17.1, -15.4, -14.9, -15.3, -15.1, -15.3, -15.3, -14.8, -14.3, -14.7] spread(excl question) 2.8
+caption onset mean|off| 0.047 max 0.211
+frames 1964 (65.47s)  mean change/frame 1.49  max 79.5
+hard cuts at: 7.07s, 13.80s, 47.97s
+FRAME ISSUES:
+   BLACK frame 1957 (65.23s)
+   BLACK frame 1958 (65.27s)
+FIN
