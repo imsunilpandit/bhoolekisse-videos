@@ -70,7 +70,7 @@ function S9(lt,t){const T=R(26)-R(22),b=R(24)-R(22);kb(lt,T,1.35,1.42,540,1380,5
     mound(540,1500,200,sweep,t);snakeBody(pts,18,52);const [hx,hy]=pts[90];cobraHead(hx+10,hy-40,.75,t,{hood:0,mood:1,rot:-.3})});
   factCard('1','शरीर = फंदा',540,420,(lt-.3)/.4,46);tape(lt<b?'शरीर को फंदे जैसा मोड़ा':'सूखे पत्ते खींच लाई',540,250,58,cl(lt/.25))}
 function S10(lt,t){const T=R(30)-R(26),b=R(28)-R(26);kb(lt,T,1.3,1.38,540,1420,540,1400,()=>{rainforest(t);mound(540,1520,330,1,t,ss((lt-b)/1));
-    const k=(lt*.35)%1;const pts=[];for(let i=0;i<=64;i++){const u=i/64;pts.push([280+u*480,1440-Math.sin(u*Math.PI)*120+Math.sin(u*10+t*4)*14])}if(lt<b+.4){x.save();x.globalAlpha=1-ss((lt-b)/.4);snakeBody(pts,16,50);{const [hx,hy]=pts[64];cobraHead(hx+10,hy-38,.7,t,{hood:0,mood:1,rot:-.3})}x.restore()}
+    const k=(lt*.35)%1;const pts=[];for(let i=0;i<=64;i++){const u=i/64;pts.push([280+u*480,1440-Math.sin(u*Math.PI)*120+Math.sin(u*10+t*4)*14])}{const [ex,ey]=pts[64];for(let j=1;j<=10;j++){const u=j/10;pts.push([ex+Math.sin(u*1.57)*34,ey-u*110])}}if(lt<b+.4){x.save();x.globalAlpha=1-ss((lt-b)/.4);snakeBody(pts,16,50);{const [hx,hy]=pts[pts.length-1];cobraHead(hx,hy+30,.62,t,{hood:.42,mood:1})}x.restore()}
     if(lt<b){x.fillStyle='rgba(255,255,255,.5)';for(let i=0;i<4;i++){const px=320+i*130;x.beginPath();x.moveTo(px-20,1300);x.lineTo(px+20,1300);x.lineTo(px,1340);x.closePath();x.fill()}}});
   factCard('2','ढेर दबाया, बीच में गड्ढा',540,420,(lt-.3)/.4,42);tape(lt<b?'रेंगकर ढेर दबाया':'अंडों के लिए गड्ढा',540,250,60,cl(lt/.25))}
 function S11(lt,t){const T=R(32)-R(30);kb(lt,T,1.25,1.4,540,1300,540,1320,()=>{rainforest(t);mound(540,1520,330,1,t,1);eggs(540,1385,30,(lt-.2)/1.6)});

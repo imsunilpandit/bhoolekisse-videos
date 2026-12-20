@@ -49,3 +49,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 16: fresh review PASS (minor only) → visual_ok + pushed.
 - 17 FAIL (snake head detached from body end at 39-42 s, S10) → head now attached to body end, last band fixed; still checked → re-render queued.
 - 18: fresh review PASS (minor only) → visual_ok + pushed.
+- 17 re-review FAIL again (head floated beside body end) → body now rises into a neck + small hood under the head (raised-cobra look); stills checked → re-render queued.
