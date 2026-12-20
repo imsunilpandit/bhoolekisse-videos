@@ -25,7 +25,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
 | 18_flying-snake | animal shock (हॉर्नबिल) | pushed | snake that glides |
 | 19_yellow-frog | animal shock (Similipal) | pushed | bullfrogs turn yellow |
-| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | stills_ok | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
+| 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | pushed | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
 
 ## 19/20 Dec run log
 - 11_haathi YT uploaded via Windsor (nMEvuc-W8vs, 30 Dec 07:11Z); Zapier still throttled.
@@ -51,3 +51,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 18: fresh review PASS (minor only) → visual_ok + pushed.
 - 17 re-review FAIL again (head floated beside body end) → body now rises into a neck + small hood under the head (raised-cobra look); stills checked → re-render queued.
 - 19: fresh review PASS (minor only) → visual_ok + pushed.
+- 20: fresh review PASS (minor only) → visual_ok + pushed.
