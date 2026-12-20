@@ -20,7 +20,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 12_theemithi | physics/danger (कबूतर) | pushed | fire walking, why no burns |
 | 13_leh-airport | physics phir bhi (11,000 वोल्ट) | pushed | flights only in morning |
 | 14_howrah | physics/engineering (11,000 वोल्ट) | pushed | no nuts & bolts |
-| 15_silkyara | survival (ओंगे सुनामी) | stills_ok | 41 workers, 17 days |
+| 15_silkyara | survival (ओंगे सुनामी) | pushed | 41 workers, 17 days |
 | 16_dras | danger/survival (ओंगे) | stills_ok | -60°C and people live |
 | 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
 | 18_flying-snake | animal shock (हॉर्नबिल) | stills_ok | snake that glides |
@@ -45,3 +45,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 13: fresh review PASS (minor; '3,055 m' was the count-up mid-animation, ends at 3,256) → visual_ok + pushed.
 - 11 12 re-rendered → fresh re-review PASS (seam gone, feet fixed; minor only) → visual_ok + pushed.
 - 14: fresh review PASS (minor only) → visual_ok + pushed.
+- 15: fresh review PASS (minor only) → visual_ok + pushed.

@@ -1,0 +1,17 @@
+== /home/claude/v/15_silkyara/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.5 dBFS
+music(ducked)     I:         -36.7 LUFS
+mean_volume: -35.7 dB
+silences_gt1.2s 0
+line LUFS [-15.6, -15.6, -15.4, -15.3, -15.5, -17.7, -15.1, -15.0, -15.3, -14.8, -14.9, -15.5, -15.3, -15.0, -14.7] spread(excl question) 3.0
+caption onset mean|off| 0.063 max 0.201
+frames 2052 (68.40s)  mean change/frame 1.29  max 36.0
+hard cuts at: 10.97s, 15.50s, 53.67s
+FRAME ISSUES:
+   BLACK frame 2043 (68.10s)
+   BLACK frame 2044 (68.13s)
+   BLACK frame 2045 (68.17s)
+FIN
