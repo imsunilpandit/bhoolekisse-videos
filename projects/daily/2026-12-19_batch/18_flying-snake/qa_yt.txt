@@ -1,0 +1,16 @@
+== /home/claude/v/18_flying-snake/yt
+stream|width=1080|height=1920|r_frame_rate=30/1
+stream|r_frame_rate=0/0
+    I:         -14.4 LUFS
+    Peak:       -1.2 dBFS
+music(ducked)     I:         -35.7 LUFS
+mean_volume: -36.8 dB
+silences_gt1.2s 0
+line LUFS [-15.6, -16.9, -16.2, -15.4, -15.1, -15.3, -15.8, -15.0, -15.0, -15.3, -15.0, -15.3, -15.3, -15.5, -14.7] spread(excl question) 2.2
+caption onset mean|off| 0.069 max 0.322
+frames 1920 (64.00s)  mean change/frame 1.67  max 77.1
+hard cuts at: 6.70s, 10.70s, 36.00s, 45.60s, 63.77s
+FRAME ISSUES:
+   BLACK frame 1911 (63.70s)
+   BLACK frame 1912 (63.73s)
+FIN

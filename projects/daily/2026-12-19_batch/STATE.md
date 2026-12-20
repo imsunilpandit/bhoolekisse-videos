@@ -23,7 +23,7 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 | 15_silkyara | survival (ओंगे सुनामी) | pushed | 41 workers, 17 days |
 | 16_dras | danger/survival (ओंगे) | pushed | -60°C and people live |
 | 17_king-cobra | animal shock (हॉर्नबिल) | stills_ok | only snake that builds a nest |
-| 18_flying-snake | animal shock (हॉर्नबिल) | stills_ok | snake that glides |
+| 18_flying-snake | animal shock (हॉर्नबिल) | pushed | snake that glides |
 | 19_yellow-frog | animal shock (Similipal) | stills_ok | bullfrogs turn yellow |
 | 20_bhitarkanika-croc | animal+danger comeback (ओंगे) | stills_ok | 95 → 1,858 crocs (Sundarbans mask already done as 05_mukhauta) |
 
@@ -48,3 +48,4 @@ Voices: audio_vault/2026-12-19_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 15: fresh review PASS (minor only) → visual_ok + pushed.
 - 16: fresh review PASS (minor only) → visual_ok + pushed.
 - 17 FAIL (snake head detached from body end at 39-42 s, S10) → head now attached to body end, last band fixed; still checked → re-render queued.
+- 18: fresh review PASS (minor only) → visual_ok + pushed.

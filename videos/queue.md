@@ -90,3 +90,4 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 14_howrah | videos/2026-12-19_14_howrah_YT.mp4 | videos/2026-12-19_14_howrah_IG.mp4 |
 | 15_silkyara | videos/2026-12-19_15_silkyara_YT.mp4 | videos/2026-12-19_15_silkyara_IG.mp4 |
 | 16_dras | videos/2026-12-19_16_dras_YT.mp4 | videos/2026-12-19_16_dras_IG.mp4 |
+| 18_flying-snake | videos/2026-12-19_18_flying-snake_YT.mp4 | videos/2026-12-19_18_flying-snake_IG.mp4 |
