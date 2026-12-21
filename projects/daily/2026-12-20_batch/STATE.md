@@ -37,3 +37,4 @@ Run hit the 5-hour usage limit while 4 scene agents were working. User then said
 Done for all 20: analytics, scripts + metadata, ElevenLabs voices (audio_vault/2026-12-20_batch, 12,843 credits), prep (rebuildable).
 Draft (unchecked) scenes.js saved for 16 slugs; missing for 05_jakhu-hanuman, 10_uchchi-pillayar, 15_atal-tunnel, 20_fishing-cat (09 has no audio.env).
 Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG → QA (audio + fresh visual review) → push → upload.
+- User 21 Dec: option B = finish this batch + all uploads, with a smaller model; no new batches.

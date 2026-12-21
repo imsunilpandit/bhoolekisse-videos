@@ -1,5 +1,6 @@
 # Bhoole Kisse — daily 20 videos pipeline (used by the scheduled tasks "daily 20 videos" and "daily 20 continue")
 Repo: imsunilpandit/bhoolekisse-videos. Channel "Bhoole Kisse" (भूले किस्से) UCZ_BGH2mhtGnoS9T5FhdS7Q, IG @bhoolekisse. Talk to the user in Hinglish.
+**USER DECISION 21 Dec 2026: NO new 20-video batches. Only finish the paused 20 Dec batch (projects/daily/2026-12-20_batch) and drain videos/queue.md. Never start a new batch or generate new voices.**
 User rules: 20 new stories per day, each as a YouTube version and an Instagram version (same story; IG says "फ़ॉलो"/"पेज" instead of "सब्सक्राइब"/"चैनल"). Only voice from ElevenLabs (no permission needed, <1000 credits per story, 1 take, never retry), music/SFX made locally. Current trending human-style editing (skill skills/bhoole-kisse-trend-edit/SKILL.md), story's own characters big with clear faces + expressions, ending must feel human-edited. Load skills anthropic-skills:bhoole-kisse-shorts and anthropic-skills:bhoole-kisse-papercraft and follow them (YouTube policy first, sources, legends as "कहते हैं", AI disclosure).
 
 ## State (fresh container every run — everything lives in the repo)
