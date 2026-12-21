@@ -31,3 +31,9 @@ Voices: audio_vault/2026-12-20_batch/<slug>.mp3 ; per-slug files: projects/daily
 - 20 scripts by 4 research agents (SCRIPT_BRIEF.md), all format-checked; no topic replaced.
 - Voices: 20 × eleven_v4 Viraj, 1 take each, 625-680 credits each, 12,843 total (flows.txt); ~127,450 credits left. 12_plane-bijli 1963 line changed (fuel-tank rules, not wicks) before generation.
 - Prep (prep_voice→igsplit→levellines) done for all 20 in /home/claude/v (needs pip soundfile pyloudnorm).
+
+## 21 Dec ~00:50 IST — PAUSED BY USER
+Run hit the 5-hour usage limit while 4 scene agents were working. User then said: "ab hum 20 video nahi banayenge, scheduled stop karo". Both scheduled tasks (daily 20 videos + daily 20 continue) are disabled. Nothing of this batch is rendered or uploaded.
+Done for all 20: analytics, scripts + metadata, ElevenLabs voices (audio_vault/2026-12-20_batch, 12,843 credits), prep (rebuildable).
+Draft (unchecked) scenes.js saved for 16 slugs; missing for 05_jakhu-hanuman, 10_uchchi-pillayar, 15_atal-tunnel, 20_fishing-cat (09 has no audio.env).
+Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG → QA (audio + fresh visual review) → push → upload.
