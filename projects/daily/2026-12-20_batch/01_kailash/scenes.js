@@ -98,7 +98,7 @@ function S8(lt,t){const T=R(25)-R(22);kb(lt,T,1,1.03,540,900,540,860,()=>{platea
   tape(lt<R(23)-R(22)?'आपका जवाब? कमेंट करें':'महादेव के रहस्य…',540,250,64,cl(lt/.25))}
 function S9(lt,t){const T=R(28)-R(25),a=R(26)-R(25),b=R(27)-R(25);kb(lt,T,1,1.03,540,960,540,820,()=>{plateauSky(t);kailash(540,1350,1.0,t,{aura:lt>b?.9:.2});snowGround(1340);
     footprints(540,1330,560,1350-1.0*380,12,ss((lt-a)/1.2));if(lt>a+1.0){x.strokeStyle='#ff5a4a';x.lineWidth=8;x.setLineDash([20,12]);x.beginPath();x.moveTo(380,1350-400);x.lineTo(720,1350-400);x.stroke();x.setLineDash([])}
-    putLive(LV.ob,lt,t,300,1500,390,1)});
+    putLive(LV.ob,lt,t,300,1500,340,1)});
   if(lt>b)factCard('🏠','भगवान का घर',600,560,(lt-b)/.35,48);tape(lt<a?'भक्तों के लिए…':(lt<b?'चोटी पर पैर रखना…':'भगवान के घर पर चढ़ना!'),540,250,66,cl(lt/.25))}
 function S10(lt,t){const T=R(32)-R(28),a=R(29)-R(28),n=R(30)-R(28);kb(lt,T,1,1.03,540,940,540,900,()=>{plateauSky(t,2);snowPeaks(1100,'#5a5a6a','#dfe6ee',11);kailash(800,1260,.55,t,{aura:.3});snowGround(1250);
     if(lt<n){putLive(LV.cp,lt,t,400,1500,390,1);const [hx,hy]=handPos(LV.cp,400,1500,660,1);permit(hx-50,hy-30,1.2,1)}else putLive(LV.cno,lt-n,t,400,1500,390,1)});
@@ -108,13 +108,13 @@ function S11(lt,t){const T=R(36)-R(32),a=R(33)-R(32),pr=R(34)-R(32),bk=R(35)-R(3
     const up=ss((lt-a)/1.6),dn=ss((lt-bk)/1.0),fr=Math.min(.52,.30+.22*up)-.22*dn;
     x.save();x.strokeStyle='#e8c040';x.lineWidth=3;x.beginPath();for(let i=0;i<3;i++){const yy=1500-(fr-i*.04)*1.25*720-105;i?x.lineTo(470+i*80,yy):x.moveTo(470,yy)}x.stroke();x.restore();
     for(let i=2;i>=0;i--){const yy=1500-(fr-i*.04)*1.25*720;climber(470+i*80,yy,1.5,t,i,lt<bk?1:-1)}
-    snowGround(1500);if(lt>pr){putLive(LV.w,lt-pr,t,290,1500,380,ss((lt-pr)/.4));putLive(LV.o,lt-pr,t,800,1500,380,ss((lt-pr)/.4))}});
+    snowGround(1500);if(lt>pr){putLive(LV.w,lt-pr,t,290,1500,340,ss((lt-pr)/.4));putLive(LV.o,lt-pr,t,800,1500,340,ss((lt-pr)/.4))}});
   if(lt>a)lab('एक दल',300,560,46,(lt-a)/.3,CAPC[1]);if(lt>pr)chip('विरोध',780,560,56,(lt-pr)/.3,'#FFD36A','#111',.05);if(lt>bk)factCard('↩','दल लौट गया',540,700,(lt-bk)/.35,44);
   tape(lt<a?'बाद में…':(lt<pr?'एक दल ने कोशिश की':(lt<bk?'पर विरोध के बाद…':'उसे लौटना पड़ा')),540,250,70,cl(lt/.25))}
 function S12(lt,t){const T=R(39)-R(36),a=R(37)-R(36),n=R(38)-R(36);kb(lt,T,1,1.03,540,920,540,900,()=>{plateauSky(t,1);kailash(540,1100,.55,t,{gold:1,aura:.5});plateau(1090,'#a8845a');
     x.save();x.strokeStyle='rgba(255,215,120,.85)';x.lineWidth=10;x.setLineDash([24,16]);x.lineDashOffset=-t*60;x.beginPath();x.ellipse(540,1150,430,120,0,0,6.28);x.stroke();x.restore();
     for(let i=0;i<10;i++){const an=t*.4+i*.628,px=540+Math.cos(an)*430,py=1150+Math.sin(an)*120;x.fillStyle=['#c83a2a','#2a6ad8','#f0c020','#2a9a4a'][i%4];x.beginPath();x.ellipse(px,py-16,9,18,0,0,6.28);x.fill();x.fillStyle='#5a3a24';x.beginPath();x.arc(px,py-40,8,0,6.28);x.fill()}
-    putLive(LV.o,lt,t,290,1500,390,1);putLive(LV.w,lt,t,800,1500,390,1)});
+    putLive(LV.o,lt,t,290,1500,340,1);putLive(LV.w,lt,t,800,1500,340,1)});
   chip('✕ चढ़ाई की इजाज़त नहीं',540,420,48,lt/.3,'#FF8A7A','#111',-.03);if(lt>n-.2)countTo(52,' किमी परिक्रमा',540,560,84,(lt-n+.2)/1.0);tape(lt<a?'आज चढ़ाई की इजाज़त नहीं':(lt<n?'भक्त बस…':'~52 किमी की परिक्रमा'),540,250,64,cl(lt/.25))}
 function S13(lt,t){const T=R(41)-R(39);kb(lt,T,1,1.03,540,880,540,820,()=>{plateauSky(t,1);kailash(780,1200,.6,t,{gold:1,aura:.6});shivaDhyan(780,1200-.6*712+6,.42,t,1);plateau(1190,'#a8845a');putLive(LV.wq,lt,t,360,1500,390,1)});
   x.save();x.font=F(900,130);x.textAlign='center';x.fillStyle=CAPC[0];x.globalAlpha=ss((lt-.4)/.4);x.fillText('?',900+Math.sin(t*3)*6,1120);x.restore();tape(lt<R(40)-R(39)?'आज तक कोई नहीं चढ़ा…':'ये बात पता थी?',540,250,66,cl(lt/.25))}
