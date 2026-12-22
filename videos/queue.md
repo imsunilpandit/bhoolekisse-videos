@@ -33,11 +33,11 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 17_ghati (YT prXZaDkwTWw ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-26T14:17:00Z | videos/2026-12-14_17_ghati_YT.mp4 | videos/2026-12-14_17_ghati_IG.mp4 |
 | 20_ballast (YT D_87XLTabJY ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-27T07:19:00Z | videos/2026-12-14_20_ballast_YT.mp4 | videos/2026-12-14_20_ballast_IG.mp4 |
 | 13_bahubali (YT fXeoc6Wiueg ✔ 20 Dec, synthetic set; IG pending — Buffer full) | 2026-12-27T14:11:00Z | videos/2026-12-14_13_bahubali_YT.mp4 | videos/2026-12-14_13_bahubali_IG.mp4 |
-| 10_barren | 2026-12-28T07:13:00Z | videos/2026-12-14_10_barren_YT.mp4 | videos/2026-12-14_10_barren_IG.mp4 |
-| 09_sahasralinga | 2026-12-28T14:15:00Z | videos/2026-12-14_09_sahasralinga_YT.mp4 | videos/2026-12-14_09_sahasralinga_IG.mp4 |
-| 12_bargad | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
-| 14_kanyakumari | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
-| 15_kuttanad | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
+| 10_barren (YT qfYBq-6HQ6o ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-28T07:13:00Z | videos/2026-12-14_10_barren_YT.mp4 | videos/2026-12-14_10_barren_IG.mp4 |
+| 09_sahasralinga (YT WULwfrUUsqg ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-28T14:15:00Z | videos/2026-12-14_09_sahasralinga_YT.mp4 | videos/2026-12-14_09_sahasralinga_IG.mp4 |
+| 12_bargad (YT nrqEZp1yknA ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
+| 14_kanyakumari (YT v3RppnLbJhQ ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
+| 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
 | 18_soons | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
 | 19_zawar | 2026-12-31T14:17:00Z | videos/2026-12-14_19_zawar_YT.mp4 | videos/2026-12-14_19_zawar_IG.mp4 |
 | 08_sohra | 2027-01-01T07:19:00Z | videos/2026-12-14_08_sohra_YT.mp4 | videos/2026-12-14_08_sohra_IG.mp4 |
@@ -94,3 +94,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 19_yellow-frog | videos/2026-12-19_19_yellow-frog_YT.mp4 | videos/2026-12-19_19_yellow-frog_IG.mp4 |
 | 20_bhitarkanika-croc | videos/2026-12-19_20_bhitarkanika-croc_YT.mp4 | videos/2026-12-19_20_bhitarkanika-croc_IG.mp4 |
 | 17_king-cobra | videos/2026-12-19_17_king-cobra_YT.mp4 | videos/2026-12-19_17_king-cobra_IG.mp4 |
+
+22 Dec ~06:00 IST (continue run): Zapier worked → YT 10_barren, 09_sahasralinga, 12_bargad, 14_kanyakumari, 15_kuttanad uploaded (5/day cap). Buffer still full (10). Next YT: 18_soons (2026-12-31T07:15Z), 19_zawar, 08_sohra, then batch20b/19 Dec batches (slots to be assigned after 1 Jan 2027).
