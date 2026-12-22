@@ -46,3 +46,7 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 ## 22 Dec run 2 (continue)
 - 01_kailash: scenes.js fixed per review (climbers w/ legs, soft clouds, trident on ground, no crop, lake/ground). YT+IG rendered, audio QA PASS. NOT visual_ok: (1) pair heights in S9/S11/S12 -> ~340 to stop feet clipping bottom (38-44s, 50-60s), re-render; (2) fresh sub-agent contact-sheet review still to run (sub-agents can't spawn sub-agents -> main session must run it). Then push finals.
 - Uploads: YT 18_soons via Windsor (Zapier 429). Buffer full 10/10, IG pending (see queue.md).
+
+## 22 Dec run 3 (continue)
+- Setup ok. 01_kailash: pair heights 340, YT re-rendered (qa audio ok); fresh sub-agent review (main session spawns it fine) = FAIL again -> _notes/01_kailash_review2.md (11 items). Stage stays 'rendered'. Other 19 slugs still 'prep'. At ~8 min per render + review loops, this batch is far from done; needs many runs or a user decision.
+- Uploads: YT 19_zawar, 08_sohra; IG 17_ghati (Buffer full 10/10).
