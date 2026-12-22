@@ -42,3 +42,7 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 ## 22 Dec run (continue)
 - Setup + prep ok for all 20. 01_kailash YT rendered; audio QA PASS; fresh visual review FAIL -> see _notes/01_kailash_review.md. Needs scenes.js fixes then re-render. No slug advanced beyond 'prep' (scenes still draft/unchecked). Realistic cost: ~4-5 min render per version (40 versions) + fixes + reviews — needs several more runs.
 - Uploads: 5 YT uploaded from queue (see queue.md).
+
+## 22 Dec run 2 (continue)
+- 01_kailash: scenes.js fixed per review (climbers w/ legs, soft clouds, trident on ground, no crop, lake/ground). YT+IG rendered, audio QA PASS. NOT visual_ok: (1) pair heights in S9/S11/S12 -> ~340 to stop feet clipping bottom (38-44s, 50-60s), re-render; (2) fresh sub-agent contact-sheet review still to run (sub-agents can't spawn sub-agents -> main session must run it). Then push finals.
+- Uploads: YT 18_soons via Windsor (Zapier 429). Buffer full 10/10, IG pending (see queue.md).
