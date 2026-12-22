@@ -38,7 +38,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 12_bargad (YT nrqEZp1yknA ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
 | 14_kanyakumari (YT v3RppnLbJhQ ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
 | 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
-| 18_soons | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
+| 18_soons ✅ (YT wclszYrrEdo 22 Dec via Windsor, synthetic set; IG pending — Buffer full) | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
 | 19_zawar | 2026-12-31T14:17:00Z | videos/2026-12-14_19_zawar_YT.mp4 | videos/2026-12-14_19_zawar_IG.mp4 |
 | 08_sohra | 2027-01-01T07:19:00Z | videos/2026-12-14_08_sohra_YT.mp4 | videos/2026-12-14_08_sohra_IG.mp4 |
 
@@ -96,3 +96,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 17_king-cobra | videos/2026-12-19_17_king-cobra_YT.mp4 | videos/2026-12-19_17_king-cobra_IG.mp4 |
 
 22 Dec ~06:00 IST (continue run): Zapier worked → YT 10_barren, 09_sahasralinga, 12_bargad, 14_kanyakumari, 15_kuttanad uploaded (5/day cap). Buffer still full (10). Next YT: 18_soons (2026-12-31T07:15Z), 19_zawar, 08_sohra, then batch20b/19 Dec batches (slots to be assigned after 1 Jan 2027).
+
+22 Dec ~11:45 IST (continue run 2): Zapier 429 throttled (cap) → 18_soons via Windsor (its 1/day) wclszYrrEdo + synthetic flag set. Buffer full (10/10) → IG pending for 17_ghati, 20_ballast, 13_bahubali, 10_barren, 09_sahasralinga, 12_bargad, 14_kanyakumari, 15_kuttanad, 18_soons (asset for 17_ghati already uploaded to Buffer: 6b2a14d6ffe73299a48dcad9). Next YT: 19_zawar (2026-12-31T14:17Z), 08_sohra (2027-01-01T07:19Z).
