@@ -38,3 +38,7 @@ Done for all 20: analytics, scripts + metadata, ElevenLabs voices (audio_vault/2
 Draft (unchecked) scenes.js saved for 16 slugs; missing for 05_jakhu-hanuman, 10_uchchi-pillayar, 15_atal-tunnel, 20_fishing-cat (09 has no audio.env).
 Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG → QA (audio + fresh visual review) → push → upload.
 - User 21 Dec: option B = finish this batch + all uploads, with a smaller model; no new batches.
+
+## 22 Dec run (continue)
+- Setup + prep ok for all 20. 01_kailash YT rendered; audio QA PASS; fresh visual review FAIL -> see _notes/01_kailash_review.md. Needs scenes.js fixes then re-render. No slug advanced beyond 'prep' (scenes still draft/unchecked). Realistic cost: ~4-5 min render per version (40 versions) + fixes + reviews — needs several more runs.
+- Uploads: 5 YT uploaded from queue (see queue.md).
