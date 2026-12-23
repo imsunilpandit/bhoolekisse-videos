@@ -53,3 +53,6 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 
 ## 23 Dec run (continue)
 - Uploads only this run (YT 21_chidambaram via Windsor; IG 20_ballast). Batch slugs untouched (01 rendered, 02-20 prep). Zapier throttled.
+
+## 23 Dec run 2 (continue, ~11:45 IST)
+- Uploads blocked: Zapier 429 (22_dugong), Windsor 1/day already used (21_chidambaram), Buffer 10/10. Batch slugs untouched (01 rendered, 02-20 prep). Next YT: 22_dugong 2027-01-02T07:15Z.
