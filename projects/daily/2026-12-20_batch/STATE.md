@@ -50,3 +50,6 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 ## 22 Dec run 3 (continue)
 - Setup ok. 01_kailash: pair heights 340, YT re-rendered (qa audio ok); fresh sub-agent review (main session spawns it fine) = FAIL again -> _notes/01_kailash_review2.md (11 items). Stage stays 'rendered'. Other 19 slugs still 'prep'. At ~8 min per render + review loops, this batch is far from done; needs many runs or a user decision.
 - Uploads: YT 19_zawar, 08_sohra; IG 17_ghati (Buffer full 10/10).
+
+## 23 Dec run (continue)
+- Uploads only this run (YT 21_chidambaram via Windsor; IG 20_ballast). Batch slugs untouched (01 rendered, 02-20 prep). Zapier throttled.
