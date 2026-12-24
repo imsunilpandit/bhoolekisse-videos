@@ -388,3 +388,4 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 - 2026-12-20 (continue run): 19 Dec batch complete — 06-20 rendered, audio QA + fresh visual review; 11 (end-card seam), 12 (bare-feet posts), 17 (detached snake head, 2 rounds) fixed + re-reviewed; all 20 pushed. YT uploaded: 03_jharia 4krOATVTqAU, 16_andal Jy9ykpj78Ls, 17_ghati prXZaDkwTWw, 20_ballast D_87XLTabJY, 13_bahubali fXeoc6Wiueg (5/day cap). Buffer full (10/10). ElevenLabs 140,295 left (none used).
 - 2026-12-23 (continue run): YT 21_chidambaram ulNqwhpfE60 (Windsor); IG Buffer 20_ballast. Zapier throttled.
 - 2026-12-23 (continue run 3): YT 22_dugong FBGLtu6gCeQ, 23_hanuman-dhara E3mZHNCSnPo, 24_bar-headed-goose G22G0VIIz_4, 25_frog mIUknMd7H0M; IG 13_bahubali. Zapier throttled at 26_vivah. ElevenLabs credits not checked (none used).
+- 2026-12-24 (continue run): YT 26_vivah dAVAegeST5s (Windsor, publishAt 2027-01-04T07:13Z); IG 10_barren. Zapier throttled.

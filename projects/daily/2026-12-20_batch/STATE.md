@@ -59,3 +59,6 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 
 ## 23 Dec run 3 (continue)
 - Uploads only: YT 22_dugong, 23, 24, 25 via Zapier; IG 13_bahubali. Batch slugs untouched (01 rendered, 02-20 prep) — ~40 renders + reviews still needed; needs a user decision on scope.
+
+## 24 Dec run (continue)
+- Uploads only (YT 26_vivah via Windsor; IG 10_barren). Batch slugs untouched (01 rendered, 02-20 prep). Zapier throttled.
