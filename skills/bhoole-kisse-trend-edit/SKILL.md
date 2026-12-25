@@ -5,6 +5,25 @@ description: Use for every Bhoole Kisse (भूले किस्से) Short 
 
 # Bhoole Kisse — trend edit + frame-by-frame QA (user rules, 14 Dec 2026)
 
+# 0. STUDY FIRST — copy a real viral reference, never a blog (user rule 25 Dec 2026)
+User (25 Dec 2026): "viral trending video dekh kar us editing style ko copy karo". Blog summaries are NOT enough; the 25 Dec cartoon/fast-cut test was rejected ("cartoon look purana, bahut hurry/chaotic, text/captions, story/voice flat").
+1. Get 3-5 REAL viral Hindi fact/mystery Shorts or Reels as mp4 files (the user sends them; YouTube/ytimg are blocked in the cloud shell, so titles/thumbnails from the API are not enough). If none are in the session: STOP and ask the user for them — do not build in the old style meanwhile.
+2. For each file run `bash skills/bhoole-kisse-trend-edit/analyze_reel.sh <file> <outdir>` (SCENE_T=0.12 default). It reports duration, cuts, avg/min/max shot length, cuts per 10 s, first cut, loudness and writes hook_3s.jpg (first 3 s at 6 fps) + overview sheets (1 frame / 1.5 s). READ every sheet (Read tool) and write a style card per reference: visual source (real footage / AI image / stock / animation), camera (handheld, zoom, parallax), shot length, caption font/size/position/colour/word-highlight, hook structure in 3 s, music + SFX feel, voice tone (pace, energy), ending.
+3. Make a one-page "Reference style card" (average of the references + what repeats in ALL of them) and show it to the user BEFORE building. Build only what repeats across the references.
+4. Measure OUR output with the same script. Targets = the reference numbers. Note: detector-visible cuts matter, not the number of scene functions — 25 Dec test had 38 written shots but only 25 detectable cuts because consecutive shots looked alike (same kitchen). Change background/angle/scale/subject at every cut.
+
+## Measured so far (25 Dec 2026)
+- User's own reference "vanshh_ai" (500K-view Reel, screen-in-room handheld): 50 s, 3 cuts, avg shot 12.6 s, real footage + hand pointing + captions-free end card "Follow For More". => viral != fast cuts; it is real, handheld, one continuous take.
+- Our 25 Dec cartoon test: 72.6 s, 25 detectable cuts, avg 2.8 s — rejected.
+- Trend data (Bloss AI, Dec 2026): comment-bait share +24% (reach 1.84x), text overlay kept on screen the whole video reach 3.0x, fast cutting reach 2.2x, trending sound reach 4.3x (we cannot: licensing + voiceover), emotional music and "Part 1/2" markers underperform. Source quality is moderate; verify against the user's references.
+
+## Guardrails from the 25 Dec rejection
+- Do not default to the flat code-drawn cartoon look; ask/propose a real-footage-like or AI-image look and confirm with the user first.
+- Calm, readable pacing over chaos: one idea per shot, captions 1-3 words, no more than one popup at a time, no duplicate headline+card text.
+- Voice/script must not be flat: more tension and contrast in delivery; propose script changes to the user before spending ElevenLabs credits.
+- Orchestrator must LOOK at >= 8 full-size frames personally before sending anything for approval (fresh-reviewer reports have been wrong about timestamps and counters).
+
+
 User (14 Dec 2026): "market me naye naye trending daily idea aate hai to us hisab se editing karo, 1 year old style nahi … ending aisi na lage ki AI se bani, human editing advanced lagni chahiye … frame by frame check karo … Instagram ke liye wahi story, bas subscribe ki jagah follow."
 
 ## 1. Refresh the trend list every run (5 minutes, before writing scenes)
