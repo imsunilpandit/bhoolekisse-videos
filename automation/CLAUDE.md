@@ -6,7 +6,7 @@ Pipeline detail lives in projects/daily/DAILY20_PIPELINE.md and skills/bhoole-ki
 1. FIND: research -> competitor -> validator   => state/topic.json (one winner)
 2. MAKE: script -> voiceover -> motion         => YT + IG mp4
 3. CHECK: sound -> reviewer (fresh, never saw the code) => PASS/FAIL. FAIL => back to motion, max 3 rounds, then stop and tell the human.
-4. APPROVE (inside Claude): SendUserMessage + SendUserFile preview + PushNotification, then STOP (never wait/poll). Human replies 'yes <slug>' in the session; only that exact reply continues to upload.
+4. APPROVE (inside Claude) — BEFORE asking, the orchestrator personally views >=8 full-size stills spread over the video (not only reviewer reports) and checks proportions/feet/overlaps; then: SendUserMessage + SendUserFile preview + PushNotification, then STOP (never wait/poll). Human replies 'yes <slug>' in the session; only that exact reply continues to upload.
 5. UPLOAD: YouTube (private + publishAt next free slot, cat 27, not for kids, hi, containsSyntheticMedia) + Instagram via Buffer (org 6b0daa08083da5a59dd68174, IG channel 6b0dd9c48541f09ecbfc045a, isAiGenerated true, max 10 scheduled).
 6. ANALYTICS: Windsor youtube/instagram -> state/performance.md -> feeds next run's research.
 
