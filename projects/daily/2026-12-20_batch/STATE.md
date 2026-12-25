@@ -6,7 +6,7 @@ Voices: audio_vault/2026-12-20_batch/<slug>.mp3 ; per-slug files: projects/daily
 | slug | type (follows) | stage | note |
 |---|---|---|---|
 | 01_kailash | deity+impossible (लेटे हनुमान/बिजली महादेव) | prep | Mount Kailash: never climbed, Shiva's abode |
-| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | rendered | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
+| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | awaiting_approval | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
 | 03_jagannath-rasoi | deity+physics (माखन गेंद) | prep | Puri kitchen: 7 stacked pots, top cooks first |
 | 04_tirupati-baal | deity legend (खरमास) | prep | why hair is offered at Tirumala (Neela Devi legend) |
 | 05_jakhu-hanuman | Hanuman legend (लेटे हनुमान) | prep | Jakhu, Shimla: Sanjeevani stop legend, 108 ft |

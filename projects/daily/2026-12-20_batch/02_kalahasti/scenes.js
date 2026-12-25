@@ -69,9 +69,9 @@ function S1(lt,t){const T=R(4),a=R(1),b=R(2);kb(lt,T,1.25,1.0,540,780,540,900,()
   tape(lt<a?'बंद गर्भगृह…':(lt<b?'बाहर की कोई हवा नहीं':(lt<R(3)?'फिर भी दीये की लौ…':'हिलती रहती है!')),540,250,70,cl(lt/.25))}
 function S2(lt,t){const T=R(7)-R(4),a=R(5)-R(4),b=R(6)-R(4);kb(lt,T,1.0,1.15,540,1000,540,1000,()=>{sanctum(t,{doors:false});linga(540,1380,2.2,.5);web(540,1080,300,ss((lt-.2)/1.8));spider(540,1080+Math.sin(t*1.2)*20,1.4,t,{glow:lt>b?ss((lt-b)/.5):0})});
   if(lt>a)lab('नन्ही मकड़ी',540,520,56,(lt-a)/.3,CAPC[1]);tape(lt<a?'कहते हैं…':(lt<b?'एक नन्ही मकड़ी ने…':'शिव के लिए जान दे दी!'),540,250,lt<b?72:64,cl(lt/.25))}
-function S3(lt,t){const T=R(10)-R(7),h=R(9)-R(7);kb(lt,T,1.08,1.0,540,960,540,960,()=>{sanctum(t,{doors:false});linga(540,1360,1.2,.3);const sh=lt>h?Math.sin(lt*50)*8*Math.max(0,1-(lt-h)/.5):0;
-    cobraUp(220+sh,1420,.85,t,{h:440});eleph(790-sh,1440,.92,t,{flip:-1,trunk:lt>h?.8:.3,ring:false});dustCloud(540,1240,260,(lt-h)/.6,t)});
-  lab('साँप',220,600,52,(lt-.3)/.3,CAPC[1]);lab('हाथी',860,600,52,(lt-.5)/.3,CAPC[0]);tape(lt<R(8)-R(7)?'एक साँप और एक हाथी…':(lt<h?'इसी शिवलिंग के लिए':'आपस में भिड़ गए!'),540,250,66,cl(lt/.25))}
+function S3(lt,t){const T=R(10)-R(7),h=R(9)-R(7);kb(lt,T,1.08,1.0,540,960,540,960,()=>{sanctum(t,{doors:false});linga(540,1360,1.0,.3);const sh=lt>h?Math.sin(lt*50)*8*Math.max(0,1-(lt-h)/.5):0;
+    cobraUp(290+sh,1420,.8,t,{h:420});eleph(850-sh,1440,.8,t,{flip:-1,trunk:lt>h?.8:.3,ring:false});dustCloud(540,1240,260,(lt-h)/.6,t)});
+  lab('साँप',290,640,52,(lt-.3)/.3,CAPC[1]);lab('हाथी',860,680,52,(lt-.5)/.3,CAPC[0]);tape(lt<R(8)-R(7)?'एक साँप और एक हाथी…':(lt<h?'इसी शिवलिंग के लिए':'आपस में भिड़ गए!'),540,250,66,cl(lt/.25))}
 function S4(lt,t){const T=R(13)-R(10),m=R(11)-R(10)+.3;
   if(lt<m){x.fillStyle='#14100c';x.fillRect(0,0,W,H);sanctum(t);x.fillStyle='rgba(8,6,4,.6)';x.fillRect(0,0,W,H);indiaMap(540,900,640,lt/.9,[.47,.78],'श्रीकालहस्ती • आंध्र प्रदेश');tape('आंध्र प्रदेश',540,250,76,cl(lt/.25));return}
   const l=lt-m;kb(l,T-m,1.1,1.0,540,980,540,1000,()=>{riverDay(t);gopuram(540,1130,1.25);putLive(LV.d,l,t,860,1500,430,1)});
@@ -105,12 +105,12 @@ function S13(lt,t){const T=R(42)-R(38),m=R(40)-R(38);kb(lt,T,1.06,1.0,540,940,54
   
   if(lt>m){const nm=['श्री','काल','हस्ती'],k=lt-m;nm.forEach((w,i)=>{const p=ss((k-i*.35)/.35);if(p<=0)return;chip(w,lerp(i==0?-100:i==1?540:1180,300+i*240,p),600,70,p,i==0?'#9BE88A':i==1?'#FFC24A':'#F7EBD3','#111',(i-1)*.04)})}
   tape(lt<R(39)-R(38)?'भक्ति से प्रसन्न होकर…':(lt<m?'शिव ने तीनों को मोक्ष दिया':'श्री + काल + हस्ती'),540,250,lt<m?62:72,cl(lt/.25))}
-function S14(lt,t){const T=R(45)-R(42);kb(lt,T,1.0,1.08,540,880,540,820,()=>{sanctum(t);linga(800,1330,1.1,.6);lampStand(640,1420,.8,t);putLive(LV.pq,lt,t,330,1500,580,1)});
+function S14(lt,t){const T=R(45)-R(42);kb(lt,T,1.0,1.08,540,880,540,820,()=>{sanctum(t);linga(800,1330,1.1,.6);lampStand(640,1420,.8,t);putLive(LV.pq,lt,t,330,1500,500,1)});
   icon3(760,900,.42,t,1,null);tape(lt<R(43)-R(42)?'इन तीनों के नाम पर शिव मंदिर':'ये बात पता थी?',540,250,lt<R(43)-R(42)?60:72,cl(lt/.25))}
 function OUT(lt,t){outroHuman(lt,t,l=>{sanctum(t);glowAt(540,1000,600,'rgba(255,190,100,.25)');linga(520,1330,1.2,.7);lampStand(700,1430,.8,t,1.1);spider(520,1118,.4,t);eleph(380,1345,.3,t,{trunk:.5,ring:false});
     putLive(LV.p,9,t,190,1500,450,1);putLive(LV.d,9,t,900,1500,430,1)},{cmt:'ॐ नमः शिवाय',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(45)})}
 const SCN=[{at:0,f:S1},{at:R(4),f:S2,tr:'match',d:.5},{at:R(7),f:S3,tr:'whip',d:.4},{at:R(10),f:S4,tr:'leak',d:.5},{at:R(13),f:S5,tr:'dip',d:.5},{at:R(17),f:S6,tr:'push',d:.5},{at:R(20),f:S7,tr:'iris2',d:.6},
-  {at:R(23),f:S8,tr:'fade',d:.5},{at:R(26),f:S9,tr:'match',d:.5},{at:R(30),f:S10,tr:'whip',d:.4},{at:R(32),f:S11,tr:'push',d:.5},{at:R(34),f:S12,tr:'dip',d:.5},{at:R(38),f:S13,tr:'leak',d:.6},{at:R(42),f:S14,tr:'fade',d:.5},{at:R(45),f:OUT,tr:'iris2',d:.6}];
+  {at:R(23),f:S8,tr:'fade',d:.5},{at:R(26),f:S9,tr:'match',d:.5},{at:R(30),f:S10,tr:'whip',d:.4},{at:R(32),f:S11,tr:'push',d:.5},{at:R(34),f:S12,tr:'dip',d:.5},{at:R(38),f:S13,tr:'dip',d:.6},{at:R(42),f:S14,tr:'dip',d:.5},{at:R(45),f:OUT,tr:'dip',d:.6}];
 function events(){ev(0,'drone',.45);ev(.1,'hit',.5);ev(R(1),'wind',.35);ev(R(2),'riser',.4);ev(R(3),'boom',.6);ev(R(4)-.3,'whoosh',.4);ev(R(5),'scribble',.35);ev(R(6),'hit',.6);ev(R(7)-.2,'whoosh',.4);ev(R(8),'drone',.4);ev(R(9),'boom',.65);ev(R(9)+.05,'clap',.45);
   ev(R(10)-.3,'whoosh',.4);ev(R(10)+.5,'tick',.4);ev(R(11)+.3,'bell',.45);ev(R(12),'water',.4);ev(R(13)-.3,'whoosh',.35);ev(R(14),'wind',.5);ev(R(15),'hit',.5);ev(R(17)-.3,'whoosh',.35);ev(R(18),'riser',.45);ev(R(19),'pop',.4);
   ev(R(20),'hit',.55);ev(R(21),'stamp',.45);ev(R(23)-.3,'whoosh',.35);ev(R(24),'tick',.35);ev(R(26)-.3,'whoosh',.35);ev(R(27),'pop',.4);ev(R(28),'scribble',.4);ev(R(29),'hit',.5);ev(R(30)-.2,'whoosh',.4);ev(R(31),'sparkle',.5);
