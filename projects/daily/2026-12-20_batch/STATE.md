@@ -6,7 +6,7 @@ Voices: audio_vault/2026-12-20_batch/<slug>.mp3 ; per-slug files: projects/daily
 | slug | type (follows) | stage | note |
 |---|---|---|---|
 | 01_kailash | deity+impossible (लेटे हनुमान/बिजली महादेव) | prep | Mount Kailash: never climbed, Shiva's abode |
-| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | prep | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
+| 02_kalahasti | deity legend+chamatkari (खरमास/सारंगपुर) | rendered | Srikalahasti: spider-snake-elephant, Vayu linga lamp flickers |
 | 03_jagannath-rasoi | deity+physics (माखन गेंद) | prep | Puri kitchen: 7 stacked pots, top cooks first |
 | 04_tirupati-baal | deity legend (खरमास) | prep | why hair is offered at Tirumala (Neela Devi legend) |
 | 05_jakhu-hanuman | Hanuman legend (लेटे हनुमान) | prep | Jakhu, Shimla: Sanjeevani stop legend, 108 ft |
@@ -68,3 +68,7 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 
 ## 25 Dec run (continue, ~05:50 IST)
 - Uploads only (YT 31_saanp_seedhi via Windsor; IG 12_bargad). Zapier throttled. Batch slugs untouched (01 rendered/FAIL review2, 02-20 prep); renders not started this run.
+
+## 25 Dec run 2 (continue, ~17:00 IST)
+- Uploads: none possible (Zapier 429, Windsor 1/day used, Buffer 10/10). Next YT: 32_dhanu 2027-01-07T07:17Z.
+- 02_kalahasti: scenes.js checked, putLive heights 580 (feet fix). YT+IG rendered (~4-5 min each, faster than before), audio QA PASS. Fresh review round 1+2 = FAIL -> _notes/02_kalahasti_review.md (S10 overlap/cobra clip, OUT feet, IG ghost crossfade + ring). Stage stays 'rendered'. Others 'prep'. Finals NOT pushed.

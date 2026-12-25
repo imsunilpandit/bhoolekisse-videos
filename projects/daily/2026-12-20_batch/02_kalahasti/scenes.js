@@ -76,10 +76,10 @@ function S4(lt,t){const T=R(13)-R(10),m=R(11)-R(10)+.3;
   if(lt<m){x.fillStyle='#14100c';x.fillRect(0,0,W,H);sanctum(t);x.fillStyle='rgba(8,6,4,.6)';x.fillRect(0,0,W,H);indiaMap(540,900,640,lt/.9,[.47,.78],'श्रीकालहस्ती • आंध्र प्रदेश');tape('आंध्र प्रदेश',540,250,76,cl(lt/.25));return}
   const l=lt-m;kb(l,T-m,1.1,1.0,540,980,540,1000,()=>{riverDay(t);gopuram(540,1130,1.25);putLive(LV.d,l,t,860,1500,430,1)});
   if(l>R(12)-R(10)-m)lab('स्वर्णमुखी नदी',360,1240,46,(l-(R(12)-R(10)-m))/.3,CAPC[0]);tape(l<R(12)-R(10)-m?'श्रीकालहस्ती मंदिर':'स्वर्णमुखी के किनारे',540,250,70,cl(l/.25))}
-function S5(lt,t){const T=R(17)-R(13),a=R(14)-R(13),b=R(15)-R(13);kb(lt,T,1.0,1.08,540,960,540,920,()=>{sanctum(t);linga(620,1330,1.3,.5);windSwirl(620,1150,240,t,ss((lt-a)/.6));lampStand(830,1420,1.0,t,1.1);putLive(LV.p,lt,t,260,1500,600,1)});
+function S5(lt,t){const T=R(17)-R(13),a=R(14)-R(13),b=R(15)-R(13);kb(lt,T,1.0,1.08,540,960,540,920,()=>{sanctum(t);linga(620,1330,1.3,.5);windSwirl(620,1150,240,t,ss((lt-a)/.6));lampStand(830,1420,1.0,t,1.1);putLive(LV.p,lt,t,260,1500,580,1)});
   if(lt>a)lab('वायु लिंग',620,520,58,(lt-a)/.3,'#BFE4FF');if(lt>b)factCard('1','बिना हवा के भी लौ डोलती',540,640,(lt-b)/.35,40);
   tape(lt<a?'मान्यता है…':(lt<b?'शिव वायु रूप में':'लौ बिना हवा के डोलती'),540,250,68,cl(lt/.25))}
-function S6(lt,t){const T=R(20)-R(17);const k=1+.08*ss(lt/T);x.save();x.translate(540,900);x.scale(k,k);x.translate(-540,-900);sanctum(t,{doors:false});linga(820,1330,1.0,.3);putLive(LV.pq,lt,t,380,1500,680,1);x.restore();
+function S6(lt,t){const T=R(20)-R(17);const k=1+.08*ss(lt/T);x.save();x.translate(540,900);x.scale(k,k);x.translate(-540,-900);sanctum(t,{doors:false});linga(820,1330,1.0,.3);putLive(LV.pq,lt,t,380,1500,580,1);x.restore();
   icon3(760,880,.48,t,(lt-(R(18)-R(17))+.2)/1.2,null);qmarks(lt,[[880,560,.15]]);tape(lt<R(18)-R(17)?'तो इस मंदिर का नाम…':'मकड़ी, साँप, हाथी पर क्यों?',540,250,lt<R(18)-R(17)?70:60,cl(lt/.25))}
 function S7(lt,t){const T=R(23)-R(20),a=R(21)-R(20);kb(lt,T,1.08,1.0,540,900,540,960,()=>{sanctum(t);glowAt(540,900,600,'rgba(255,190,100,.25)');linga(540,1330,1.2,.6)});
   icon3(540,860,.85,t,(lt-a+.2)/1.0,['मकड़ी','साँप','हाथी']);if(lt>a)countTo(3,' अनोखे भक्त',540,470,84,(lt-a)/.6);tape(lt<a?'क्योंकि जवाब…':'तीन भक्तों की कहानी में',540,250,68,cl(lt/.25))}
@@ -101,11 +101,11 @@ function S12(lt,t){const T=R(38)-R(34),f=R(35)-R(34),d=R(37)-R(34);kb(lt,T,1.0,1
   if(lt>f&&lt<d)chip('टकराव',540,560,60,(lt-f)/.3,'#FFC24A','#111',-.04);if(lt>d)factCard('✦','दोनों ने प्राण त्यागे',540,560,(lt-d)/.35,44);
   tape(lt<f?'एक दिन…':(lt<d?'साँप और हाथी भिड़ गए':'वहीं प्राण त्याग दिए'),540,250,68,cl(lt/.25))}
 function S13(lt,t){const T=R(42)-R(38),m=R(40)-R(38);kb(lt,T,1.06,1.0,540,940,540,980,()=>{sanctum(t,{doors:false});glowAt(540,800,700,'rgba(255,220,150,'+(.35+.2*ss(lt/1))+')');halo(330,720,230,t);linga(800,1340,1.1,1);
-    const u=ss((lt-.6)/1.6);for(let i=0;i<3;i++){const sx=[620,760,940][i],sy=[700,560,700][i];glowAt(lerp(sx,800,u),lerp(sy,1150,u),70*(1-u*.5),'rgba(255,245,200,.85)')}putLive(LV.s,lt,t,330,1500,660,1)});
+    const u=ss((lt-.6)/1.6);for(let i=0;i<3;i++){const sx=[620,760,940][i],sy=[700,560,700][i];glowAt(lerp(sx,800,u),lerp(sy,1150,u),70*(1-u*.5),'rgba(255,245,200,.85)')}putLive(LV.s,lt,t,330,1500,580,1)});
   
   if(lt>m){const nm=['श्री','काल','हस्ती'],k=lt-m;nm.forEach((w,i)=>{const p=ss((k-i*.35)/.35);if(p<=0)return;chip(w,lerp(i==0?-100:i==1?540:1180,300+i*240,p),600,70,p,i==0?'#9BE88A':i==1?'#FFC24A':'#F7EBD3','#111',(i-1)*.04)})}
   tape(lt<R(39)-R(38)?'भक्ति से प्रसन्न होकर…':(lt<m?'शिव ने तीनों को मोक्ष दिया':'श्री + काल + हस्ती'),540,250,lt<m?62:72,cl(lt/.25))}
-function S14(lt,t){const T=R(45)-R(42);kb(lt,T,1.0,1.08,540,880,540,820,()=>{sanctum(t);linga(800,1330,1.1,.6);lampStand(640,1420,.8,t);putLive(LV.pq,lt,t,330,1500,690,1)});
+function S14(lt,t){const T=R(45)-R(42);kb(lt,T,1.0,1.08,540,880,540,820,()=>{sanctum(t);linga(800,1330,1.1,.6);lampStand(640,1420,.8,t);putLive(LV.pq,lt,t,330,1500,580,1)});
   icon3(760,900,.42,t,1,null);tape(lt<R(43)-R(42)?'इन तीनों के नाम पर शिव मंदिर':'ये बात पता थी?',540,250,lt<R(43)-R(42)?60:72,cl(lt/.25))}
 function OUT(lt,t){outroHuman(lt,t,l=>{sanctum(t);glowAt(540,1000,600,'rgba(255,190,100,.25)');linga(520,1330,1.2,.7);lampStand(700,1430,.8,t,1.1);spider(520,1118,.4,t);eleph(380,1345,.3,t,{trunk:.5,ring:false});
     putLive(LV.p,9,t,190,1500,450,1);putLive(LV.d,9,t,900,1500,430,1)},{cmt:'ॐ नमः शिवाय',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(45)})}
