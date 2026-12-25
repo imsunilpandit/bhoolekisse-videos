@@ -65,3 +65,6 @@ Remaining per slug if resumed: scenes (finish/check) → stills → render YT+IG
 
 ## 24 Dec run 2 (continue, ~11:45 IST)
 - Setup + prep ok for all 20 again. Uploads blocked: Zapier 429, Windsor 1/day used, Buffer 10/10 -> nothing uploaded (next YT: 27_bodhi-tree 2027-01-04T15:27Z). Batch slugs untouched (01 rendered/FAIL review2, 02-20 prep; only 2 CPU cores -> ~8 min/render). Still needs a user decision on scope.
+
+## 25 Dec run (continue, ~05:50 IST)
+- Uploads only (YT 31_saanp_seedhi via Windsor; IG 12_bargad). Zapier throttled. Batch slugs untouched (01 rendered/FAIL review2, 02-20 prep); renders not started this run.

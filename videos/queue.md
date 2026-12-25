@@ -36,7 +36,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 13_bahubali (YT fXeoc6Wiueg ✔ 20 Dec, synthetic set; IG ✅ Buffer 6b2bbaed906979cfa9d6c3db 23 Dec) | 2026-12-27T14:11:00Z | videos/2026-12-14_13_bahubali_YT.mp4 | videos/2026-12-14_13_bahubali_IG.mp4 |
 | 10_barren (YT qfYBq-6HQ6o ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2c637a19ced2050a7eb649 24 Dec) | 2026-12-28T07:13:00Z | videos/2026-12-14_10_barren_YT.mp4 | videos/2026-12-14_10_barren_IG.mp4 |
 | 09_sahasralinga (YT WULwfrUUsqg ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2d0d0719ced2050ab33267 24 Dec) | 2026-12-28T14:15:00Z | videos/2026-12-14_09_sahasralinga_YT.mp4 | videos/2026-12-14_09_sahasralinga_IG.mp4 |
-| 12_bargad (YT nrqEZp1yknA ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
+| 12_bargad (YT nrqEZp1yknA ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2db6332b0a8710749b4122 25 Dec) | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
 | 14_kanyakumari (YT v3RppnLbJhQ ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
 | 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
 | 18_soons ✅ (YT wclszYrrEdo 22 Dec via Windsor, synthetic set; IG pending — Buffer full) | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
@@ -61,7 +61,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG pending) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
 | 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
 | 30_orangutan (YT oIGr0bAtqMs ✔ 24 Dec, synthetic set, publishAt 2027-01-06T07:11Z; IG pending) | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
-| 31_saanp_seedhi | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
+| 31_saanp_seedhi (YT GdZjarWeGXc ✔ 25 Dec via Windsor, synthetic set, publishAt 2027-01-06T15:27Z; IG pending) | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
 | 32_dhanu | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
 | 33_tiger | videos/2026-12-15_33_tiger_YT.mp4 | videos/2026-12-15_33_tiger_IG.mp4 |
 | 34_kuldhara | videos/2026-12-15_34_kuldhara_YT.mp4 | videos/2026-12-15_34_kuldhara_IG.mp4 |
@@ -109,3 +109,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 24 Dec ~05:45 IST (continue run): Zapier 429 again → 26_vivah via Windsor dAVAegeST5s (+synthetic). IG 10_barren scheduled in Buffer (10/10 full again). Next YT: 27_bodhi-tree 2027-01-04T15:27Z, 28 01-05T07:1xZ, 29 01-05T15:2xZ… Next IG: 09_sahasralinga, 12_bargad, 14_kanyakumari…
 
 24 Dec ~18:00 IST (continue run 2): Zapier worked → YT 27_bodhi-tree, 28_bhakra-train, 29_mangalajodi, 30_orangutan (+synthetic); 31_saanp_seedhi → Zapier throttled (next slot 2027-01-06T15:27Z). IG 09_sahasralinga scheduled in Buffer (10/10 full). 20 Dec batch: no stage progress this run. Next YT: 31_saanp_seedhi, 32_dhanu 01-07T07:1xZ, 33_tiger 01-07T15:2xZ… Next IG: 12_bargad, 14_kanyakumari…
+
+25 Dec ~05:50 IST (continue run): Zapier 429 → 31_saanp_seedhi via Windsor GdZjarWeGXc (+synthetic). IG 12_bargad scheduled in Buffer (10/10 full again). Next YT: 32_dhanu 2027-01-07T07:1xZ, 33_tiger 01-07T15:2xZ… Next IG: 14_kanyakumari, 15_kuttanad…
