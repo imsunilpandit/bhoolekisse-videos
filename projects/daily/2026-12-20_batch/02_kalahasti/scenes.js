@@ -70,7 +70,7 @@ function S1(lt,t){const T=R(4),a=R(1),b=R(2);kb(lt,T,1.25,1.0,540,780,540,900,()
 function S2(lt,t){const T=R(7)-R(4),a=R(5)-R(4),b=R(6)-R(4);kb(lt,T,1.0,1.15,540,1000,540,1000,()=>{sanctum(t,{doors:false});linga(540,1380,2.2,.5);web(540,1080,300,ss((lt-.2)/1.8));spider(540,1080+Math.sin(t*1.2)*20,1.4,t,{glow:lt>b?ss((lt-b)/.5):0})});
   if(lt>a)lab('नन्ही मकड़ी',540,520,56,(lt-a)/.3,CAPC[1]);tape(lt<a?'कहते हैं…':(lt<b?'एक नन्ही मकड़ी ने…':'शिव के लिए जान दे दी!'),540,250,lt<b?72:64,cl(lt/.25))}
 function S3(lt,t){const T=R(10)-R(7),h=R(9)-R(7);kb(lt,T,1.08,1.0,540,960,540,960,()=>{sanctum(t,{doors:false});linga(540,1360,1.0,.3);const sh=lt>h?Math.sin(lt*50)*8*Math.max(0,1-(lt-h)/.5):0;
-    cobraUp(290+sh,1420,.8,t,{h:420});eleph(850-sh,1440,.8,t,{flip:-1,trunk:lt>h?.8:.3,ring:false});dustCloud(540,1240,260,(lt-h)/.6,t)});
+    cobraUp(250+sh,1420,.6,t,{h:400});eleph(850-sh,1440,1.1,t,{flip:-1,trunk:lt>h?.8:.3,ring:false});dustCloud(540,1240,260,(lt-h)/.6,t)});
   lab('साँप',290,640,52,(lt-.3)/.3,CAPC[1]);lab('हाथी',860,680,52,(lt-.5)/.3,CAPC[0]);tape(lt<R(8)-R(7)?'एक साँप और एक हाथी…':(lt<h?'इसी शिवलिंग के लिए':'आपस में भिड़ गए!'),540,250,66,cl(lt/.25))}
 function S4(lt,t){const T=R(13)-R(10),m=R(11)-R(10)+.3;
   if(lt<m){x.fillStyle='#14100c';x.fillRect(0,0,W,H);sanctum(t);x.fillStyle='rgba(8,6,4,.6)';x.fillRect(0,0,W,H);indiaMap(540,900,640,lt/.9,[.47,.78],'श्रीकालहस्ती • आंध्र प्रदेश');tape('आंध्र प्रदेश',540,250,76,cl(lt/.25));return}
@@ -89,14 +89,14 @@ function S9(lt,t){const T=R(30)-R(26),a=R(27)-R(26),b=R(28)-R(26),c=R(29)-R(26);
     web(540,1120,300,ss((lt-b)/1.6));spider(540+Math.sin(t*.9)*120*(lt>b?1:0),1120+Math.cos(t*.9)*90*(lt>b?1:0),1.2,t);
     if(lt>c-.3){for(let i=0;i<14;i++){const u=((t*.5+hash(i))%1);const py=900+hash(i+3)*420;const px=Math.min(-40+u*700,540-Math.sqrt(Math.max(0,300*300-(py-1120)*(py-1120)))-8);x.fillStyle='rgba(210,180,130,.85)';x.beginPath();x.arc(px,py,6,0,6.28);x.fill()}}});
   lab('श्री — मकड़ी',540,470,58,(lt-a)/.3,CAPC[1]);if(lt>c)factCard('1','जाला बुनकर धूल से बचाती',540,600,(lt-c)/.35,40);tape(lt<a?'कहते हैं…':(lt<b?'श्री नाम की मकड़ी':(lt<c?'लिंग पर जाला बुनकर…':'धूल से बचाती थी')),540,250,68,cl(lt/.25))}
-function S10(lt,t){const T=R(32)-R(30),a=R(31)-R(30);let hd;kb(lt,T,1.0,1.08,540,1000,540,960,()=>{sanctum(t,{doors:false});linga(620,1400,1.6,.4);hd=cobraUp(230,1450,.95,t,{h:460});
+function S10(lt,t){const T=R(32)-R(30),a=R(31)-R(30);let hd;kb(lt,T,1.0,1.08,540,1000,540,960,()=>{sanctum(t,{doors:false});linga(620,1400,1.6,.4);hd=cobraUp(230,1450,.7,t,{h:460});
     const u=ss((lt-a)/1.0),gx=lerp(hd[0]+40,620,u),gy=lerp(hd[1]+60,1400-200*1.6-20,u);gem(gx,gy,22,t)});
   lab('काल — साँप',540,470,58,(lt-.2)/.3,CAPC[1]);if(lt>a)factCard('2','लिंग पर मणि चढ़ाता',540,600,(lt-a)/.35,40);tape(lt<a?'काल नाम का साँप':'लिंग पर मणि चढ़ाता',540,250,70,cl(lt/.25))}
-function S11(lt,t){const T=R(34)-R(32),a=R(33)-R(32);kb(lt,T,1.06,1.0,540,960,540,1000,()=>{sanctum(t,{doors:false});linga(500,1400,1.4,.4);const tip=eleph(770,1440,1.0,t,{flip:-1,trunk:.25+.7*ss((lt-a+.3)/.6),ring:false,tilak:1});
+function S11(lt,t){const T=R(34)-R(32),a=R(33)-R(32);kb(lt,T,1.06,1.0,540,960,540,1000,()=>{sanctum(t,{doors:false});linga(500,1400,1.4,.4);const tip=eleph(790,1440,1.3,t,{flip:-1,trunk:.25+.7*ss((lt-a+.3)/.6),ring:false,tilak:1});
     if(lt>a+.3){x.save();x.strokeStyle='rgba(170,220,255,.85)';x.lineWidth=18;x.lineCap='round';x.beginPath();x.moveTo(tip[0],tip[1]);x.quadraticCurveTo(tip[0]-60,tip[1]+20,505,1400-200*1.4);x.stroke();x.restore();for(let i=0;i<6;i++){x.fillStyle='rgba(200,235,255,.8)';x.beginPath();x.arc(440+i*24,1400-((t*90+i*13)%40),5,0,6.28);x.fill()}}});
   lab('हस्ती — हाथी',540,470,58,(lt-.2)/.3,CAPC[1]);if(lt>a)factCard('3','सूंड से नदी का जल',540,600,(lt-a)/.35,40);tape(lt<a?'हस्ती नाम का हाथी':'सूंड से नदी का जल',540,250,70,cl(lt/.25))}
 function S12(lt,t){const T=R(38)-R(34),f=R(35)-R(34),d=R(37)-R(34);kb(lt,T,1.0,1.06,540,960,540,940,()=>{sanctum(t,{doors:false});linga(540,1330,1.0,.3);const k=1-ss((lt-d)/1.2);
-    x.save();x.globalAlpha=k;cobraUp(200,1430,.8,t,{h:420});eleph(870,1440,1.0,t,{flip:-1,trunk:lt>f?.9:.4,ring:false});x.restore();dustCloud(540,1250,280,(lt-f)/1.6,t);
+    x.save();x.globalAlpha=k;cobraUp(200,1430,.6,t,{h:400});eleph(860,1440,1.2,t,{flip:-1,trunk:lt>f?.9:.4,ring:false});x.restore();dustCloud(540,1250,280,(lt-f)/1.6,t);
     if(lt>d){for(const [px,ph] of [[220,0],[860,1]]){const u=ss((lt-d-ph*.2)/1.6);glowAt(px+(540-px)*u*.3,1100-u*500,90,'rgba(255,240,190,'+(.75*(1-u*.4))+')')}}});
   if(lt>f&&lt<d)chip('टकराव',540,560,60,(lt-f)/.3,'#FFC24A','#111',-.04);if(lt>d)factCard('✦','दोनों ने प्राण त्यागे',540,560,(lt-d)/.35,44);
   tape(lt<f?'एक दिन…':(lt<d?'साँप और हाथी भिड़ गए':'वहीं प्राण त्याग दिए'),540,250,68,cl(lt/.25))}
@@ -107,7 +107,7 @@ function S13(lt,t){const T=R(42)-R(38),m=R(40)-R(38);kb(lt,T,1.06,1.0,540,940,54
   tape(lt<R(39)-R(38)?'भक्ति से प्रसन्न होकर…':(lt<m?'शिव ने तीनों को मोक्ष दिया':'श्री + काल + हस्ती'),540,250,lt<m?62:72,cl(lt/.25))}
 function S14(lt,t){const T=R(45)-R(42);kb(lt,T,1.0,1.08,540,880,540,820,()=>{sanctum(t);linga(800,1330,1.1,.6);lampStand(640,1420,.8,t);putLive(LV.pq,lt,t,330,1500,500,1)});
   icon3(760,900,.42,t,1,null);tape(lt<R(43)-R(42)?'इन तीनों के नाम पर शिव मंदिर':'ये बात पता थी?',540,250,lt<R(43)-R(42)?60:72,cl(lt/.25))}
-function OUT(lt,t){outroHuman(lt,t,l=>{sanctum(t);glowAt(540,1000,600,'rgba(255,190,100,.25)');linga(520,1330,1.2,.7);lampStand(700,1430,.8,t,1.1);spider(520,1118,.4,t);eleph(380,1345,.3,t,{trunk:.5,ring:false});
+function OUT(lt,t){outroHuman(lt,t,l=>{sanctum(t);glowAt(540,1000,600,'rgba(255,190,100,.25)');linga(520,1330,1.2,.7);lampStand(700,1430,.8,t,1.1);spider(520,1118,.4,t);
     putLive(LV.p,9,t,190,1500,450,1);putLive(LV.d,9,t,900,1500,430,1)},{cmt:'ॐ नमः शिवाय',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(45)})}
 const SCN=[{at:0,f:S1},{at:R(4),f:S2,tr:'match',d:.5},{at:R(7),f:S3,tr:'whip',d:.4},{at:R(10),f:S4,tr:'leak',d:.5},{at:R(13),f:S5,tr:'dip',d:.5},{at:R(17),f:S6,tr:'push',d:.5},{at:R(20),f:S7,tr:'iris2',d:.6},
   {at:R(23),f:S8,tr:'fade',d:.5},{at:R(26),f:S9,tr:'match',d:.5},{at:R(30),f:S10,tr:'whip',d:.4},{at:R(32),f:S11,tr:'push',d:.5},{at:R(34),f:S12,tr:'dip',d:.5},{at:R(38),f:S13,tr:'dip',d:.6},{at:R(42),f:S14,tr:'dip',d:.5},{at:R(45),f:OUT,tr:'dip',d:.6}];
