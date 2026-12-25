@@ -73,52 +73,54 @@ function plateL(L,cx,feet,h){const [px,py]=handPos(L,cx,feet,h,1);leafPlate(px,p
 function arrowUp(x0,y0,y1,p,col,lw=10){if(p<=0)return;const yy=lerp(y0,y1,ss(p));x.save();x.strokeStyle=col;x.fillStyle=col;x.lineWidth=lw;x.lineCap='round';x.beginPath();x.moveTo(x0,y0);x.lineTo(x0,yy);x.stroke();x.beginPath();x.moveTo(x0-lw*2,yy+lw*1.5);x.lineTo(x0,yy-lw*1.5);x.lineTo(x0+lw*2,yy+lw*1.5);x.fill();x.restore()}
 function seaDusk(t){skyV(['#2a2a5a','#6a3a6a','#e0785a','#f8c078']);glowAt(540,1150,700,'rgba(255,170,90,.35)');cloudBank(t,420,'rgba(255,190,170,.18)',5,5)}
 function altar(cx,by,s,t){x.save();x.fillStyle='#8a5a2a';x.fillRect(cx-170*s,by-120*s,340*s,120*s);x.fillStyle='#d4a017';x.fillRect(cx-190*s,by-130*s,380*s,20*s);x.restore();jagannath(cx,by-370*s,.85*s,t,0)}
-// ---- scenes ----
-function S1(lt,t){const T=R(4),d=R(2);let st;kb(lt,T,1.06,1.0,540,900,540,940,()=>{kitchen(t);st=potStack(540,1420,.72,t,{fire:1,order:lt/1.4,done:ss((lt-d)/.6),steam:lt>d?1:.3})});
-  countTo(7,' बर्तन',540,420,96,lt/.8);if(lt>R(3))chip('पका!',780,st.top[1]+60,70,(lt-R(3))/.3,'#FFF0C8','#111',.06);
-  tape(lt<R(1)?'मिट्टी के सात बर्तन':(lt<d?'एक के ऊपर एक':(lt<R(3)?'सबसे ऊपर वाला…':'पहले पकता है!')),540,250,72,cl(lt/.25))}
-function S2(lt,t){const T=R(8)-R(4),a=R(5)-R(4),b=R(6)-R(4);let st;kb(lt,T,1.0,1.06,540,940,540,920,()=>{kitchen(t);st=potStack(720,1420,.7,t,{fire:1,done:lt>b?1:.2,steam:lt>b?1:.3});putLive(LV.c,lt,t,260,1500,620,1)});
-  if(lt>a)chip('🔥 आग नीचे',720,1150,48,(lt-a)/.3,'#FF8A4A','#111',-.04);if(lt>b)chip('✓ ऊपर पहले तैयार',700,st.top[1]-40,52,(lt-b)/.3,'#FFF0C8','#111',.04);
-  tape(lt<a?'कहते हैं…':(lt<b?'आग नीचे जलती है':(lt<R(7)-R(4)?'फिर भी ऊपर का चावल…':'पहले तैयार!')),540,250,70,cl(lt/.25))}
-function S3(lt,t){const T=R(10)-R(8);kb(lt,T,1.06,1.0,540,960,540,980,()=>{seaDusk(t);deula(540,1200,.5,t);x.fillStyle='#4a3424';x.fillRect(-300,1200,W+600,800);
-    for(let i=0;i<9;i++){const px=40+i*125,s=.7;x.fillStyle=['#c0392b','#e0a020','#2a7a4a','#f0ece0','#7a2a6a'][i%5];x.beginPath();x.ellipse(px,1290+Math.sin(t*2+i)*3,36*s,62*s,0,0,6.28);x.fill();x.fillStyle='#5a3a24';x.beginPath();x.arc(px,1230+Math.sin(t*2+i)*3,18,0,6.28);x.fill()}
-    putLive(LV.b,lt,t,280,1500,560,1);plateL(LV.b,280,1500,560);putLive(LV.m,lt,t,800,1500,580,1);plateL(LV.m,800,1500,580)});
-  lab('महाप्रसाद',540,470,58,(lt-.3)/.3,CAPC[0]);tape(lt<R(9)-R(8)?'इस रसोई का प्रसाद…':'रोज़ हज़ारों भक्त!',540,250,70,cl(lt/.25))}
-function S4(lt,t){const T=R(14)-R(10),m=R(11)-R(10)+.3,k=R(12)-R(10);
-  if(lt<m){seaDusk(t);x.fillStyle='rgba(16,10,20,.6)';x.fillRect(0,0,W,H);indiaMap(540,880,640,lt/.9,[.62,.5],'पुरी • ओडिशा');tape('ओडिशा • पुरी',540,250,72,cl(lt/.25));return}
-  if(lt<k){const l=lt-m;kb(l,k-m+.3,1.08,1.0,540,960,540,1000,()=>{seaDusk(t);x.fillStyle='#3a2a2a';x.fillRect(-300,1540,W+600,600);deula(560,1560,.85,t)});tape('जगन्नाथ मंदिर',540,250,74,cl(l/.25));return}
-  const l=lt-k;kb(l,T-k,1.1,1.0,540,960,540,1000,()=>{kitchen(t,{rows:1});putLive(LV.cw,l,t,860,1500,460,1)});
-  lab('रोषघर — विशाल रसोई',540,470,54,(l-.2)/.3,CAPC[0]);tape(l<R(13)-R(12)?'और उसकी विशाल रसोई':'रोषघर',540,250,72,cl(l/.25))}
-function S5(lt,t){const T=R(17)-R(14),a=R(16)-R(14);kb(lt,T,1.06,1.0,540,940,540,980,()=>{kitchen(t);glowAt(380,800,560,'rgba(255,220,150,.45)');halo(380,700,200,t);potStack(860,1380,.55,t,{fire:1,steam:.8,done:.6});putLive(LV.l,lt,t,360,1500,650,1);putLive(LV.c2,lt,t,860,1520,420,1)});
-  lab('माँ लक्ष्मी',380,440,58,(lt-a+.3)/.3,CAPC[0]);tape(lt<R(15)-R(14)?'कहते हैं…':(lt<a?'इस रसोई की देखरेख…':'ख़ुद माँ लक्ष्मी करती हैं'),540,250,66,cl(lt/.25))}
-function S6(lt,t){const T=R(19)-R(17);const k=1+.08*ss(lt/T);let st;x.save();x.translate(540,900);x.scale(k,k);x.translate(-540,-900);kitchen(t);st=potStack(780,1420,.62,t,{fire:1,steam:.5,done:.5});putLive(LV.cq,lt,t,320,1500,660,1);x.restore();
-  x.save();x.setLineDash([16,12]);x.strokeStyle=CAPC[1];x.lineWidth=5;x.beginPath();x.moveTo(980,1300);x.lineTo(980,st.top[1]+40);x.stroke();x.restore();lab('सबसे दूर',780,st.top[1]-60,44,(lt-.4)/.3,CAPC[1]);
-  qmarks(lt,[[600,640,.15]]);tape(lt<R(18)-R(17)?'आग से सबसे दूर वाला…':'पहले कैसे पकता है?',540,250,68,cl(lt/.25))}
-function S7(lt,t){const T=R(22)-R(19),a=R(20)-R(19);kb(lt,T,1.08,1.0,540,900,540,960,()=>{kitchen(t);glowAt(540,900,600,'rgba(255,200,120,.3)');altar(540,1340,1.0,t)});
-  if(lt>a){factCard('★','आस्था',300,500,(lt-a)/.35,56);factCard('♨','भाप',780,500,(lt-a-.35)/.35,56)}tape(lt<a?'क्योंकि जवाब…':'आस्था और भाप — दोनों में',540,250,64,cl(lt/.25))}
-function S8(lt,t){const T=R(25)-R(22);kb(lt,T,1.0,1.08,540,900,540,860,()=>{kitchen(t);altar(540,1250,.62,t);putLive(LV.bn,lt,t,220,1500,560,1);putLive(LV.mn,lt,t,860,1500,560,1)});
-  tape(lt<R(23)-R(22)?'आपका जवाब? कमेंट करें':'प्रभु जगन्नाथ के किस्से',540,250,64,cl(lt/.25))}
-function S9(lt,t){const T=R(29)-R(25),a=R(26)-R(25),b=R(27)-R(25),c=R(28)-R(25);kb(lt,T,1.08,1.0,540,960,540,1000,()=>{kitchen(t,{rows:1});putLive(LV.cw,lt,t,250,1500,600,1);putLive(LV.c,lt,t,830,1500,600,1)});
-  if(lt>a)factCard('1','लकड़ी के चूल्हे',540,470,(lt-a)/.35,44);if(lt>b)factCard('2','सिर्फ़ मिट्टी के बर्तन',540,580,(lt-b)/.35,44);
-  tape(lt<a?'यहाँ सैकड़ों रसोइये':(lt<c?'मिट्टी के बर्तनों में…':'महाप्रसाद पकाते हैं'),540,250,70,cl(lt/.25))}
-function S10(lt,t){const T=R(32)-R(29),a=R(30)-R(29);kb(lt,T,1.0,1.06,540,940,540,920,()=>{kitchen(t);glowAt(540,800,620,'rgba(255,210,140,.3)');altar(540,1180,.6,t);if(lt>a)glowAt(540,900,300,'rgba(255,230,160,.4)');putLive(LV.bn,lt,t,230,1500,560,1);putLive(LV.mn,lt,t,860,1500,560,1)});
-  lab('भक्तों की मान्यता',540,470,52,(lt-.2)/.3,'#F7EBD3');if(lt>R(31)-R(29))factCard('✦','प्रभु की कृपा',540,590,(lt-(R(31)-R(29)))/.35,48);tape(lt<a?'भक्तों की मान्यता है…':'ऊपर का बर्तन पहले पकना…',540,250,66,cl(lt/.25))}
-function S11(lt,t){const T=R(36)-R(32),a=R(33)-R(32),b=R(34)-R(32),c=R(35)-R(32);let st;kb(lt,T,1.0,1.04,540,940,540,920,()=>{kitchen(t);x.fillStyle='rgba(20,16,30,.35)';x.fillRect(0,0,W,H);st=potStack(640,1440,.72,t,{fire:1,steam:.6,done:ss((lt-c)/.8)});putLive(LV.c,lt,t,200,1500,560,1)});
-  const yb=1440-200*.9,yt=st.top[1]+60;arrowUp(560,yb,yt,(lt-a)/1.4,'rgba(255,110,70,.9)');arrowUp(720,yb,yt,(lt-a-.3)/1.4,'rgba(240,250,255,.95)');
-  if(lt>a){lab('गर्म हवा',880,1100,40,(lt-a)/.3,'#FF9A7A');lab('भाप',880,1000,40,(lt-a-.3)/.3,'#FFFFFF')}if(lt>c)factCard('↑','ऊपर के बर्तन में जमा',600,500,(lt-c)/.35,44);
-  tape(lt<a?'विज्ञान बताता है…':(lt<b?'भाप और गर्म हवा…':(lt<c?'ऊपर उठकर…':'ऊपर जमा होती है')),540,250,70,cl(lt/.25))}
-function S12(lt,t){const T=R(40)-R(36),b=R(38)-R(36);
-  if(lt<b){kb(lt,b+.4,1.06,1.0,540,960,540,980,()=>{kitchen(t);potStack(540,1420,.66,t,{fire:1,steam:1,done:1})});const w=['मिट्टी','भाप','सदियों का हुनर'];w.forEach((s2,i)=>{if(lt>[0,R(37)-R(36),R(37)-R(36)+.5][i])factCard(String(i+1),s2,540,430+i*110,(lt-[0,R(37)-R(36),R(37)-R(36)+.5][i])/.35,46)});tape('यानी…',540,250,72,cl(lt/.25));return}
-  const l=lt-b;kb(l,T-b,1.08,1.0,540,940,540,980,()=>{kitchen(t);glowAt(540,800,700,'rgba(255,220,150,.4)');altar(540,1300,.9,t);putLive(LV.bn,l,t,200,1500,460,1);putLive(LV.c2,l,t,900,1500,460,1)});
-  tape(l<R(39)-R(38)?'और भक्तों के लिए…':'प्रभु का आशीर्वाद',540,250,72,cl(l/.25))}
-function S13(lt,t){const T=R(42)-R(40);kb(lt,T,1.0,1.08,540,880,540,820,()=>{kitchen(t);potStack(860,1420,.6,t,{fire:1,steam:1,done:1});putLive(LV.bq,lt,t,340,1500,690,1)});
-  x.save();x.font=F(900,130);x.textAlign='center';x.fillStyle=CAPC[0];x.globalAlpha=ss((lt-.4)/.4);x.fillText('?',620+Math.sin(t*3)*6,760);x.restore();tape(lt<R(41)-R(40)?'उल्टा पकने वाली रसोई':'ये बात पता थी?',540,250,70,cl(lt/.25))}
+// ===== NEW EDIT (25 Dec 2026): hard-cut shot per phrase (1-2.5 s), punch-in/out, headline text on EVERY shot, vox cards/arrows/counters =====
+function sh(i0,i1,z0,z1,fx0,fy0,fx1,fy1,fn,head,hs,ov){return {at:R(i0),f:(lt,t)=>{const T=R(i1)-R(i0);kb(lt,T,z0,z1,fx0,fy0,fx1,fy1,()=>fn(lt,t,T));if(ov)ov(lt,t,T);if(head)tape(head,540,250,hs||74,cl(lt/.12))}}}
+const rel=k=>(lt0)=>0;
+function popT(lt,at,txt,cx,cy,size,col){const p=(lt-at);if(p<0)return;const k=1+.25*Math.max(0,1-p/.18);x.save();x.translate(cx,cy);x.scale(k,k);x.font=F(900,size);x.textAlign='center';x.textBaseline='middle';x.lineWidth=size*.18;x.strokeStyle='rgba(10,6,4,.9)';x.lineJoin='round';x.strokeText(txt,0,0);x.fillStyle=col||CAPC[0];x.fillText(txt,0,0);x.restore()}
+const W1=(lt,t)=>kitchen(t);
+const SCN=[
+ sh(0,1,1.3,1.0,540,980,540,960,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:.3})},'आप जगन्नाथ की रसोई में हैं',64,(lt,t)=>{countTo(7,' बर्तन',540,470,104,lt/.35)}),
+ sh(1,2,1.0,1.15,540,940,540,900,(lt,t,T)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,order:lt/1.0,steam:.3})},'एक के ऊपर एक',78),
+ sh(2,3,1.0,1.35,540,1000,540,520,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:.3,done:ss(lt/1.0)})},'सबसे ऊपर वाला…',76),
+ sh(3,4,1.45,1.3,540,520,540,540,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:1,done:1})},'पहले पकता है!',80,(lt,t)=>{popT(lt,.05,'पका!',780,620,110,'#FFF0C8')}),
+ sh(4,5,1.25,1.05,420,1000,540,960,(lt,t)=>{kitchen(t);putLive(LV.c,lt,t,300,1500,700,1);potStack(800,1420,.55,t,{fire:1,steam:.4})},'कहते हैं…',80),
+ sh(5,6,1.6,1.3,540,1250,540,1280,(lt,t)=>{kitchen(t);glowAt(540,1250,500,'rgba(255,140,50,.5)');fire(540,1500,2.6,t)},'आग नीचे जलती है',72,(lt,t)=>{popT(lt,.1,'🔥 नीचे',540,1000,110,'#FF8A4A')}),
+ sh(6,7,1.0,1.4,540,900,540,520,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:.8,done:ss(lt/1.2)})},'फिर भी ऊपर का चावल…',68),
+ sh(7,8,1.2,1.0,540,980,540,960,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:1,done:1})},'पहले तैयार!',82,(lt,t)=>{popT(lt,.05,'✓ ऊपर पहले',420,700,86,'#FFF0C8');popT(lt,.45,'🔥 नीचे बाद में',650,1180,64,'#FF9A6A')}),
+ sh(8,9,1.0,1.0,540,960,540,960,(lt,t)=>{kitchen(t);putLive(LV.b,lt,t,280,1500,560,1);plateL(LV.b,280,1500,560);putLive(LV.m,lt,t,800,1500,580,1);plateL(LV.m,800,1500,580)},'इस रसोई का प्रसाद',72),
+ sh(9,10,1.0,1.12,540,960,540,940,(lt,t)=>{seaDusk(t);x.fillStyle='#4a3424';x.fillRect(-300,1200,W+600,800);for(let i=0;i<9;i++){const px=40+i*125;x.fillStyle=['#c0392b','#e0a020','#2a7a4a','#f0ece0','#7a2a6a'][i%5];x.beginPath();x.ellipse(px,1290+Math.sin(t*2+i)*3,25,43,0,0,6.28);x.fill();x.fillStyle='#5a3a24';x.beginPath();x.arc(px,1244+Math.sin(t*2+i)*3,13,0,6.28);x.fill()}deula(540,1200,.5,t)},'रोज़ हज़ारों भक्त!',74,(lt,t)=>{popT(lt,.1,'हज़ारों',540,400,120,CAPC[0])}),
+ sh(10,11,1.0,1.05,540,880,540,880,(lt,t)=>{seaDusk(t);x.fillStyle='rgba(16,10,20,.6)';x.fillRect(0,0,W,H);indiaMap(540,880,640,lt/.6,[.62,.5],'पुरी • ओडिशा')},'ओडिशा का पुरी',76),
+ sh(11,12,1.4,1.0,560,1000,560,1000,(lt,t)=>{seaDusk(t);x.fillStyle='#3a2a2a';x.fillRect(-300,1540,W+600,600);deula(560,1560,.85,t)},'जगन्नाथ मंदिर',80),
+ sh(12,13,1.1,1.0,540,980,540,960,(lt,t)=>{kitchen(t,{rows:1});putLive(LV.cw,lt,t,860,1500,460,1)},'विशाल रसोई',80),
+ sh(13,14,1.0,1.3,540,960,540,900,(lt,t)=>{kitchen(t,{rows:1});putLive(LV.cw,lt,t,860,1500,460,1)},'रोषघर',100,(lt,t)=>{lab('रोषघर — Puri',540,470,54,lt/.2,CAPC[0])}),
+ sh(14,16,1.0,1.1,380,900,380,880,(lt,t)=>{kitchen(t);glowAt(380,800,560,'rgba(255,220,150,.45)');halo(380,700,200,t);putLive(LV.l,lt,t,360,1500,650,1);potStack(860,1380,.55,t,{fire:1,steam:.8,done:.6})},'कहते हैं… देखरेख',68),
+ sh(16,17,1.3,1.15,380,860,380,840,(lt,t)=>{kitchen(t);glowAt(380,800,560,'rgba(255,220,150,.45)');halo(380,700,200,t);putLive(LV.l,lt,t,360,1500,650,1)},'ख़ुद माँ लक्ष्मी',78),
+ sh(17,18,1.0,1.18,640,980,640,900,(lt,t)=>{kitchen(t);const st=potStack(780,1420,.7,t,{fire:1,steam:.5,done:.5});x.save();x.setLineDash([16,12]);x.strokeStyle=CAPC[1];x.lineWidth=5;x.beginPath();x.moveTo(990,1380);x.lineTo(990,st.top[1]+40);x.stroke();x.restore();putLive(LV.cq,lt,t,300,1500,660,1)},'आग से सबसे दूर?',74,(lt,t)=>{lab('सबसे दूर',780,560,46,(lt-.3)/.2,CAPC[1])}),
+ sh(18,19,1.0,1.25,540,900,540,880,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:.6})},'पहले कैसे पकता है?',68,(lt,t)=>{popT(lt,.1,'?',540,760,300,CAPC[0])}),
+ sh(19,20,1.25,1.0,540,900,540,960,(lt,t)=>{kitchen(t);glowAt(540,900,600,'rgba(255,200,120,.3)');altar(540,1340,1.0,t)},'क्योंकि जवाब…',80),
+ sh(20,21,1.0,1.1,540,900,540,900,(lt,t)=>{kitchen(t);altar(540,1340,.8,t)},null,0,(lt,t)=>{factCard('★','आस्था',540,560,lt/.2,64)}),
+ sh(21,22,1.0,1.1,540,900,540,900,(lt,t)=>{kitchen(t);x.fillStyle='rgba(20,16,30,.3)';x.fillRect(0,0,W,H);potStack(540,1440,.78,t,{fire:1,steam:1})},null,0,(lt,t)=>{factCard('♨','भाप',540,560,lt/.2,64)}),
+ sh(22,23,1.0,1.2,540,960,540,900,(lt,t)=>{kitchen(t);altar(540,1250,.62,t);putLive(LV.bn,lt,t,220,1500,560,1);putLive(LV.mn,lt,t,860,1500,560,1)},'आपका जवाब? कमेंट करें 👇',62),
+ sh(23,25,1.1,1.0,540,900,540,960,(lt,t)=>{kitchen(t);altar(540,1250,.62,t);putLive(LV.bn,lt,t,220,1500,560,1);putLive(LV.mn,lt,t,860,1500,560,1)},'सब्सक्राइब करें 🔔',70),
+ sh(25,26,1.0,1.2,540,980,540,940,(lt,t)=>{kitchen(t,{rows:1});putLive(LV.cw,lt,t,250,1500,600,1);putLive(LV.c,lt,t,830,1500,600,1)},'सैकड़ों रसोइये',76,(lt,t)=>{countTo(100,'+ रसोइये',540,560,70,lt/.6,CAPC[0])}),
+ sh(26,27,1.5,1.2,540,1250,540,1280,(lt,t)=>{kitchen(t);glowAt(540,1300,500,'rgba(255,140,50,.5)');fire(540,1520,2.2,t)},null,0,(lt,t)=>{factCard('1','लकड़ी के चूल्हे',540,600,lt/.25,48)}),
+ sh(27,28,1.0,1.3,540,1100,540,1300,(lt,t)=>{kitchen(t,{rows:1});potStack(540,1480,.85,t,{fire:1,steam:.4})},null,0,(lt,t)=>{factCard('2','सिर्फ़ मिट्टी',540,600,lt/.25,48)}),
+ sh(28,29,1.2,1.0,540,1000,540,960,(lt,t)=>{kitchen(t);leafPlate(540,1150,3.4);glowAt(540,1050,400,'rgba(255,220,150,.35)')},'महाप्रसाद',90),
+ sh(29,30,1.0,1.2,540,900,540,900,(lt,t)=>{kitchen(t);glowAt(540,900,600,'rgba(255,200,120,.3)');altar(540,1300,.9,t);putLive(LV.bn,lt,t,200,1500,480,1);putLive(LV.mn,lt,t,900,1500,470,1)},'भक्तों की मान्यता',72),
+ sh(30,31,1.0,1.4,540,900,540,560,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:.6,done:ss(lt/.8)})},'ऊपर का बर्तन पहले',70),
+ sh(31,32,1.3,1.0,540,900,540,940,(lt,t)=>{kitchen(t);glowAt(540,900,700,'rgba(255,220,150,.4)');altar(540,1300,.9,t)},null,0,(lt,t)=>{factCard('✦','प्रभु की कृपा',540,560,lt/.25,56)}),
+ sh(32,33,1.0,1.0,540,960,540,960,(lt,t)=>{kitchen(t);x.fillStyle='rgba(10,30,50,.45)';x.fillRect(0,0,W,H);potStack(640,1440,.72,t,{fire:1,steam:.6});putLive(LV.c,lt,t,200,1500,560,1)},'अब विज्ञान 🔬',84,(lt,t)=>{lab('SCIENCE',540,470,50,lt/.2,'#9AD8FF')}),
+ sh(33,34,1.0,1.1,640,980,640,940,(lt,t)=>{kitchen(t);const st=potStack(640,1440,.72,t,{fire:1,steam:.6});const yb=1440-200*.9,yt=st.top[1]+60;arrowUp(560,yb,yt,lt/1.0,'rgba(255,110,70,.9)');arrowUp(720,yb,yt,(lt-.2)/1.0,'rgba(240,250,255,.95)')},'भाप + गर्म हवा',74,(lt,t)=>{lab('गर्म हवा',880,1100,40,lt/.2,'#FF9A7A');lab('भाप',880,1000,40,(lt-.2)/.2,'#FFFFFF')}),
+ sh(34,35,1.0,1.4,640,980,640,600,(lt,t)=>{kitchen(t);const st=potStack(640,1440,.72,t,{fire:1,steam:.8});const yb=1440-200*.9,yt=st.top[1]+60;arrowUp(600,yb,yt,lt/.6,'rgba(240,250,255,.95)');arrowUp(680,yb,yt,lt/.6,'rgba(255,110,70,.9)')},'ऊपर उठकर…',80),
+ sh(35,36,1.3,1.1,640,560,640,560,(lt,t)=>{kitchen(t);potStack(640,1440,.72,t,{fire:1,steam:1,done:ss(lt/1.2)})},'ऊपर के बर्तन में जमा',68,(lt,t)=>{factCard('↑','ऊपर जमा होती है',560,700,(lt-.4)/.3,44)}),
+ sh(36,37,1.0,1.15,540,960,540,940,(lt,t)=>{kitchen(t);potStack(540,1440,.7,t,{fire:1,steam:.6})},null,0,(lt,t)=>{factCard('1','मिट्टी',540,600,lt/.2,56)}),
+ sh(37,38,1.0,1.1,540,960,540,940,(lt,t)=>{kitchen(t);potStack(540,1440,.7,t,{fire:1,steam:1.2})},'भाप • हुनर',96,(lt,t)=>{factCard('1','मिट्टी',540,560,1,44);factCard('2','भाप',540,660,lt/.2,56);factCard('3','सदियों का हुनर',540,760,(lt-.5)/.2,56)}),
+ sh(38,40,1.0,1.3,540,960,540,900,(lt,t)=>{kitchen(t);glowAt(540,800,700,'rgba(255,220,150,.4)');altar(540,1300,.9,t);putLive(LV.bn,lt,t,200,1500,460,1);putLive(LV.c2,lt,t,900,1500,460,1)},'प्रभु का आशीर्वाद 🙏',72),
+ sh(40,41,1.0,1.3,540,960,540,880,(lt,t)=>{kitchen(t);potStack(540,1440,.78,t,{fire:1,steam:1,done:1})},'उल्टा पकने वाली रसोई',68),
+ sh(41,42,1.1,1.0,540,960,540,960,(lt,t)=>{kitchen(t);potStack(860,1420,.6,t,{fire:1,steam:1,done:1});putLive(LV.bq,lt,t,340,1500,690,1)},'ये बात पता थी?',84,(lt,t)=>{popT(lt,.1,'?',650,740,260,CAPC[0])}),
+ {at:R(42),f:OUT,tr:'dip',d:.4}
+];
 function OUT(lt,t){outroHuman(lt,t,l=>{kitchen(t);glowAt(540,900,700,'rgba(255,210,140,.35)');for(const px of[330,750])potStack(px,1180,.26,t,{fire:1,steam:1,done:1});altar(540,1240,.8,t);
-    putLive(LV.b,9,t,200,1500,450,1);plateL(LV.b,200,1500,450);putLive(LV.mn,9,t,890,1500,440,1)},{cmt:'जय जगन्नाथ',c:.5,s:2.0,loop:S1,end:TOTAL+.9-R(42)})}
-const SCN=[{at:0,f:S1},{at:R(4),f:S2,tr:'push',d:.5},{at:R(8),f:S3,tr:'leak',d:.5},{at:R(10),f:S4,tr:'whip',d:.4},{at:R(14),f:S5,tr:'iris2',d:.6},{at:R(17),f:S6,tr:'match',d:.5},{at:R(19),f:S7,tr:'dip',d:.5},
-  {at:R(22),f:S8,tr:'fade',d:.5},{at:R(25),f:S9,tr:'whip',d:.4},{at:R(29),f:S10,tr:'leak',d:.5},{at:R(32),f:S11,tr:'push',d:.5},{at:R(36),f:S12,tr:'match',d:.5},{at:R(40),f:S13,tr:'iris2',d:.6},{at:R(42),f:OUT,tr:'dip',d:.6}];
-function events(){ev(0,'fire',.45);ev(.1,'hit',.55);ev(R(1),'tick',.4);ev(R(2),'riser',.45);ev(R(3),'boom',.6);ev(R(3)+.05,'fizz',.4);ev(R(4)-.3,'whoosh',.4);ev(R(5),'fire',.45);ev(R(6),'hit',.5);ev(R(7),'hit',.55);
-  ev(R(8)-.3,'whoosh',.35);ev(R(9),'bell',.45);ev(R(10)-.2,'whoosh',.4);ev(R(10)+.6,'tick',.4);ev(R(11),'shankh',.45);ev(R(12),'whoosh',.35);ev(R(13),'hit',.55);ev(R(14)-.3,'whoosh',.35);ev(R(15),'swell',.45);ev(R(16),'sparkle',.5);
-  ev(R(17)-.3,'whoosh',.35);ev(R(18),'riser',.5);ev(R(19),'hit',.55);ev(R(20),'stamp',.45);ev(R(20)+.35,'bubble',.4);ev(R(22)-.3,'whoosh',.35);ev(R(23),'tick',.35);ev(R(25)-.2,'whoosh',.4);ev(R(26),'fire',.45);ev(R(26)+.3,'pop',.4);ev(R(27),'pop',.4);
-  ev(R(29)-.3,'whoosh',.35);ev(R(30),'bell',.4);ev(R(31),'sparkle',.5);ev(R(32)-.3,'whoosh',.35);ev(R(33),'bubble',.45);ev(R(34),'riser',.4);ev(R(35),'hit',.55);ev(R(36)-.3,'whoosh',.35);ev(R(36),'pop',.4);ev(R(37),'pop',.4);ev(R(37)+.5,'pop',.4);
-  ev(R(38),'swell',.45);ev(R(39),'boom',.5);ev(R(40)-.3,'whoosh',.35);ev(R(41),'tick',.4);outroHumanEv(R(42),{c:.5})}
+    putLive(LV.b,9,t,200,1500,450,1);plateL(LV.b,200,1500,450);putLive(LV.mn,9,t,890,1500,440,1)},{cmt:'जय जगन्नाथ',c:.5,s:2.0,loop:S1v,end:TOTAL+.9-R(42)})}
+function S1v(lt,t){kitchen(t);potStack(540,1420,.72,t,{fire:1,steam:.5,done:1})}
+function events(){for(let i=1;i<42;i++)ev(R(i),'tick',.32);ev(0,'fire',.45);ev(.1,'hit',.55);ev(R(3),'boom',.6);ev(R(3)+.05,'fizz',.4);ev(R(5),'fire',.5);ev(R(7),'hit',.55);ev(R(11),'shankh',.45);ev(R(16),'sparkle',.5);ev(R(18),'riser',.5);ev(R(19),'hit',.55);ev(R(20),'stamp',.45);ev(R(21),'bubble',.4);ev(R(26),'fire',.45);ev(R(27),'pop',.4);ev(R(31),'sparkle',.5);ev(R(33),'bubble',.45);ev(R(34),'riser',.4);ev(R(36),'pop',.4);ev(R(37),'pop',.4);ev(R(37)+.5,'pop',.4);ev(R(39),'boom',.5);ev(R(41),'stamp',.4);outroHumanEv(R(42),{c:.5})}
