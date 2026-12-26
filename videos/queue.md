@@ -37,8 +37,8 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 10_barren (YT qfYBq-6HQ6o ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2c637a19ced2050a7eb649 24 Dec) | 2026-12-28T07:13:00Z | videos/2026-12-14_10_barren_YT.mp4 | videos/2026-12-14_10_barren_IG.mp4 |
 | 09_sahasralinga (YT WULwfrUUsqg ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2d0d0719ced2050ab33267 24 Dec) | 2026-12-28T14:15:00Z | videos/2026-12-14_09_sahasralinga_YT.mp4 | videos/2026-12-14_09_sahasralinga_IG.mp4 |
 | 12_bargad (YT nrqEZp1yknA ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2db6332b0a8710749b4122 25 Dec) | 2026-12-29T07:17:00Z | videos/2026-12-14_12_bargad_YT.mp4 | videos/2026-12-14_12_bargad_IG.mp4 |
-| 14_kanyakumari (YT v3RppnLbJhQ ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
-| 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
+| 14_kanyakumari (YT v3RppnLbJhQ ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2f36cc9150bd720a84388a 26 Dec) | 2026-12-29T14:19:00Z | videos/2026-12-14_14_kanyakumari_YT.mp4 | videos/2026-12-14_14_kanyakumari_IG.mp4 |
+| 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2f36cd1190b2fe84dbe058 26 Dec) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
 | 18_soons ✅ (YT wclszYrrEdo 22 Dec via Windsor, synthetic set; IG pending — Buffer full) | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
 | 19_zawar ✅ (YT Z0tic57f0Ls 22 Dec, synthetic set; IG pending — Buffer full) | 2026-12-31T14:17:00Z | videos/2026-12-14_19_zawar_YT.mp4 | videos/2026-12-14_19_zawar_IG.mp4 |
 | 08_sohra ✅ (YT zhQGb0EXNk4 22 Dec, synthetic set; IG pending — Buffer full) | 2027-01-01T07:19:00Z | videos/2026-12-14_08_sohra_YT.mp4 | videos/2026-12-14_08_sohra_IG.mp4 |
@@ -62,7 +62,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
 | 30_orangutan (YT oIGr0bAtqMs ✔ 24 Dec, synthetic set, publishAt 2027-01-06T07:11Z; IG pending) | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
 | 31_saanp_seedhi (YT GdZjarWeGXc ✔ 25 Dec via Windsor, synthetic set, publishAt 2027-01-06T15:27Z; IG pending) | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
-| 32_dhanu | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
+| 32_dhanu (YT tZdHExaBo0g ✔ 26 Dec via Windsor, synthetic set, publishAt 2027-01-07T07:13Z; IG pending) | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
 | 33_tiger | videos/2026-12-15_33_tiger_YT.mp4 | videos/2026-12-15_33_tiger_IG.mp4 |
 | 34_kuldhara | videos/2026-12-15_34_kuldhara_YT.mp4 | videos/2026-12-15_34_kuldhara_IG.mp4 |
 | 35_amber | videos/2026-12-15_35_amber_YT.mp4 | videos/2026-12-15_35_amber_IG.mp4 |
@@ -111,3 +111,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 24 Dec ~18:00 IST (continue run 2): Zapier worked → YT 27_bodhi-tree, 28_bhakra-train, 29_mangalajodi, 30_orangutan (+synthetic); 31_saanp_seedhi → Zapier throttled (next slot 2027-01-06T15:27Z). IG 09_sahasralinga scheduled in Buffer (10/10 full). 20 Dec batch: no stage progress this run. Next YT: 31_saanp_seedhi, 32_dhanu 01-07T07:1xZ, 33_tiger 01-07T15:2xZ… Next IG: 12_bargad, 14_kanyakumari…
 
 25 Dec ~05:50 IST (continue run): Zapier 429 → 31_saanp_seedhi via Windsor GdZjarWeGXc (+synthetic). IG 12_bargad scheduled in Buffer (10/10 full again). Next YT: 32_dhanu 2027-01-07T07:1xZ, 33_tiger 01-07T15:2xZ… Next IG: 14_kanyakumari, 15_kuttanad…
+
+26 Dec ~09:10 IST (daily run): approvals.md empty. Zapier 429 → 32_dhanu via Windsor tZdHExaBo0g (+synthetic via Zapier API). IG 14_kanyakumari + 15_kuttanad scheduled in Buffer (10/10 full). Windsor YouTube analytics quota exhausted (resets midnight PT) → performance.md not refreshed. 02_kalahasti + 03_jagannath-rasoi still awaiting approval → no new video. Next YT: 33_tiger 2027-01-07T15:27Z, 34_kuldhara 01-08T07:1xZ… Next IG: 18_soons, 19_zawar…
