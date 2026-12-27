@@ -72,7 +72,7 @@ function vault(t,o={}){x.drawImage(vaultStatic(),0,0);cobraRel(452,1088,.74,1);c
   motes(t,26);
   const g=x.createLinearGradient(0,0,0,500);g.addColorStop(0,'rgba(0,0,0,.55)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,W,500)}
 function cam(s,cx,cy,draw){x.save();x.translate(540,960);x.scale(s,s);x.translate(-cx,-cy);draw();x.restore()}
-function yearTo(v0,v,cx,cy,size,p,suf=''){if(p<=0)return;const n=Math.round(lerp(v0,v,ss(p)));x.save();x.globalAlpha=ss(p*3);x.font=F(800,size);x.textAlign='center';x.textBaseline='middle';x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=24;x.fillStyle=CAPC[0];x.fillText(String(n)+suf,cx,cy);x.restore()}
+function yearTo(v0,v,cx,cy,size,p,suf=''){if(p<=0)return;const n=v;x.save();x.globalAlpha=ss(p*3);x.font=F(800,size);x.textAlign='center';x.textBaseline='middle';x.shadowColor='rgba(0,0,0,.85)';x.shadowBlur=24;x.fillStyle=CAPC[0];x.fillText(String(n)+suf,cx,cy);x.restore()}
 // ---------- other art ----------
 function palm(cx,by,s,t,ph=0){x.save();x.translate(cx,by);x.scale(s,s);x.strokeStyle='#4a3a28';x.lineWidth=18;x.lineCap='round';x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(26,-190,-6,-380);x.stroke();x.strokeStyle='rgba(255,255,255,.12)';x.lineWidth=5;x.beginPath();x.moveTo(-5,0);x.quadraticCurveTo(21,-190,-11,-380);x.stroke();
   x.translate(-6,-380);for(const sd of [-1,1])for(let j=0;j<5;j++){const th=.1+j*.34,L=190-j*8,sw=Math.sin(t*1.4+ph+j+sd)*6;const tx=sd*L*Math.cos(th)*1.05,ty=-L*Math.sin(th)*.55+60+sw;const cxp=sd*L*.55*Math.cos(th),cyp=-L*.9*Math.sin(th)-12;

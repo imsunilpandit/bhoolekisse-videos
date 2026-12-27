@@ -16,7 +16,7 @@ try:
   for i,(s,e) in enumerate(zip(st,le)):
     m=re.match(r'\[([a-z ]+)\]',L[i]);tl.append([ph[s][1],ph[e][2],m.group(1) if m else 'calm'])
 except Exception as ex: print('EXTL fail',ex)
-sc=('window.EXTL='+json.dumps(tl)+';\n')+('window.IGV=1;\n' if P=='ig' else '')+'\n'.join(open(E+f).read() for f in libs)+'\n'+open('../scenes.js').read()
+sc=('window.EXTL='+json.dumps(tl)+';\n')+('window.IGV=1;\n' if P=='ig' else '')+('window.LOOPV=1;\n' if os.path.exists('../LOOP') else '')+'\n'.join(open(E+f).read() for f in libs)+'\n'+open('../scenes.js').read()
 open('scene.html','w').write(tpl.replace('/*HELPERS*/',open(E+'helpers.js').read()).replace('/*CUES*/',json.dumps(json.load(open('cues.json')),ensure_ascii=False)).replace('/*SCENES*/',sc))
 PY
 cp -f $E/dio3d.js .; cp -f $E/render2.py render.py; ln -sfn /home/claude/three3/package three; mkdir -p img fonts; cp -n /home/claude/kb/img/logo.png img/ 2>/dev/null; [ -e fonts/baloo-2 ] || ln -s /home/claude/kb/fonts/baloo-2 fonts/baloo-2

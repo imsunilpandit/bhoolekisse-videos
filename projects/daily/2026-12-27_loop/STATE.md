@@ -4,14 +4,14 @@ Prep: projects/daily/2026-12-27_loop/prep_loop.sh <slug> (no igsplit: no CTA lin
 Loop: last voice line open -> line 1 completes it; last frame dissolves into frame 0 (outroHuman loop:S1); no voiced subscribe/follow.
 | slug | stage |
 |---|---|
-| 01_padmanabha | voice+prep done |
-| 02_manikaran | voice+prep done |
-| 03_gue_mummy | voice+prep done |
-| 04_rameswaram | voice+prep done |
-| 05_tehri_dam | voice+prep done |
-| 06_gidh | voice+prep done |
-| 07_dwarka_jhanda | voice+prep done |
-| 08_ranakpur | voice+prep done |
-| 09_nilgiri_rack | voice+prep done |
-| 10_saanp_katna | voice+prep done |
+| 01_padmanabha | YT needs re-render (year counter fix); IG rendered |
+| 02_manikaran | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 03_gue_mummy | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 04_rameswaram | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 05_tehri_dam | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 06_gidh | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 07_dwarka_jhanda | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 08_ranakpur | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 09_nilgiri_rack | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
+| 10_saanp_katna | YT rendered + fresh review PASS (minor only) -> awaiting_approval; IG render pending |
 Notes: meta.json yt_desc/metadata.md contain agent working notes in Sources lines — strip before upload. Nothing uploaded. Needs 'yes <slug>' per video.
