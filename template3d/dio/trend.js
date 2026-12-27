@@ -71,10 +71,21 @@ function putLive(L,lt,t,cx,feet,h,a=1){L.draw(lt,t);const [c2,f2,h2]=bigT(cx,fee
 var EXTL=window.EXTL||[];var CUREX='calm';
 const EXMAP={dramatic:'surprise',tense:'worried',suspenseful:'curious',whispering:'secret',excited:'smile',curious:'curious',mysterious:'secret',calm:'calm'};
 const EXP={calm:{},smile:{smile:1,low:.25,brow:.2},surprise:{eye:1.35,brow:1,open:.55},worried:{inner:1,frown:1,brow:.3},curious:{brow:.6,look:.6,eye:1.1},secret:{eye:.8,brow:-.4,look:-.6}};
+// 27 Dec (user: characters stiff, no expression, all videos alike) -> LIVELY mode (file ../LIVELY): richer faces + per-line gestures
+Object.assign(EXP,{awe:{eye:1.25,brow:.8,open:.2,smile:.45},sad:{inner:1.2,frown:1,brow:.2,low:.3},stern:{brow:-.5,low:.45,frown:.7},think:{brow:.5,look:.8,low:.15,eye:.95},laugh:{smile:1.5,low:.4,open:.4,brow:.4},surprise:{eye:1.45,brow:1.2,open:.7}});
+['awe','sad','stern','think','laugh'].forEach(k=>EXMAP[k]=k);
+var CURSEG=-1;
+const GPOSE={explain:{rsh:.55,rel:-.9,lsh:.12,lel:.1,head:.04},shrug:{lsh:.75,lel:-.6,rsh:.75,rel:-.6,head:-.05},present:{lsh:.95,lel:-.25,rsh:.95,rel:-.25},pointUp:{rsh:2.2,rel:.15,lsh:.12,lel:.1,head:.03},chest:{rsh:.5,rel:-1.9,lsh:.12,lel:.1},openL:{lsh:.6,lel:-.8,rsh:.12,rel:.1,head:-.04},hips:{lsh:.55,lel:-1.3,rsh:.55,rel:-1.3},point:{rsh:.6,rel:1.05,lsh:.1,lel:.08},raise2:{lsh:1.9,lel:.2,rsh:1.9,rel:.2},namaste:{lsh:.32,lel:-2.55,rsh:.32,rel:-2.55}};
+const GBY={surprise:['raise2','present','shrug'],worried:['chest','shrug','openL'],curious:['openL','pointUp','explain'],smile:['present','explain','openL'],awe:['namaste','chest'],calm:['explain','openL','hips','present'],stern:['point','hips','explain'],think:['point','explain','hips'],sad:['chest','shrug'],laugh:['present','raise2'],secret:['chest','explain'],suspenseful:['openL','hips']};
+function segAt(t){for(let i=0;i<EXTL.length;i++){const [a,b]=EXTL[i];if(t>=a-.15&&t<b+.25)return i}return -1}
+function gestOf(i,seed){if(i<0)return GPOSE.explain;const tag=EXMAP[EXTL[i][2]]||'calm',L=GBY[tag]||GBY.calm;return GPOSE[L[(i+seed)%L.length]]}
+window.GESTAT=function(t,seed){const i=segAt(t);if(i<0)return GPOSE.explain;const cur=gestOf(i,seed),prv=gestOf(i-1,seed),k=ss((t-EXTL[i][0]+.1)/.45);const o={};for(const n in cur)o[n]=(prv[n]??.1)+((cur[n])-(prv[n]??.1))*k;return o};
 window.EXOF=function(sp){return EXP[CUREX]||null};
 function exAt(t){for(const [a,b,tag] of EXTL)if(t>=a-.15&&t<b+.25)return EXMAP[tag]||'calm';return 'calm'}
 const _GC=window.GCAM;window.GCAM=function(t){CUREX=exAt(t);
   // slow push toward faces on whisper/mystery lines (face zoom)
   let z=0;for(const [a,b,tag] of EXTL){if(tag==='whispering'||tag==='mysterious'){const u=(t-a)/(b-a+.4);if(u>0&&u<1.2)z=Math.max(z,ss(Math.min(u,1))*(u>1?Math.max(0,1-(u-1)*5):1))}}
+  if(window.LIVELY){let z2=0;for(const [a,b,tag] of EXTL){if(['surprise','awe','sad','stern','think'].includes(tag)){const u=(t-a)/(b-a+.3);if(u>0&&u<1)z2=Math.max(z2,Math.sin(Math.PI*u)**.7)}}
+    if(z2>0){const s2=1+.12*z2;x.translate(540,560);x.scale(s2,s2);x.translate(-540,-560)}}
   if(z>0){const s=1+.14*z;x.translate(540,640);x.scale(s,s);x.translate(-540,-640)}
   _GC(t)};

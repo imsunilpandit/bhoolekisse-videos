@@ -179,7 +179,8 @@ const POSE={
  bless:{rsh:.5,rel:-1.9,lsh:.12,lel:.1},
  thali:{rsh:.45,rel:-1.45,lsh:.1,lel:.05},
 };
-function idle(base,t,seed=0,amt=1){const s=Math.sin,b=(s(t*1.7+seed)+1)/2;const bl=((t*.33+seed*.17)%1)>.965?1:0;
+function idle(base,t,seed=0,amt=1){if(window.LIVELY&&window.GESTAT&&!(Math.abs((base.rsh||0)-.45)<.02&&Math.abs((base.rel||0)+1.45)<.02)){const gp=window.GESTAT(t,seed);base=Object.assign({},base,gp,{head:(base.head||0)+(gp.head||0)});amt=Math.max(amt,.9)}
+ const s=Math.sin,b=(s(t*1.7+seed)+1)/2;const bl=((t*.33+seed*.17)%1)>.965?1:0;
   return Object.assign({},base,{breath:b*amt,blink:bl,head:(base.head||0)+s(t*.6+seed)*.025*amt,lsh:(base.lsh??.1)+s(t*.9+seed)*.02*amt,rsh:(base.rsh??.1)+s(t*.8+seed+1)*.02*amt,lean:(base.lean||0)+s(t*.5+seed)*.008*amt})}
 // ---- extra headwear / props ----
 function featherCrown(gold='#d4a017'){const base=mukut(gold,'#1a6a8a');return (g,u,sp,rx,ry)=>{base(g,u,sp,rx,ry);const y0=-ry*.62-u*.5;g.save();g.translate(rx*.35,y0);g.rotate(.35);

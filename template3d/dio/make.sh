@@ -14,9 +14,19 @@ try:
   L=[l for l in open('/home/claude/v/scripts/'+slug+'.tts.txt').read().split('\n') if l.strip()]
   c=json.load(open('cues.json'));ph=c['phrases'];le=c['line_end_idx'];st=[0]+[i+1 for i in le[:-1]]
   for i,(s,e) in enumerate(zip(st,le)):
-    m=re.match(r'\[([a-z ]+)\]',L[i]);tl.append([ph[s][1],ph[e][2],m.group(1) if m else 'calm'])
+    m=re.match(r'\[([a-z ]+)\]',L[i]);tag=m.group(1) if m else 'calm'
+    if os.path.exists('../LIVELY') and tag in ('calm','excited','curious'):
+      tx=re.sub(r'\[[a-z ]+\]','',L[i]);n=len(L)
+      if '?' in tx: tag='think'
+      elif re.search(r'[0-9०-९]|हज़ार|लाख|करोड़|सिर्फ़|सबसे',tx) and '!' in tx: tag='surprise'
+      elif re.search(r'फिर भी|लेकिन|मगर|जबकि',tx): tag='stern'
+      elif re.search(r'मौत|मरे|मर |ख़तरा|भूकंप|ज़हर|फ़ेल|ग़ायब|घट',tx): tag='sad'
+      elif re.search(r'कहते हैं|सपना|सपने|मान्यता|देव|भगवान',tx): tag='awe'
+      elif i>=n-3: tag='smile'
+      else: tag=['calm','curious','smile','calm','think'][i%5]
+    tl.append([ph[s][1],ph[e][2],tag])
 except Exception as ex: print('EXTL fail',ex)
-sc=('window.EXTL='+json.dumps(tl)+';\n')+('window.IGV=1;\n' if P=='ig' else '')+('window.LOOPV=1;\n' if os.path.exists('../LOOP') else '')+'\n'.join(open(E+f).read() for f in libs)+'\n'+open('../scenes.js').read()
+sc=('window.EXTL='+json.dumps(tl)+';\n')+('window.IGV=1;\n' if P=='ig' else '')+('window.LOOPV=1;\n' if os.path.exists('../LOOP') else '')+('window.LIVELY=1;\n' if os.path.exists('../LIVELY') else '')+'\n'.join(open(E+f).read() for f in libs)+'\n'+open('../scenes.js').read()
 open('scene.html','w').write(tpl.replace('/*HELPERS*/',open(E+'helpers.js').read()).replace('/*CUES*/',json.dumps(json.load(open('cues.json')),ensure_ascii=False)).replace('/*SCENES*/',sc))
 PY
 cp -f $E/dio3d.js .; cp -f $E/render2.py render.py; ln -sfn /home/claude/three3/package three; mkdir -p img fonts; cp -n /home/claude/kb/img/logo.png img/ 2>/dev/null; [ -e fonts/baloo-2 ] || ln -s /home/claude/kb/fonts/baloo-2 fonts/baloo-2

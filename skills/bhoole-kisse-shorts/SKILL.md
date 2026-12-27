@@ -298,3 +298,12 @@ ffmpeg -i "$OUT" -af silencedetect=noise=-45dB:d=1.2 -f null - 2>&1 | grep -c si
 ## Render tips
 - Playwright python + /usr/bin/google-chrome: page.evaluate(render(t)) then canvas.toDataURL('image/jpeg',0.92) piped to ffmpeg image2pipe mjpeg, libx264 veryfast crf 19 yuv420p, 30 fps. Check the DUR variable really matches (a past render came out the wrong length).
 - Blender photoreal is possible on the user's PC (MCP for Blender, Poly Haven CC0) but it has no GPU (~10 s/frame); use it only for a 3-5 s wow shot rendered in advance. Never call read_factory_settings: it unloads the MCP addon.
+
+## Style quality rules (added 27 Dec 2026, from the user's feedback)
+Problem: batch of 10 loop videos had stiff characters, no facial expression change, and looked alike (dark bg, same captions/charts). Defect-only QA missed it. Rules from now on:
+1. LIVELY mode is the default for every new video: `touch /home/claude/v/<slug>/LIVELY` before render. make.sh then injects `window.LIVELY` and auto-tags each narration line with an expression (think / surprise / stern / sad / awe / smile / calm from line text) and the engine picks a different gesture per line (explain, shrug, present, pointUp, chest, openL, hips, point, raise2, namaste only for awe/devotional) with smooth blending, plus a gentle face push-in on surprise/awe/sad/stern/think lines. Do not hand-pin POSE.namaste for a whole scene.
+2. Batch variety: when making more than one video, give each its own look — different ROOT/SEED/MODE (audio.env), different background palette and time of day, different chart/diagram type for the key number (bar, counter, map, timeline, diorama), different camera moves. No two videos of a batch may share the same hook layout. Write the plan in STATE.md before building.
+3. Reviewers must also return the STYLE grade (automation/agents/reviewer.md). A STYLE score below 3 = FAIL and goes back to motion.
+4. Faces must be readable: for talking characters use the big-figure scale (bigT) or a face push-in; never leave an expression-bearing line with a full-body figure under ~600 px tall.
+5. Approval message must carry a 'Kamzori' line (see automation/agents/approval.md). The orchestrator personally views ALL contact sheets before sending, and says plainly what it did not check.
+6. If the user asks to fix style, change the engine/LIVELY rules here rather than patching only one video.
