@@ -397,3 +397,4 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 28 Dec: 05_tehri_dam uploaded to YouTube (private, scheduled), loop style old-flat
 28 Dec: 06_gidh uploaded to YouTube (private, scheduled), loop style old-flat
 28 Dec evening: 02_manikaran LEMO_SHORT YT -nGqI_bzxxA (2027-01-08T15:23Z) + IG; 03_gue_mummy LEMO_SHORT IG scheduled; old-style 02-06 unscheduled. Rest: see videos/queue.md LEMO_SHORT table.
+28 Dec: kailash_LEMO (low-poly 3D, dawn blue/saffron, triangle-shatter cuts, flute), tirupati_LEMO (80s cel anime, purple/marigold, light-band wipe, veena), kamrunag_LEMO (paper lantern, teal/gold, paper-curtain wipe, santoor) - made from 20 Dec voices, approved, slots 13-14 Jan 2027.

@@ -127,7 +127,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 28 Dec (evening): LEMO_SHORT audio remixed after user feedback (music/SFX too loud). Same file names, replaced in place; voice now ~19 dB above music+SFX (was about equal). Still AWAITING USER APPROVAL.
 
 ## LEMO_SHORT — APPROVED 28 Dec 16:44Z ('Approved'). UPLOAD THESE FIRST, before 35_amber and the 19 Dec batch
-Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. Titles/desc/tags/ig = projects/daily/2026-12-27_loop/<slug>/meta.json. Slots are RESERVED (use exactly these; 35_amber onward start 2027-01-13T15:27Z). Before uploading a slug, check this table AND the channel uploads list so nothing is uploaded twice. Never upload old-style 02-10 or long *_LEMO.mp4.
+Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. Titles/desc/tags/ig = projects/daily/2026-12-27_loop/<slug>/meta.json. Slots are RESERVED (use exactly these; 35_amber onward start 2027-01-15T07:13Z). Before uploading a slug, check this table AND the channel uploads list so nothing is uploaded twice. Never upload old-style 02-10 or long *_LEMO.mp4.
 Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CCcHE_rdVTA uSu2sIqkjEs YHH32Y1iOWM JA25ON5cqXs WM4oYo0nmyg — ignore them.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
@@ -143,10 +143,11 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
 
-## THREE NEW LEMO FILMS - AWAITING USER APPROVAL (made 28 Dec from the unused 20 Dec voices, 0 credits). Do NOT upload before a recorded 'yes <slug>_LEMO' in approvals.md
-| slug | files | look | length | metadata |
-|---|---|---|---|---|
-| kailash_LEMO | videos/2026-12-29_kailash_LEMO_{YT,IG}.mp4 | low-poly 3D mountain, dawn | 47.6 s | projects/daily/2026-12-20_batch/01_kailash/meta.json |
-| tirupati_LEMO | videos/2026-12-29_tirupati_LEMO_{YT,IG}.mp4 | 80s cel anime, marigold/purple | 45.2 s | projects/daily/2026-12-20_batch/04_tirupati-baal/meta.json |
-| kamrunag_LEMO | videos/2026-12-29_kamrunag_LEMO_{YT,IG}.mp4 | paper lantern, teal night + gold | 48.4 s | projects/daily/2026-12-20_batch/11_kamrunag/meta.json |
-Strip agent notes from the Sources lines before upload. Voice about 23 dB above music+SFX, -14 LUFS. Source: projects/daily/2026-12-28_lemo/three/ (serve that folder; paths in common/*.py and rend.sh point to /home/claude/n3).
+## THREE NEW LEMO FILMS - APPROVED 28 Dec 18:46Z ('Approved'). Upload AFTER the 10 LEMO_SHORT, BEFORE 35_amber
+Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupati, kamrunag). Metadata (already cleaned, use as is): projects/daily/2026-12-28_lemo/three/<name>/meta.json. Slots are RESERVED. Set synthetic/AI flags. Check this table and the channel uploads list first so nothing is uploaded twice.
+| slug | slot UTC (YT = IG) | YT id | IG Buffer id |
+|---|---|---|---|
+| kailash_LEMO | 2027-01-13T15:27Z | PENDING | PENDING |
+| tirupati_LEMO | 2027-01-14T07:11Z | PENDING | PENDING |
+| kamrunag_LEMO | 2027-01-14T15:23Z | PENDING | PENDING |
+Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.
