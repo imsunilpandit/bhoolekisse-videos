@@ -51,8 +51,8 @@ batch20b (21-40) not re-reviewed yet in this run.
 ## batch20b pending (YT + IG, slots after batch20 queue, from 1 Jan 2027 14:xx)
 | slug | YT file | IG file |
 |---|---|---|
-| 21_chidambaram (YT ulNqwhpfE60 ✔ 23 Dec via Windsor, synthetic set, publishAt 2027-01-01T14:13Z; IG pending) | videos/2026-12-15_21_chidambaram_YT.mp4 | videos/2026-12-15_21_chidambaram_IG.mp4 |
-| 22_dugong (YT FBGLtu6gCeQ ✔ 23 Dec, synthetic set, publishAt 2027-01-02T07:15Z; IG pending) | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
+| 21_chidambaram (YT ulNqwhpfE60 ✔ 23 Dec via Windsor, synthetic set, publishAt 2027-01-01T14:13Z; IG ✅ Buffer 6b31da1365381f754b82a859 28 Dec) | videos/2026-12-15_21_chidambaram_YT.mp4 | videos/2026-12-15_21_chidambaram_IG.mp4 |
+| 22_dugong (YT FBGLtu6gCeQ ✔ 23 Dec, synthetic set, publishAt 2027-01-02T07:15Z; IG ✅ Buffer 6b31da1365381f754b82a85b 28 Dec) | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
 | 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG pending) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
 | 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG pending) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG pending) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
@@ -64,7 +64,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 31_saanp_seedhi (YT GdZjarWeGXc ✔ 25 Dec via Windsor, synthetic set, publishAt 2027-01-06T15:27Z; IG pending) | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
 | 32_dhanu (YT tZdHExaBo0g ✔ 26 Dec via Windsor, synthetic set, publishAt 2027-01-07T07:13Z; IG pending) | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
 | 33_tiger (YT Qq4QkrZxf7Y ✔ 27 Dec via Windsor, synthetic set, publishAt 2027-01-07T15:27Z; IG pending) | videos/2026-12-15_33_tiger_YT.mp4 | videos/2026-12-15_33_tiger_IG.mp4 |
-| 34_kuldhara | videos/2026-12-15_34_kuldhara_YT.mp4 | videos/2026-12-15_34_kuldhara_IG.mp4 |
+| 34_kuldhara (YT Q5YUpuVCliw ✔ 28 Dec via Windsor, synthetic set, publishAt 2027-01-08T07:13Z; IG pending) | videos/2026-12-15_34_kuldhara_YT.mp4 | videos/2026-12-15_34_kuldhara_IG.mp4 |
 | 35_amber | videos/2026-12-15_35_amber_YT.mp4 | videos/2026-12-15_35_amber_IG.mp4 |
 | 36_bagan | videos/2026-12-15_36_bagan_YT.mp4 | videos/2026-12-15_36_bagan_IG.mp4 |
 | 37_yeti | videos/2026-12-15_37_yeti_YT.mp4 | videos/2026-12-15_37_yeti_IG.mp4 |
@@ -115,3 +115,5 @@ batch20b (21-40) not re-reviewed yet in this run.
 26 Dec ~09:10 IST (daily run): approvals.md empty. Zapier 429 → 32_dhanu via Windsor tZdHExaBo0g (+synthetic via Zapier API). IG 14_kanyakumari + 15_kuttanad scheduled in Buffer (10/10 full). Windsor YouTube analytics quota exhausted (resets midnight PT) → performance.md not refreshed. 02_kalahasti + 03_jagannath-rasoi still awaiting approval → no new video. Next YT: 33_tiger 2027-01-07T15:27Z, 34_kuldhara 01-08T07:1xZ… Next IG: 18_soons, 19_zawar…
 
 27 Dec ~09:15 IST (daily run): approvals.md empty. Zapier 429 → 33_tiger via Windsor Qq4QkrZxf7Y (+synthetic via Zapier API, publishAt 2027-01-07T15:27Z). IG 18_soons + 19_zawar scheduled in Buffer (10/10 full). Windsor YT analytics quota exhausted → performance.md not refreshed. 02_kalahasti + 03_jagannath-rasoi still awaiting approval → no new video. Next YT: 34_kuldhara 2027-01-08T07:1xZ, 35_amber 01-08T15:2xZ… Next IG: 21_chidambaram, 22_dugong…
+
+28 Dec ~09:10 IST (daily run): approvals.md empty. Zapier 429 → 34_kuldhara via Windsor Q5YUpuVCliw (+synthetic via Zapier API, publishAt 2027-01-08T07:13Z). IG 21_chidambaram + 22_dugong scheduled in Buffer (10/10 full). Windsor YT analytics quota exhausted → performance.md not refreshed. Videos still awaiting approval → no new video. Next YT: 35_amber 2027-01-08T15:27Z, 36_bagan 01-09T07:1xZ… Next IG: 23_hanuman-dhara, 24_bar-headed-goose…
