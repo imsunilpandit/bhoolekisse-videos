@@ -27,3 +27,6 @@
 08_ranakpur_LEMO_SHORT | 2026-12-28T16:44Z | yes (user 'Approved': schedule the 10 new videos on YouTube + Instagram, remove old-style 02-10)
 09_nilgiri_rack_LEMO_SHORT | 2026-12-28T16:44Z | yes (user 'Approved': schedule the 10 new videos on YouTube + Instagram, remove old-style 02-10)
 10_saanp_katna_LEMO_SHORT | 2026-12-28T16:44Z | yes (user 'Approved': schedule the 10 new videos on YouTube + Instagram, remove old-style 02-10)
+kailash_LEMO | 2026-12-28 | pending (sent to user for approval; do NOT upload)
+tirupati_LEMO | 2026-12-28 | pending (sent to user for approval; do NOT upload)
+kamrunag_LEMO | 2026-12-28 | pending (sent to user for approval; do NOT upload)

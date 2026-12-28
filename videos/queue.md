@@ -142,3 +142,11 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | 09_nilgiri_rack | 2027-01-12T15:27Z | PENDING | PENDING |
 | 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
+
+## THREE NEW LEMO FILMS - AWAITING USER APPROVAL (made 28 Dec from the unused 20 Dec voices, 0 credits). Do NOT upload before a recorded 'yes <slug>_LEMO' in approvals.md
+| slug | files | look | length | metadata |
+|---|---|---|---|---|
+| kailash_LEMO | videos/2026-12-29_kailash_LEMO_{YT,IG}.mp4 | low-poly 3D mountain, dawn | 47.6 s | projects/daily/2026-12-20_batch/01_kailash/meta.json |
+| tirupati_LEMO | videos/2026-12-29_tirupati_LEMO_{YT,IG}.mp4 | 80s cel anime, marigold/purple | 45.2 s | projects/daily/2026-12-20_batch/04_tirupati-baal/meta.json |
+| kamrunag_LEMO | videos/2026-12-29_kamrunag_LEMO_{YT,IG}.mp4 | paper lantern, teal night + gold | 48.4 s | projects/daily/2026-12-20_batch/11_kamrunag/meta.json |
+Strip agent notes from the Sources lines before upload. Voice about 23 dB above music+SFX, -14 LUFS. Source: projects/daily/2026-12-28_lemo/three/ (serve that folder; paths in common/*.py and rend.sh point to /home/claude/n3).

@@ -10,3 +10,5 @@ STYLE GRADE (added 27 Dec after user complaint: stiff characters, videos look al
  (b) variety vs the other videos of the same batch (palette, background, chart/layout type, camera) — if shown 2+ videos, say which look alike;
  (c) hook frame is distinct and readable at thumbnail size.
 Report these as STYLE: a/b/c scores + one-line fix hint. Do not skip this even when no defects are found.
+
+HAND CHECK (added 28 Dec, user request): besides the contact sheets, look at a strip of 6+ frames about 0.1 s apart for each main gesture. FAIL if a hand snaps or slides in a straight line, an elbow flips or bends the wrong way, an arm shrinks or detaches, resting arms look like hands on hips, fingers do not match the action, or a hand/tool covers a face. Give the timestamp for each. Report as HANDS: PASS/FAIL.

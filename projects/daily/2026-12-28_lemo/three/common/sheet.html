@@ -1,0 +1,14 @@
+<body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import * as R from './rig.js';import * as C from './cast.js';const g=c.getContext('2d');
+const kind=new URLSearchParams(location.search).get('k')||'cel';const S=R.material(kind);
+const cast=[
+{f:0,skin:'#4f7fc0',hair:'#18121c',hs:'crown',tilak:'namam',bare:1,ear:'#ffd050',lower:C.dhoti('#f0b52c','#c4283a'),wear:C.both(C.angav('#e2532c','#ffd860'),C.necklace(),C.garland('#f28c28','#fff3df')),seed:1},
+{f:1,skin:'#d99a6c',hair:'#1d0f16',hs:'long',tilak:'bindi',nath:0,tika:1,ear:'#ffd050',cloth:'#b51f4a',sleeve:.45,sc:'#b51f4a',bangle:['#ffd050','#3aa57a'],lower:C.skirt('#1f8a7d'),wear:C.both(C.drape('#26a08f','#ffd860'),C.necklace()),seed:2},
+{f:0,skin:'#c98a5c',hair:'#2a1a16',hs:'beanie',tc:'#d8482a',gog:1,cloth:'#1f6fa8',sleeve:1,sc:'#2a7fbd',glove:'#38405a',cuff:'#20304c',beard:14,mous:1,lower:C.pants('#33405e'),wear:C.coat('#2a7fbd','#ffc94a'),seed:3},
+{f:0,old:1,skin:'#b97a4e',hair:'#e9e4da',brow:'#d9d2c4',hs:'topi',mous:1,beard:26,cloth:'#6a5442',sleeve:1,sc:'#6a5442',lower:C.kurtaL('#6a5442','#c9922c'),wear:C.shawl('#b9b2a4','#a32a34'),seed:4},
+{f:1,old:1,skin:'#c98d62',hair:'#b9b2b4',hs:'veil',tc:'#a62c52',nath:1,cloth:'#365a86',sleeve:1,sc:'#365a86',bangle:'#ffd050',lower:C.skirt('#365a86'),wear:C.shawl('#c86a2c','#ffe08a'),seed:5}];
+g.fillStyle='#8fa0b4';g.fillRect(0,0,1920,1080);
+const E=[{turn:0,smile:.7},{turn:.6,sur:.8,look:[.6,0]},{turn:-.6,brow:-.4,look:[-.7,-.5]},{turn:.3,smile:.5,open:.5},{turn:-.35,sad:.8,look:[0,.6]}];
+const A=[[[-300,-640,'flat',0],[230,-180,'relax']],[[-60,-640,'relax'],[250,-260,'relax']],[[-110,-880,'relax',0,1],[230,-120,'relax']],[[-280,-440,'open'],[110,-330,'hold']],[[-40,-430,'flat',0],[40,-430,'flat',0]]];
+cast.forEach((q,i)=>{g.save();g.translate(200+i*385,1080-10);g.scale(.8,.8);g.translate(0,-20);R.fig(g,S,q,{t:1.0+i*.3,e:E[i],L:A[i][0],R:A[i][1],lean:0});g.restore()});
+window.READY=1;</script>
