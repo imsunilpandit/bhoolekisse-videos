@@ -43,7 +43,7 @@ const old={...man,old:1,skin:'#b47a50',hair:'#eae4da',brow:'#dcd6cc',beard:36,mc
 const barb={f:0,skin:'#b87a4c',hair:'#1a1012',hs:'crown',ch:92,tilak:'red',mous:2,ear:'#ffd050',cloth:'#a5402a',sleeve:.35,sc:'#a5402a',bangle:'#ffc53e',lower:C.dhoti('#e8dcc0','#ffc53e'),wear:C.both(C.armor,C.necklace()),seed:8};
 const pand=['#3f78b8','#b3402e','#2f8a6a','#8a5ab0','#c98a2c'].map((q,i)=>({f:0,skin:['#c58a5c','#a9683f','#8a7a9c','#c98d62','#b97a4e'][i],hair:'#1a1012',hs:'crown',ch:60,tilak:'red',mous:i%2?2:1,ear:'#ffd050',bare:1,cloth:q,lower:C.dhoti(q,'#ffd05c'),wear:C.both(C.angav(q,'#ffd860'),C.necklace()),seed:i+11}));
 const F=(g,q,x,y,s,p)=>{g.save();g.translate(x,y);g.scale(s,s);fig(g,S,q,p);g.restore()};
-const talk=t=>(ENV[clamp(Math.floor(t*20),0,ENV.length-1)]||0)*.55;
+const talk=t=>(ENV[clamp(Math.floor(t*30),0,ENV.length-1)]||0)*.55;
 // label: hanging paper lantern strip
 const lab=(g,s,x,y,sz,u,o={})=>{if(u<=0)return;g.save();g.translate(x,y);g.rotate(Math.sin((o.t||0)*1.6)*.012+(o.r||0));g.scale(1,back(u,1.3));g.font=`${sz}px ${o.f||'Tiro'}`;const w=g.measureText(s).width/2+44,h=sz*.8;glow(g,0,0,w*1.3,'255,190,90',.4);const p=P('M',-w,-h,'L',w,-h,'L',w-18,0,'L',w,h,'L',-w,h,'L',-w+18,0,'Z');S.shape(g,p,o.bg||'#ffd98a');text(g,s,0,sz*.06,sz,o.f||'Tiro',o.col||'#4a1420');g.restore()};
 const ripple=(g,x,y,t,t0,k=1)=>{for(let i=0;i<4;i++){const u=seg(t,t0+i*.2,t0+1.5+i*.2);if(u<=0||u>=1)continue;stroke(g,`rgba(255,240,195,${(1-u)*.85})`,7*(1-u)+2,ell(x,y,(24+u*210)*k,(8+u*54)*k))}};

@@ -141,6 +141,8 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | 08_ranakpur | 2027-01-12T07:13Z | PENDING | PENDING |
 | 09_nilgiri_rack | 2027-01-12T15:27Z | PENDING | PENDING |
 | 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
+28 Dec 21:05Z WATERMARK (user: 'Sabne water mark laga kar upload task me dal do'): all LEMO_SHORT, kailash/tirupati/kamrunag and the 15 new films now carry the channel watermark, same file names. IG 02 and 03 in Buffer already swapped to the watermarked video (same ids, same slots).
+TODO 02_manikaran YouTube: -nGqI_bzxxA has NO watermark. After 03 to 10 are uploaded (and before 2027-01-08) upload videos/2026-12-28_02_manikaran_LEMO_SHORT_YT.mp4 for 2027-01-08T15:23Z; only when that upload has succeeded, remove publishAt from -nGqI_bzxxA (keep it private, do NOT delete) and put the new id in the table.
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
 
 ## THREE NEW LEMO FILMS - APPROVED 28 Dec 18:46Z ('Approved'). Upload AFTER the 10 LEMO_SHORT, BEFORE 35_amber
