@@ -391,3 +391,8 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 - 2026-12-24 (continue run): YT 26_vivah dAVAegeST5s (Windsor, publishAt 2027-01-04T07:13Z); IG 10_barren. Zapier throttled.
 - 2026-12-27 (daily run): YT 33_tiger Qq4QkrZxf7Y (Windsor); IG 18_soons, 19_zawar. Zapier throttled. ElevenLabs credits not checked (none used).
 - 2026-12-28 (daily run): YT 34_kuldhara Q5YUpuVCliw (Windsor); IG 21_chidambaram, 22_dugong. Zapier throttled. ElevenLabs credits not checked (none used).
+28 Dec: 02_manikaran uploaded to YouTube (private, scheduled), loop style old-flat
+28 Dec: 03_gue_mummy uploaded to YouTube (private, scheduled), loop style old-flat
+28 Dec: 04_rameswaram uploaded to YouTube (private, scheduled), loop style old-flat
+28 Dec: 05_tehri_dam uploaded to YouTube (private, scheduled), loop style old-flat
+28 Dec: 06_gidh uploaded to YouTube (private, scheduled), loop style old-flat
