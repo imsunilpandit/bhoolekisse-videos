@@ -125,3 +125,20 @@ batch20b (21-40) not re-reviewed yet in this run.
 28 Dec ~22:30 IST — LEMO_SHORT VERSIONS (user: 'Changes kar do sare videos me'). REPLACES the long *_LEMO.mp4 files: do NOT upload the long ones. New files: videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4 (on-screen सब्सक्राइब) and _LEMO_SHORT_IG.mp4 (on-screen फ़ॉलो), 39-47 s, first/last line and loop unchanged, same voice (0 credits). STATUS: AWAITING USER APPROVAL; upload only after a recorded 'yes <slug>_LEMO_SHORT' in approvals.md. Open questions to the user: old-style 02-06 already scheduled 8-10 Jan (same stories) and old-style 07-10 approved but not uploaded; ask before uploading a second version of the same story. Edit script + line timings: projects/daily/2026-12-28_lemo/short/ . Metadata = projects/daily/2026-12-27_loop/<slug>/meta.json (strip agent notes).
 
 28 Dec (evening): LEMO_SHORT audio remixed after user feedback (music/SFX too loud). Same file names, replaced in place; voice now ~19 dB above music+SFX (was about equal). Still AWAITING USER APPROVAL.
+
+## LEMO_SHORT — APPROVED 28 Dec 16:44Z ('Approved'). UPLOAD THESE FIRST, before 35_amber and the 19 Dec batch
+Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. Titles/desc/tags/ig = projects/daily/2026-12-27_loop/<slug>/meta.json. Slots are RESERVED (use exactly these; 35_amber onward start 2027-01-13T15:27Z). Before uploading a slug, check this table AND the channel uploads list so nothing is uploaded twice. Never upload old-style 02-10 or long *_LEMO.mp4.
+Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CCcHE_rdVTA uSu2sIqkjEs YHH32Y1iOWM JA25ON5cqXs WM4oYo0nmyg — ignore them.
+| slug | slot UTC (YT = IG) | YT id | IG Buffer id |
+|---|---|---|---|
+| 02_manikaran | 2027-01-08T15:23Z | -nGqI_bzxxA (Windsor, synthetic set) | 6b32926461da62bb5d18c3ca |
+| 03_gue_mummy | 2027-01-09T07:11Z | PENDING | 6b329265342c77b881399577 |
+| 04_rameswaram | 2027-01-09T15:25Z | PENDING | PENDING |
+| 05_tehri_dam | 2027-01-10T07:13Z | PENDING | PENDING |
+| 06_gidh | 2027-01-10T15:27Z | PENDING | PENDING |
+| 01_padmanabha | 2027-01-11T07:11Z | PENDING | PENDING |
+| 07_dwarka_jhanda | 2027-01-11T15:23Z | PENDING | PENDING |
+| 08_ranakpur | 2027-01-12T07:13Z | PENDING | PENDING |
+| 09_nilgiri_rack | 2027-01-12T15:27Z | PENDING | PENDING |
+| 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
+28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
