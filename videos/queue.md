@@ -151,3 +151,24 @@ Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupat
 | tirupati_LEMO | 2027-01-14T07:11Z | PENDING | PENDING |
 | kamrunag_LEMO | 2027-01-14T15:23Z | PENDING | PENDING |
 Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.
+
+
+## 15 NEW LEMO FILMS - AWAITING USER APPROVAL (made 28 Dec from the 20 Dec voices). DO NOT UPLOAD before a 'yes <name>_LEMO' in approvals.md
+Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4. Metadata: projects/daily/2026-12-28_lemo/three/<name>/meta.json. Slots are given on approval (after kamrunag; 35_amber then moves later).
+| slug | look | status |
+|---|---|---|
+| jakhu_LEMO | screen-print poster | AWAITING APPROVAL |
+| ekamb_LEMO | kantha embroidery | AWAITING APPROVAL |
+| omkar_LEMO | stained glass | AWAITING APPROVAL |
+| tungnath_LEMO | woodblock print | AWAITING APPROVAL |
+| kotil_LEMO | terracotta relief | AWAITING APPROVAL |
+| uchchi_LEMO | watercolour | AWAITING APPROVAL |
+| plane_LEMO | synthwave neon | AWAITING APPROVAL |
+| metro_LEMO | riso cut-away | AWAITING APPROVAL |
+| statue_LEMO | banknote engraving | AWAITING APPROVAL |
+| atal_LEMO | chalkboard | AWAITING APPROVAL |
+| mumbai_LEMO | oil paint | AWAITING APPROVAL |
+| rajgir_LEMO | clean gradient | AWAITING APPROVAL |
+| frog_LEMO | Gond folk | AWAITING APPROVAL |
+| gharial_LEMO | linocut | AWAITING APPROVAL |
+| cat_LEMO | scratchboard | AWAITING APPROVAL |

@@ -30,3 +30,18 @@
 kailash_LEMO | 2026-12-28T18:46Z | yes (user 'Approved': schedule on YouTube + Instagram after the 10 LEMO_SHORT)
 tirupati_LEMO | 2026-12-28T18:46Z | yes (user 'Approved': schedule on YouTube + Instagram after the 10 LEMO_SHORT)
 kamrunag_LEMO | 2026-12-28T18:46Z | yes (user 'Approved': schedule on YouTube + Instagram after the 10 LEMO_SHORT)
+jakhu_LEMO | 2026-12-28T20:15Z | pending
+ekamb_LEMO | 2026-12-28T20:15Z | pending
+omkar_LEMO | 2026-12-28T20:15Z | pending
+tungnath_LEMO | 2026-12-28T20:15Z | pending
+kotil_LEMO | 2026-12-28T20:15Z | pending
+uchchi_LEMO | 2026-12-28T20:15Z | pending
+plane_LEMO | 2026-12-28T20:15Z | pending
+metro_LEMO | 2026-12-28T20:15Z | pending
+statue_LEMO | 2026-12-28T20:15Z | pending
+atal_LEMO | 2026-12-28T20:15Z | pending
+mumbai_LEMO | 2026-12-28T20:15Z | pending
+rajgir_LEMO | 2026-12-28T20:15Z | pending
+frog_LEMO | 2026-12-28T20:15Z | pending
+gharial_LEMO | 2026-12-28T20:15Z | pending
+cat_LEMO | 2026-12-28T20:15Z | pending
