@@ -13,3 +13,7 @@ HANDS MUST LOOK NATURAL (user, 28 Dec: "hand moving natural aur real lage yeh ya
 - Fingers change shape for the action (hold, open, point, join). Joined palms point up and touch. A held object sits in the fingers and moves with them; it falls only after the fingers open.
 - Two hands or two people never move in exact sync: offset by 0.05-0.15 s.
 Working code: projects/daily/2026-12-28_lemo/three/common/rig.js (`ges()` = gesture track, `fig()` = arm and elbow logic). Test: view 6+ frames about 0.1 s apart for every big gesture before the full render.
+
+
+## WATERMARK
+Last step of every film: add the channel watermark with projects/daily/2026-12-28_lemo/three/common/wm.sh. Keep the top-left area (x 36-330, y 100-190) free of faces and labels.

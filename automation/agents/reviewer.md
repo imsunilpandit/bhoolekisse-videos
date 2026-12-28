@@ -12,3 +12,7 @@ STYLE GRADE (added 27 Dec after user complaint: stiff characters, videos look al
 Report these as STYLE: a/b/c scores + one-line fix hint. Do not skip this even when no defects are found.
 
 HAND CHECK (added 28 Dec, user request): besides the contact sheets, look at a strip of 6+ frames about 0.1 s apart for each main gesture. FAIL if a hand snaps or slides in a straight line, an elbow flips or bends the wrong way, an arm shrinks or detaches, resting arms look like hands on hips, fingers do not match the action, or a hand/tool covers a face. Give the timestamp for each. Report as HANDS: PASS/FAIL.
+
+
+## WATERMARK CHECK (user 28 Dec 2026: 'Water mark nhi hai')
+Every final YT and IG file must show the channel watermark (logo + भूले किस्से, top-left) from first to last frame. Tool: projects/daily/2026-12-28_lemo/three/common/wm.sh <in> <out> <name>. No watermark = FAIL. It must not cover a face or a label.
