@@ -127,7 +127,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 28 Dec (evening): LEMO_SHORT audio remixed after user feedback (music/SFX too loud). Same file names, replaced in place; voice now ~19 dB above music+SFX (was about equal). Still AWAITING USER APPROVAL.
 
 ## LEMO_SHORT — APPROVED 28 Dec 16:44Z ('Approved'). UPLOAD THESE FIRST, before 35_amber and the 19 Dec batch
-Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. Titles/desc/tags/ig = projects/daily/2026-12-27_loop/<slug>/meta.json. Slots are RESERVED (use exactly these; 35_amber onward start 2027-01-15T07:13Z). Before uploading a slug, check this table AND the channel uploads list so nothing is uploaded twice. Never upload old-style 02-10 or long *_LEMO.mp4.
+Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. Titles/desc/tags/ig = projects/daily/2026-12-27_loop/<slug>/meta.json. Slots are RESERVED (use exactly these; 35_amber onward start 2027-01-22T15:27Z). Before uploading a slug, check this table AND the channel uploads list so nothing is uploaded twice. Never upload old-style 02-10 or long *_LEMO.mp4.
 Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CCcHE_rdVTA uSu2sIqkjEs YHH32Y1iOWM JA25ON5cqXs WM4oYo0nmyg — ignore them.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
@@ -153,22 +153,24 @@ Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupat
 Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.
 
 
-## 15 NEW LEMO FILMS - AWAITING USER APPROVAL (made 28 Dec from the 20 Dec voices). DO NOT UPLOAD before a 'yes <name>_LEMO' in approvals.md
-Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4. Metadata: projects/daily/2026-12-28_lemo/three/<name>/meta.json. Slots are given on approval (after kamrunag; 35_amber then moves later).
-| slug | look | status |
-|---|---|---|
-| jakhu_LEMO | screen-print poster | AWAITING APPROVAL |
-| ekamb_LEMO | kantha embroidery | AWAITING APPROVAL |
-| omkar_LEMO | stained glass | AWAITING APPROVAL |
-| tungnath_LEMO | woodblock print | AWAITING APPROVAL |
-| kotil_LEMO | terracotta relief | AWAITING APPROVAL |
-| uchchi_LEMO | watercolour | AWAITING APPROVAL |
-| plane_LEMO | synthwave neon | AWAITING APPROVAL |
-| metro_LEMO | riso cut-away | AWAITING APPROVAL |
-| statue_LEMO | banknote engraving | AWAITING APPROVAL |
-| atal_LEMO | chalkboard | AWAITING APPROVAL |
-| mumbai_LEMO | oil paint | AWAITING APPROVAL |
-| rajgir_LEMO | clean gradient | AWAITING APPROVAL |
-| frog_LEMO | Gond folk | AWAITING APPROVAL |
-| gharial_LEMO | linocut | AWAITING APPROVAL |
-| cat_LEMO | scratchboard | AWAITING APPROVAL |
+## 15 NEW LEMO FILMS - APPROVED 28 Dec 20:25Z ('Sabne water mark laga kar upload task me dal do'). Upload AFTER kamrunag_LEMO, BEFORE 35_amber
+Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4. Metadata (use as is): projects/daily/2026-12-28_lemo/three/<name>/meta.json. Slots are RESERVED. Set synthetic/AI flags. Check this table and the channel uploads list first so nothing is uploaded twice.
+WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one frame: the logo + भूले किस्से chip must be top-left. No chip = do not upload that file yet.
+| slug | slot UTC (YT = IG) | YT id | IG Buffer id |
+|---|---|---|---|
+| jakhu_LEMO | 2027-01-15T07:11Z | PENDING | PENDING |
+| plane_LEMO | 2027-01-15T15:23Z | PENDING | PENDING |
+| gharial_LEMO | 2027-01-16T07:13Z | PENDING | PENDING |
+| omkar_LEMO | 2027-01-16T15:27Z | PENDING | PENDING |
+| metro_LEMO | 2027-01-17T07:11Z | PENDING | PENDING |
+| frog_LEMO | 2027-01-17T15:23Z | PENDING | PENDING |
+| kotil_LEMO | 2027-01-18T07:13Z | PENDING | PENDING |
+| atal_LEMO | 2027-01-18T15:27Z | PENDING | PENDING |
+| cat_LEMO | 2027-01-19T07:11Z | PENDING | PENDING |
+| ekamb_LEMO | 2027-01-19T15:23Z | PENDING | PENDING |
+| statue_LEMO | 2027-01-20T07:13Z | PENDING | PENDING |
+| uchchi_LEMO | 2027-01-20T15:27Z | PENDING | PENDING |
+| rajgir_LEMO | 2027-01-21T07:11Z | PENDING | PENDING |
+| tungnath_LEMO | 2027-01-21T15:23Z | PENDING | PENDING |
+| mumbai_LEMO | 2027-01-22T07:13Z | PENDING | PENDING |
+35_amber onward now start 2027-01-22T15:27Z (this replaces every earlier 35_amber start date above).
