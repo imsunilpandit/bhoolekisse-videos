@@ -1,0 +1,2 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c width=1080 height=1920></canvas><script type=module>
+import {kit,play,caption,T,IG} from "../common/run.js";import * as tl from "./tl.js";import {mat,TEX} from "../common/mats.js";import * as G from "../common/gods.js";import * as C from "../common/cast.js";import {mix,dk,lt,hash} from "../common/rig.js";
