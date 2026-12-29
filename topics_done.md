@@ -400,3 +400,5 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 28 Dec: kailash_LEMO (low-poly 3D, dawn blue/saffron, triangle-shatter cuts, flute), tirupati_LEMO (80s cel anime, purple/marigold, light-band wipe, veena), kamrunag_LEMO (paper lantern, teal/gold, paper-curtain wipe, santoor) - made from 20 Dec voices, approved, slots 13-14 Jan 2027.
 
 28 Dec: 15 Lemo films from 20 Dec voices, awaiting approval, looks: jakhu (screen-print poster), ekamb (kantha embroidery), omkar (stained glass), tungnath (woodblock print), kotil (terracotta relief), uchchi (watercolour), plane (synthwave neon), metro (riso cut-away), statue (banknote engraving), atal (chalkboard), mumbai (oil paint), rajgir (clean gradient), frog (Gond folk), gharial (linocut), cat (scratchboard).
+
+29 Dec: LEMO_SHORT 03, 04, 05, 06, 01, 07 scheduled on YouTube for 9-11 Jan, with custom thumbnails.

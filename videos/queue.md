@@ -131,18 +131,19 @@ Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. 
 Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CCcHE_rdVTA uSu2sIqkjEs YHH32Y1iOWM JA25ON5cqXs WM4oYo0nmyg — ignore them.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
-| 02_manikaran | 2027-01-08T15:23Z | -nGqI_bzxxA (Windsor, synthetic set) | 6b32926461da62bb5d18c3ca |
-| 03_gue_mummy | 2027-01-09T07:11Z | MUmh40RJrpQ | 6b329265342c77b881399577 |
-| 04_rameswaram | 2027-01-09T15:25Z | sxTbdPQUzJ4 | PENDING |
-| 05_tehri_dam | 2027-01-10T07:13Z | WcbEnfSjvwY | PENDING |
-| 06_gidh | 2027-01-10T15:27Z | iVzqE68p5HM | PENDING |
-| 01_padmanabha | 2027-01-11T07:11Z | _OA8dHghFis | PENDING |
-| 07_dwarka_jhanda | 2027-01-11T15:23Z | PENDING | PENDING |
+| 02_manikaran | 2027-01-08T15:23Z | -nGqI_bzxxA (Windsor, synthetic set, thumb OK, NO watermark: see TODO) | 6b32926461da62bb5d18c3ca |
+| 03_gue_mummy | 2027-01-09T07:11Z | MUmh40RJrpQ (synthetic set, thumb OK) | 6b329265342c77b881399577 |
+| 04_rameswaram | 2027-01-09T15:25Z | sxTbdPQUzJ4 (synthetic set, thumb OK) | PENDING |
+| 05_tehri_dam | 2027-01-10T07:13Z | WcbEnfSjvwY (synthetic set, thumb OK) | PENDING |
+| 06_gidh | 2027-01-10T15:27Z | iVzqE68p5HM (synthetic set, thumb OK) | PENDING |
+| 01_padmanabha | 2027-01-11T07:11Z | _OA8dHghFis (synthetic set, thumb OK) | PENDING |
+| 07_dwarka_jhanda | 2027-01-11T15:23Z | n6Pof797Qws (Windsor, synthetic set, thumb OK) | PENDING |
 | 08_ranakpur | 2027-01-12T07:13Z | PENDING | PENDING |
 | 09_nilgiri_rack | 2027-01-12T15:27Z | PENDING | PENDING |
 | 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
 28 Dec 21:05Z WATERMARK (user: 'Sabne water mark laga kar upload task me dal do'): all LEMO_SHORT, kailash/tirupati/kamrunag and the 15 new films now carry the channel watermark, same file names. IG 02 and 03 in Buffer already swapped to the watermarked video (same ids, same slots).
 TODO 02_manikaran YouTube: -nGqI_bzxxA has NO watermark. After 03 to 10 are uploaded (and before 2027-01-08) upload videos/2026-12-28_02_manikaran_LEMO_SHORT_YT.mp4 for 2027-01-08T15:23Z; only when that upload has succeeded, remove publishAt from -nGqI_bzxxA (keep it private, do NOT delete) and put the new id in the table.
+29 Dec 10:50Z: uploaded 03, 04, 05, 06, 01 (Zapier, 5 = cap) and 07 (Windsor), all with thumbnails. Zapier throttled at the 6th. Next try 30 Dec 10:57Z. Buffer IG: 9 of 10 used, the free slot is kept for the 2-7 Jan reels.
 29 Dec 02:04Z: user said 'Approved' again after seeing the watermarked files. One try for 03 at 02:06Z: Zapier throttled, nothing uploaded (yesterday's uploads were 10:24-10:25Z and 16:45Z).
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
 
