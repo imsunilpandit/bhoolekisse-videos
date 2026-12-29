@@ -132,11 +132,11 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
 | 02_manikaran | 2027-01-08T15:23Z | -nGqI_bzxxA (Windsor, synthetic set) | 6b32926461da62bb5d18c3ca |
-| 03_gue_mummy | 2027-01-09T07:11Z | PENDING | 6b329265342c77b881399577 |
-| 04_rameswaram | 2027-01-09T15:25Z | PENDING | PENDING |
-| 05_tehri_dam | 2027-01-10T07:13Z | PENDING | PENDING |
-| 06_gidh | 2027-01-10T15:27Z | PENDING | PENDING |
-| 01_padmanabha | 2027-01-11T07:11Z | PENDING | PENDING |
+| 03_gue_mummy | 2027-01-09T07:11Z | MUmh40RJrpQ | 6b329265342c77b881399577 |
+| 04_rameswaram | 2027-01-09T15:25Z | sxTbdPQUzJ4 | PENDING |
+| 05_tehri_dam | 2027-01-10T07:13Z | WcbEnfSjvwY | PENDING |
+| 06_gidh | 2027-01-10T15:27Z | iVzqE68p5HM | PENDING |
+| 01_padmanabha | 2027-01-11T07:11Z | _OA8dHghFis | PENDING |
 | 07_dwarka_jhanda | 2027-01-11T15:23Z | PENDING | PENDING |
 | 08_ranakpur | 2027-01-12T07:13Z | PENDING | PENDING |
 | 09_nilgiri_rack | 2027-01-12T15:27Z | PENDING | PENDING |
