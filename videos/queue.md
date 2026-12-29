@@ -177,3 +177,6 @@ WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one 
 | tungnath_LEMO | 2027-01-21T15:23Z | PENDING | PENDING |
 | mumbai_LEMO | 2027-01-22T07:13Z | PENDING | PENDING |
 35_amber onward now start 2027-01-22T15:27Z (this replaces every earlier 35_amber start date above).
+
+## THUMBNAILS (29 Dec) - made, NOT YET APPROVED by the user, do not set them on YouTube yet
+videos/thumbs/<slug>.jpg, 1080x1920, for the 10 LEMO_SHORT, 3 films and 15 new films (tool: three/common/thumb.py). After his yes: test one on a private Short with Zapier youtube_update_video_thumbnail after processing, then set one with every upload.
