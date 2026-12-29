@@ -180,3 +180,4 @@ WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one 
 
 ## THUMBNAILS (29 Dec) - made, NOT YET APPROVED by the user, do not set them on YouTube yet
 videos/thumbs/<slug>.jpg, 1080x1920, for the 10 LEMO_SHORT, 3 films and 15 new films (tool: three/common/thumb.py). After his yes: test one on a private Short with Zapier youtube_update_video_thumbnail after processing, then set one with every upload.
+29 Dec ~09:20 IST (daily run): Zapier YT throttled again, Windsor 1/day used (resets 08:00Z), Buffer 10/10 full, Windsor YT analytics quota exhausted. Nothing uploaded; 02_kalahasti + thumbnails still awaiting approval -> no new video. Next: 03_gue_mummy LEMO_SHORT (2027-01-09T07:11Z).
