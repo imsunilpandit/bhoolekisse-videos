@@ -178,6 +178,8 @@ WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one 
 | mumbai_LEMO | 2027-01-22T07:13Z | PENDING | PENDING |
 35_amber onward now start 2027-01-22T15:27Z (this replaces every earlier 35_amber start date above).
 
-## THUMBNAILS (29 Dec) - made, NOT YET APPROVED by the user, do not set them on YouTube yet
-videos/thumbs/<slug>.jpg, 1080x1920, for the 10 LEMO_SHORT, 3 films and 15 new films (tool: three/common/thumb.py). After his yes: test one on a private Short with Zapier youtube_update_video_thumbnail after processing, then set one with every upload.
-29 Dec ~09:20 IST (daily run): Zapier YT throttled again, Windsor 1/day used (resets 08:00Z), Buffer 10/10 full, Windsor YT analytics quota exhausted. Nothing uploaded; 02_kalahasti + thumbnails still awaiting approval -> no new video. Next: 03_gue_mummy LEMO_SHORT (2027-01-09T07:11Z).
+## THUMBNAILS (29 Dec) - APPROVED by the user 05:51Z ('Dal do')
+videos/thumbs/<slug>.jpg (1080x1920) for the 10 LEMO_SHORT (01_padmanabha ... 10_saanp_katna), kailash, tirupati, kamrunag and the 15 new films (same short names as the slugs).
+AFTER EVERY YouTube upload of one of these: once processing is finished (videos.list processingDetails.processingStatus = succeeded; wait a few minutes) call Zapier youtube_update_video_thumbnail with video_id and thumbnail = https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/main/videos/thumbs/<slug>.jpg. The reply must contain shortsAspectRatio 1080x1920. Then add 'thumb OK' next to the YouTube id in the table. If it fails, retry in the next run; never re-upload the video for it.
+Test 29 Dec 05:52Z on 02_manikaran (-nGqI_bzxxA): accepted, thumb OK. Set it again on the watermarked re-upload.
+Instagram: Buffer cannot take a separate cover image.
