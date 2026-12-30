@@ -46,7 +46,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 15_kuttanad (YT 4q71xCJ-amc ✔ 22 Dec, synthetic set; IG ✅ Buffer 6b2f36cd1190b2fe84dbe058 26 Dec) | 2026-12-30T14:13:00Z | videos/2026-12-14_15_kuttanad_YT.mp4 | videos/2026-12-14_15_kuttanad_IG.mp4 |
 | 18_soons ✅ (YT wclszYrrEdo 22 Dec via Windsor, synthetic set; IG ✅ Buffer 6b3089533b7750b7ea491bc8 27 Dec) | 2026-12-31T07:15:00Z | videos/2026-12-14_18_soons_YT.mp4 | videos/2026-12-14_18_soons_IG.mp4 |
 | 19_zawar ✅ (YT Z0tic57f0Ls 22 Dec, synthetic set; IG ✅ Buffer 6b308953eecc05c0d3cbffa3 27 Dec) | 2026-12-31T14:17:00Z | videos/2026-12-14_19_zawar_YT.mp4 | videos/2026-12-14_19_zawar_IG.mp4 |
-| 08_sohra ✅ (YT zhQGb0EXNk4 22 Dec, synthetic set; IG pending — Buffer full) | 2027-01-01T07:19:00Z | videos/2026-12-14_08_sohra_YT.mp4 | videos/2026-12-14_08_sohra_IG.mp4 |
+| 08_sohra ✅ (YT zhQGb0EXNk4 22 Dec, synthetic set; IG ✅ Buffer 6b347f13131484acae4f0487 30 Dec) | 2027-01-01T07:19:00Z | videos/2026-12-14_08_sohra_YT.mp4 | videos/2026-12-14_08_sohra_IG.mp4 |
 
 ## Instagram pending (YouTube already scheduled; IG not yet)
 | slug | IG at (UTC, same as YT) |
@@ -58,7 +58,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 |---|---|---|
 | 21_chidambaram (YT ulNqwhpfE60 ✔ 23 Dec via Windsor, synthetic set, publishAt 2027-01-01T14:13Z; IG ✅ Buffer 6b31da1365381f754b82a859 28 Dec) | videos/2026-12-15_21_chidambaram_YT.mp4 | videos/2026-12-15_21_chidambaram_IG.mp4 |
 | 22_dugong (YT FBGLtu6gCeQ ✔ 23 Dec, synthetic set, publishAt 2027-01-02T07:15Z; IG ✅ Buffer 6b31da1365381f754b82a85b 28 Dec) | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
-| 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG pending) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
+| 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG ✅ Buffer 6b347f13929979eff796010a 30 Dec) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
 | 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG pending) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG pending) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG pending) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
@@ -148,7 +148,7 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | 10_saanp_katna | 2027-01-13T07:11Z | PENDING | PENDING |
 28 Dec 21:05Z WATERMARK (user: 'Sabne water mark laga kar upload task me dal do'): all LEMO_SHORT, kailash/tirupati/kamrunag and the 15 new films now carry the channel watermark, same file names. IG 02 and 03 in Buffer already swapped to the watermarked video (same ids, same slots).
 TODO 02_manikaran YouTube: -nGqI_bzxxA has NO watermark. After 03 to 10 are uploaded (and before 2027-01-08) upload videos/2026-12-28_02_manikaran_LEMO_SHORT_YT.mp4 for 2027-01-08T15:23Z; only when that upload has succeeded, remove publishAt from -nGqI_bzxxA (keep it private, do NOT delete) and put the new id in the table.
-30 Dec 03:47Z (daily run): watermark OK on 08_ranakpur; Zapier YT throttled again, Windsor 1/day used 29 Dec, Windsor analytics quota also exhausted -> nothing uploaded, performance.md not refreshed. 02_kalahasti still awaiting approval (reminder already sent) -> no new video. Next YT: 08_ranakpur 2027-01-12T07:13Z.
+30 Dec 03:47Z (daily run): watermark OK on 08_ranakpur; Zapier YT throttled again, Windsor 1/day used 29 Dec, Windsor analytics quota also exhausted -> nothing uploaded, performance.md not refreshed. 02_kalahasti still awaiting approval (reminder already sent) -> no new video. Next YT: 08_ranakpur 2027-01-12T07:13Z. IG: 08_sohra + 23_hanuman-dhara scheduled in Buffer (10/10 full again); next IG: 24_bar-headed-goose 01-03T07:11Z.
 29 Dec 10:50Z: uploaded 03, 04, 05, 06, 01 (Zapier, 5 = cap) and 07 (Windsor), all with thumbnails. Zapier throttled at the 6th. Next try 30 Dec 10:57Z. Buffer IG: 9 of 10 used, the free slot is kept for the 2-7 Jan reels.
 29 Dec 02:04Z: user said 'Approved' again after seeing the watermarked files. One try for 03 at 02:06Z: Zapier throttled, nothing uploaded (yesterday's uploads were 10:24-10:25Z and 16:45Z).
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
