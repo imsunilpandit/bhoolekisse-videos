@@ -1,4 +1,5 @@
 # Upload queue (drain this first every run)
+> **30 Dec 17:15Z: the upload order and slots are ONLY those in the "EXACT SLOTS" table at the end of this file (20 approved festival films included). Top to bottom, 5 a day. This beats every older order, "next slot" note and the automation prompt.**
 ## SAME-DAY RULE (user, 30 Dec 2026) - beats older notes
 - Every video goes out on YouTube and Instagram on the SAME DAY: same slot, or YouTube first and Instagram later that day. Instagram never before YouTube, never on a later day.
 - Buffer holds only 10 reels, so ALWAYS fill free Buffer slots with the reel whose YouTube publish date is NEAREST and has no reel yet (also reels of the old queue). Never fill a slot with a later date while an earlier date has no reel. Next in line: 08_sohra 2027-01-01T07:19Z, 23_hanuman-dhara 01-02T14:17Z, 24 01-03T07:11Z, 25 01-03T14:19Z, 26 01-04T07:13Z, 27 01-04T15:27Z, 28 01-05T07:13Z, 29 01-05T15:27Z, 30 01-06T07:11Z, 31 01-06T15:27Z, 32 01-07T07:13Z, 33 01-07T15:27Z, 34 01-08T07:13Z, then the LEMO tables.
@@ -145,7 +146,7 @@ Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CC
 | 07_dwarka_jhanda | 2027-01-11T15:23Z | n6Pof797Qws (Windsor, synthetic set, thumb OK) | PENDING |
 | 08_ranakpur | 2027-01-12T07:13Z | xARYD8HRXRk (synthetic set, thumb OK) | PENDING |
 | 09_nilgiri_rack | 2027-01-12T15:27Z | mLZUkIbWzO4 (synthetic set, thumb OK) | PENDING |
-| 10_saanp_katna | 2027-01-13T07:11Z | F182ycxJOlI (synthetic set, thumb OK) | PENDING |
+| 10_saanp_katna | 2027-02-07T07:11Z | F182ycxJOlI (synthetic set, thumb OK) | PENDING |
 28 Dec 21:05Z WATERMARK (user: 'Sabne water mark laga kar upload task me dal do'): all LEMO_SHORT, kailash/tirupati/kamrunag and the 15 new films now carry the channel watermark, same file names. IG 02 and 03 in Buffer already swapped to the watermarked video (same ids, same slots).
 DONE 30 Dec: 02_manikaran re-uploaded with watermark (S1jtg3PtdoA). Old -nGqI_bzxxA is now plain private, no publishAt, not deleted: ignore it.
 30 Dec (user 'Yes' to 'yes 02_kalahasti?'): 02_kalahasti APPROVED (approvals.md). Zapier throttled -> not uploaded yet. UPLOAD NEXT RUN: files videos/2026-12-20_02_kalahasti_{YT,IG}.mp4, meta projects/daily/2026-12-20_batch/02_kalahasti/meta.json, planned slot 2027-02-04T07:13Z (after 35-40 + 19 Dec batch; adjust if free earlier, festival days take priority), then synthetic flag; IG later same day via Buffer.
@@ -160,7 +161,7 @@ Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupat
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
 | kailash_LEMO | 2027-01-13T15:27Z | VVvnkgUr9Kg (synthetic set, thumb OK) | PENDING |
-| tirupati_LEMO | 2027-01-14T07:11Z | PENDING | PENDING |
+| tirupati_LEMO | 2027-02-07T15:23Z | PENDING | PENDING |
 | kamrunag_LEMO | 2027-01-14T15:23Z | PENDING | PENDING |
 Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.
 
@@ -170,8 +171,8 @@ Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4. Metadata (use as is): p
 WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one frame: the logo + भूले किस्से chip must be top-left. No chip = do not upload that file yet.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
-| jakhu_LEMO | 2027-01-15T07:11Z | PENDING | PENDING |
-| plane_LEMO | 2027-01-15T15:23Z | PENDING | PENDING |
+| jakhu_LEMO | 2027-02-08T07:13Z | PENDING | PENDING |
+| plane_LEMO | 2027-02-08T15:27Z | PENDING | PENDING |
 | gharial_LEMO | 2027-01-16T07:13Z | PENDING | PENDING |
 | omkar_LEMO | 2027-01-16T15:27Z | PENDING | PENDING |
 | metro_LEMO | 2027-01-17T07:11Z | PENDING | PENDING |
@@ -184,8 +185,8 @@ WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one 
 | uchchi_LEMO | 2027-01-20T15:27Z | PENDING | PENDING |
 | rajgir_LEMO | 2027-01-21T07:11Z | PENDING | PENDING |
 | tungnath_LEMO | 2027-01-21T15:23Z | PENDING | PENDING |
-| mumbai_LEMO | 2027-01-22T07:13Z | PENDING | PENDING |
-35_amber onward now start 2027-01-22T15:27Z (this replaces every earlier 35_amber start date above).
+| mumbai_LEMO | 2027-02-09T07:11Z | PENDING | PENDING |
+Slots of 35_amber onward: see EXACT SLOTS table in the festival section (30 Dec).
 
 ## THUMBNAILS (29 Dec) - APPROVED by the user 05:51Z ('Dal do')
 videos/thumbs/<slug>.jpg (1080x1920) for the 10 LEMO_SHORT (01_padmanabha ... 10_saanp_katna), kailash, tirupati, kamrunag and the 15 new films (same short names as the slugs).
@@ -220,3 +221,74 @@ After approval: the festival film takes the slot below. The film that had that s
 | kedar_FEST | 2027-03-05T07:13Z | महाशिवरात्रि (पहले दिन) | free | - | - |
 | mahakal_FEST | 2027-03-06T07:11Z | महाशिवरात्रि | free | - | - |
 | phalen_FEST | 2027-03-21T07:13Z | होलिका दहन | free | - | - |
+
+### EXACT SLOTS (30 Dec 17:15Z) - UPLOAD ORDER = THIS LIST, top to bottom, on every run (replaces all older orders and start dates)
+Before uploading check this list and the channel uploads. Write the YT id / IG id here when done. Festival thumbnails: videos/thumbs/<slug without _FEST>.jpg. Synthetic flag and thumbnail after every upload. Instagram same slot via Buffer (nearest date first).
+| slot UTC (YT = IG) | slug | YT id | IG id |
+|---|---|---|---|
+| 2027-01-13T07:11Z | lohri_FEST | - | - |
+| 2027-01-14T07:11Z | til_FEST | - | - |
+| 2027-01-14T15:23Z | kamrunag_LEMO | - | - |
+| 2027-01-15T07:11Z | ganga_FEST | - | - |
+| 2027-01-15T15:23Z | baba_FEST | - | - |
+| 2027-01-16T07:13Z | gharial_LEMO | - | - |
+| 2027-01-16T15:27Z | omkar_LEMO | - | - |
+| 2027-01-17T07:11Z | metro_LEMO | - | - |
+| 2027-01-17T15:23Z | frog_LEMO | - | - |
+| 2027-01-18T07:13Z | kotil_LEMO | - | - |
+| 2027-01-18T15:27Z | atal_LEMO | - | - |
+| 2027-01-19T07:11Z | cat_LEMO | - | - |
+| 2027-01-19T15:23Z | ekamb_LEMO | - | - |
+| 2027-01-20T07:13Z | statue_LEMO | - | - |
+| 2027-01-20T15:27Z | uchchi_LEMO | - | - |
+| 2027-01-21T07:11Z | rajgir_LEMO | - | - |
+| 2027-01-21T15:23Z | tungnath_LEMO | - | - |
+| 2027-01-22T07:13Z | palani_FEST | - | - |
+| 2027-01-22T15:23Z | 35_amber | - | - |
+| 2027-01-23T07:11Z | netaji_FEST | - | - |
+| 2027-01-23T15:27Z | 36_bagan | - | - |
+| 2027-01-24T07:11Z | 37_yeti | - | - |
+| 2027-01-24T15:23Z | 38_blind-fish | - | - |
+| 2027-01-25T07:13Z | sakat_FEST | - | - |
+| 2027-01-25T15:27Z | 39_srirangam | - | - |
+| 2027-01-26T07:11Z | samvidhan_FEST | - | - |
+| 2027-01-26T15:23Z | 40_gol-gumbaz | - | - |
+| 2027-01-27T07:13Z | 01_tanot | - | - |
+| 2027-01-27T15:27Z | 02_puri-dhwaja | - | - |
+| 2027-01-28T07:11Z | 03_kuber-karz | - | - |
+| 2027-01-28T15:23Z | 04_bhojpur | - | - |
+| 2027-01-29T07:13Z | 05_ganesh-doodh | - | - |
+| 2027-01-29T15:27Z | 06_kanipakam | - | - |
+| 2027-01-30T07:11Z | 07_makardhwaj | - | - |
+| 2027-01-30T15:23Z | 08_kiranotsav | - | - |
+| 2027-01-31T07:13Z | 09_kanakana-kindi | - | - |
+| 2027-01-31T15:27Z | 10_amarnath | - | - |
+| 2027-02-01T07:11Z | 13_leh-airport | - | - |
+| 2027-02-01T15:23Z | 11_chenab | - | - |
+| 2027-02-02T07:13Z | 12_theemithi | - | - |
+| 2027-02-02T15:27Z | 14_howrah | - | - |
+| 2027-02-03T07:11Z | 15_silkyara | - | - |
+| 2027-02-03T15:23Z | 16_dras | - | - |
+| 2027-02-04T07:13Z | 02_kalahasti | - | - |
+| 2027-02-04T15:27Z | 18_flying-snake | - | - |
+| 2027-02-05T07:11Z | 19_yellow-frog | - | - |
+| 2027-02-05T15:23Z | 20_bhitarkanika-croc | - | - |
+| 2027-02-06T07:13Z | vat_FEST | - | - |
+| 2027-02-06T15:27Z | 17_king-cobra | - | - |
+| 2027-02-07T15:23Z | tirupati_LEMO | - | - |
+| 2027-02-08T07:13Z | jakhu_LEMO | - | - |
+| 2027-02-08T15:27Z | plane_LEMO | - | - |
+| 2027-02-09T07:11Z | mumbai_LEMO | - | - |
+| 2027-02-10T07:11Z | morgaon_FEST | - | - |
+| 2027-02-11T07:13Z | saraswati_FEST | - | - |
+| 2027-02-13T07:11Z | arasa_FEST | - | - |
+| 2027-02-13T15:23Z | narmada_FEST | - | - |
+| 2027-02-14T07:13Z | bhishma_FEST | - | - |
+| 2027-02-19T07:11Z | hirkani_FEST | - | - |
+| 2027-02-28T07:13Z | raman_FEST | - | - |
+| 2027-03-03T07:11Z | gir_FEST | - | - |
+| 2027-03-05T07:13Z | kedar_FEST | - | - |
+| 2027-03-06T07:11Z | mahakal_FEST | - | - |
+| 2027-03-21T07:13Z | phalen_FEST | - | - |
+
+30 Dec 17:16Z: 10_saanp_katna (F182ycxJOlI) moved on YouTube to 2027-02-07T07:11Z. lohri_FEST upload tried: Zapier throttled (5 used at 10:58Z), nothing uploaded. Next try 31 Dec 11:04Z from the top of EXACT SLOTS.
