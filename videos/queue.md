@@ -61,7 +61,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 22_dugong (YT FBGLtu6gCeQ ✔ 23 Dec, synthetic set, publishAt 2027-01-02T07:15Z; IG ✅ Buffer 6b31da1365381f754b82a85b 28 Dec) | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
 | 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG ✅ Buffer 6b347f13929979eff796010a 30 Dec) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
 | 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG ✅ Buffer 6b34e42defeef029cafe3319 30 Dec) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
-| 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG pending) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
+| 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG ✅ Buffer 6b353b7a1ce30ac4b7023c44 30 Dec) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG pending) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
 | 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG pending) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
 | 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG pending) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
