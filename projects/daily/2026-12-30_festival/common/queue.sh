@@ -1,0 +1,1 @@
+cd /home/claude/n3; touch q.txt; i=0; while [ $i -lt 40 ]; do L=$(sed -n "$((i+1))p" q.txt); if [ -z "$L" ]; then sleep 3; continue; fi; bash common/film.sh $L > $L/r.log 2>&1; echo "$L $(tail -n1 $L/r.log)" >> done.txt; i=$((i+1)); done
