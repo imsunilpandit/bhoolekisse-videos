@@ -194,7 +194,7 @@ Test 29 Dec 05:52Z on 02_manikaran (-nGqI_bzxxA): accepted, thumb OK. Set it aga
 Instagram: Buffer cannot take a separate cover image.
 
 
-## 20 FESTIVAL FILMS (30 Dec 2026) - WAITING FOR USER APPROVAL. DO NOT UPLOAD before a 'yes <slug>_FEST' line in approvals.md
+## 20 FESTIVAL FILMS (30 Dec 2026) - APPROVED by the user 30 Dec 17:11 London (YouTube + Instagram)
 User rule 30 Dec: festival videos go out ON the festival day (YouTube and Instagram same day, YouTube may be first, Instagram after).
 Files: videos/2026-12-30_<slug>_FEST_YT.mp4 and _IG.mp4 (watermarked). Metadata: projects/daily/2026-12-30_festival/<slug>/meta.json. Thumbnails: videos/thumbs/<slug>.jpg.
 After approval: the festival film takes the slot below. The film that had that slot moves to the first free slot after the old queue ends (10_saanp_katna = F182ycxJOlI is already scheduled on YouTube for 2027-01-13T07:11Z: move it with videos.update publishAt; its reel moves too). Old-queue films skip every slot listed here.
