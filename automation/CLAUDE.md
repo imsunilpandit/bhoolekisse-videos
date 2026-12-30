@@ -17,3 +17,7 @@ Pipeline detail lives in projects/daily/DAILY20_PIPELINE.md and skills/bhoole-ki
 - Commit + push after every stage; state/<slug>.md holds the stage (topic, script, voice, scenes, rendered, visual_ok, approved, uploaded).
 - Upload caps: Zapier YT ~5/day, Windsor 1/day fallback; on throttle stop and note it.
 - Anything blocked or odd => stop and report to the human; no guessing on irreversible steps.
+
+
+## SAME-DAY + ADVANCE PLANNING (user, 30 Dec 2026)
+Same day on both platforms (same slot, or YouTube first, Instagram later that day). Fill Buffer by nearest YouTube date first. Plan topics from the festival / special-day calendar and finish them in advance. Details: top of videos/queue.md.
