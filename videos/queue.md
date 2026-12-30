@@ -59,7 +59,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 21_chidambaram (YT ulNqwhpfE60 ✔ 23 Dec via Windsor, synthetic set, publishAt 2027-01-01T14:13Z; IG ✅ Buffer 6b31da1365381f754b82a859 28 Dec) | videos/2026-12-15_21_chidambaram_YT.mp4 | videos/2026-12-15_21_chidambaram_IG.mp4 |
 | 22_dugong (YT FBGLtu6gCeQ ✔ 23 Dec, synthetic set, publishAt 2027-01-02T07:15Z; IG ✅ Buffer 6b31da1365381f754b82a85b 28 Dec) | videos/2026-12-15_22_dugong_YT.mp4 | videos/2026-12-15_22_dugong_IG.mp4 |
 | 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG ✅ Buffer 6b347f13929979eff796010a 30 Dec) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
-| 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG pending) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
+| 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG ✅ Buffer 6b34e42defeef029cafe3319 30 Dec) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG pending) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG pending) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
 | 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG pending) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
@@ -136,19 +136,20 @@ Files: YT videos/2026-12-28_<slug>_LEMO_SHORT_YT.mp4, IG ..._LEMO_SHORT_IG.mp4. 
 Old-style YouTube copies unscheduled 28 Dec (now plain private, not deleted): CCcHE_rdVTA uSu2sIqkjEs YHH32Y1iOWM JA25ON5cqXs WM4oYo0nmyg — ignore them.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
-| 02_manikaran | 2027-01-08T15:23Z | S1jtg3PtdoA (watermarked) | 6b32926461da62bb5d18c3ca |
+| 02_manikaran | 2027-01-08T15:23Z | S1jtg3PtdoA (watermarked, synthetic set, thumb OK) | 6b32926461da62bb5d18c3ca |
 | 03_gue_mummy | 2027-01-09T07:11Z | MUmh40RJrpQ (synthetic set, thumb OK) | 6b329265342c77b881399577 |
 | 04_rameswaram | 2027-01-09T15:25Z | sxTbdPQUzJ4 (synthetic set, thumb OK) | PENDING |
 | 05_tehri_dam | 2027-01-10T07:13Z | WcbEnfSjvwY (synthetic set, thumb OK) | PENDING |
 | 06_gidh | 2027-01-10T15:27Z | iVzqE68p5HM (synthetic set, thumb OK) | PENDING |
 | 01_padmanabha | 2027-01-11T07:11Z | _OA8dHghFis (synthetic set, thumb OK) | PENDING |
 | 07_dwarka_jhanda | 2027-01-11T15:23Z | n6Pof797Qws (Windsor, synthetic set, thumb OK) | PENDING |
-| 08_ranakpur | 2027-01-12T07:13Z | xARYD8HRXRk | PENDING |
-| 09_nilgiri_rack | 2027-01-12T15:27Z | mLZUkIbWzO4 | PENDING |
-| 10_saanp_katna | 2027-01-13T07:11Z | F182ycxJOlI | PENDING |
+| 08_ranakpur | 2027-01-12T07:13Z | xARYD8HRXRk (synthetic set, thumb OK) | PENDING |
+| 09_nilgiri_rack | 2027-01-12T15:27Z | mLZUkIbWzO4 (synthetic set, thumb OK) | PENDING |
+| 10_saanp_katna | 2027-01-13T07:11Z | F182ycxJOlI (synthetic set, thumb OK) | PENDING |
 28 Dec 21:05Z WATERMARK (user: 'Sabne water mark laga kar upload task me dal do'): all LEMO_SHORT, kailash/tirupati/kamrunag and the 15 new films now carry the channel watermark, same file names. IG 02 and 03 in Buffer already swapped to the watermarked video (same ids, same slots).
-TODO 02_manikaran YouTube: -nGqI_bzxxA has NO watermark. After 03 to 10 are uploaded (and before 2027-01-08) upload videos/2026-12-28_02_manikaran_LEMO_SHORT_YT.mp4 for 2027-01-08T15:23Z; only when that upload has succeeded, remove publishAt from -nGqI_bzxxA (keep it private, do NOT delete) and put the new id in the table.
+DONE 30 Dec: 02_manikaran re-uploaded with watermark (S1jtg3PtdoA). Old -nGqI_bzxxA is now plain private, no publishAt, not deleted: ignore it.
 30 Dec 03:47Z (daily run): watermark OK on 08_ranakpur; Zapier YT throttled again, Windsor 1/day used 29 Dec, Windsor analytics quota also exhausted -> nothing uploaded, performance.md not refreshed. 02_kalahasti still awaiting approval (reminder already sent) -> no new video. Next YT: 08_ranakpur 2027-01-12T07:13Z. IG: 08_sohra + 23_hanuman-dhara scheduled in Buffer (10/10 full again); next IG: 24_bar-headed-goose 01-03T07:11Z.
+30 Dec 11:00Z: uploaded 08, 09, 10, 02 (watermarked), kailash (Zapier, 5 = cap), all with thumbnails. WINDSOR CHANGED: now only 1 YouTube upload a WEEK (resets Monday midnight Pacific), used for this week. Next try 31 Dec 11:04Z: tirupati, kamrunag, then the 15 films. Buffer 10/10; next reel = 25_frog 01-03T14:19Z.
 29 Dec 10:50Z: uploaded 03, 04, 05, 06, 01 (Zapier, 5 = cap) and 07 (Windsor), all with thumbnails. Zapier throttled at the 6th. Next try 30 Dec 10:57Z. Buffer IG: 9 of 10 used, the free slot is kept for the 2-7 Jan reels.
 29 Dec 02:04Z: user said 'Approved' again after seeing the watermarked files. One try for 03 at 02:06Z: Zapier throttled, nothing uploaded (yesterday's uploads were 10:24-10:25Z and 16:45Z).
 28 Dec 16:45Z: Zapier YouTube throttled (5 used this morning), Windsor used for 02. Buffer 10/10 full after 02+03.
@@ -157,7 +158,7 @@ TODO 02_manikaran YouTube: -nGqI_bzxxA has NO watermark. After 03 to 10 are uplo
 Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupati, kamrunag). Metadata (already cleaned, use as is): projects/daily/2026-12-28_lemo/three/<name>/meta.json. Slots are RESERVED. Set synthetic/AI flags. Check this table and the channel uploads list first so nothing is uploaded twice.
 | slug | slot UTC (YT = IG) | YT id | IG Buffer id |
 |---|---|---|---|
-| kailash_LEMO | 2027-01-13T15:27Z | VVvnkgUr9Kg | PENDING |
+| kailash_LEMO | 2027-01-13T15:27Z | VVvnkgUr9Kg (synthetic set, thumb OK) | PENDING |
 | tirupati_LEMO | 2027-01-14T07:11Z | PENDING | PENDING |
 | kamrunag_LEMO | 2027-01-14T15:23Z | PENDING | PENDING |
 Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.

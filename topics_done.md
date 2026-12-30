@@ -402,3 +402,5 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 28 Dec: 15 Lemo films from 20 Dec voices, awaiting approval, looks: jakhu (screen-print poster), ekamb (kantha embroidery), omkar (stained glass), tungnath (woodblock print), kotil (terracotta relief), uchchi (watercolour), plane (synthwave neon), metro (riso cut-away), statue (banknote engraving), atal (chalkboard), mumbai (oil paint), rajgir (clean gradient), frog (Gond folk), gharial (linocut), cat (scratchboard).
 
 29 Dec: LEMO_SHORT 03, 04, 05, 06, 01, 07 scheduled on YouTube for 9-11 Jan, with custom thumbnails.
+
+30 Dec: 08, 09, 10, 02 (watermarked re-upload) and kailash scheduled on YouTube with thumbnails; IG 24_bar-headed-goose scheduled.
