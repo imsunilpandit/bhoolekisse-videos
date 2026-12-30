@@ -45,3 +45,4 @@ rajgir_LEMO | 2026-12-28T20:25Z | yes (user 'Sabne water mark laga kar upload ta
 frog_LEMO | 2026-12-28T20:25Z | yes (user 'Sabne water mark laga kar upload task me dal do': watermark, then YouTube + Instagram)
 gharial_LEMO | 2026-12-28T20:25Z | yes (user 'Sabne water mark laga kar upload task me dal do': watermark, then YouTube + Instagram)
 cat_LEMO | 2026-12-28T20:25Z | yes (user 'Sabne water mark laga kar upload task me dal do': watermark, then YouTube + Instagram)
+02_kalahasti | 2026-12-30T11:50Z | yes (user 'Yes' in session 30 Dec, answering 'yes 02_kalahasti?')
