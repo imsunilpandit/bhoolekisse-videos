@@ -404,3 +404,5 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 29 Dec: LEMO_SHORT 03, 04, 05, 06, 01, 07 scheduled on YouTube for 9-11 Jan, with custom thumbnails.
 
 30 Dec: 08, 09, 10, 02 (watermarked re-upload) and kailash scheduled on YouTube with thumbnails; IG 24_bar-headed-goose scheduled.
+
+30 Dec 2026 - 20 festival films (own look each, common/looks.js): lohri, til, ganga, baba, palani, netaji, sakat, samvidhan, vat, morgaon, saraswati, arasa, narmada, bhishma, hirkani, raman, gir, kedar, mahakal, phalen. Waiting for approval; dates in videos/queue.md.

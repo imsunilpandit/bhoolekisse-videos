@@ -192,3 +192,31 @@ videos/thumbs/<slug>.jpg (1080x1920) for the 10 LEMO_SHORT (01_padmanabha ... 10
 AFTER EVERY YouTube upload of one of these: once processing is finished (videos.list processingDetails.processingStatus = succeeded; wait a few minutes) call Zapier youtube_update_video_thumbnail with video_id and thumbnail = https://raw.githubusercontent.com/imsunilpandit/bhoolekisse-videos/main/videos/thumbs/<slug>.jpg. The reply must contain shortsAspectRatio 1080x1920. Then add 'thumb OK' next to the YouTube id in the table. If it fails, retry in the next run; never re-upload the video for it.
 Test 29 Dec 05:52Z on 02_manikaran (-nGqI_bzxxA): accepted, thumb OK. Set it again on the watermarked re-upload.
 Instagram: Buffer cannot take a separate cover image.
+
+
+## 20 FESTIVAL FILMS (30 Dec 2026) - WAITING FOR USER APPROVAL. DO NOT UPLOAD before a 'yes <slug>_FEST' line in approvals.md
+User rule 30 Dec: festival videos go out ON the festival day (YouTube and Instagram same day, YouTube may be first, Instagram after).
+Files: videos/2026-12-30_<slug>_FEST_YT.mp4 and _IG.mp4 (watermarked). Metadata: projects/daily/2026-12-30_festival/<slug>/meta.json. Thumbnails: videos/thumbs/<slug>.jpg.
+After approval: the festival film takes the slot below. The film that had that slot moves to the first free slot after the old queue ends (10_saanp_katna = F182ycxJOlI is already scheduled on YouTube for 2027-01-13T07:11Z: move it with videos.update publishAt; its reel moves too). Old-queue films skip every slot listed here.
+| slug | slot UTC (YT; IG same slot or later that day) | day | slot was | YT id | IG id |
+|---|---|---|---|---|---|
+| lohri_FEST | 2027-01-13T07:11Z | लोहड़ी | 10_saanp_katna | - | - |
+| til_FEST | 2027-01-14T07:11Z | मकर संक्रांति (सूर्य-शनि) | tirupati | - | - |
+| ganga_FEST | 2027-01-15T07:11Z | मकर संक्रांति स्नान | jakhu | - | - |
+| baba_FEST | 2027-01-15T15:23Z | Army Day | plane | - | - |
+| palani_FEST | 2027-01-22T07:13Z | Thaipusam | mumbai | - | - |
+| netaji_FEST | 2027-01-23T07:11Z | नेताजी जयंती | old queue | - | - |
+| sakat_FEST | 2027-01-25T07:13Z | सकट चौथ | old queue | - | - |
+| samvidhan_FEST | 2027-01-26T07:11Z | गणतंत्र दिवस | old queue | - | - |
+| vat_FEST | 2027-02-06T07:13Z | मौनी अमावस्या | free/old queue | - | - |
+| morgaon_FEST | 2027-02-10T07:11Z | गणेश जयंती | free | - | - |
+| saraswati_FEST | 2027-02-11T07:13Z | वसंत पंचमी | free | - | - |
+| arasa_FEST | 2027-02-13T07:11Z | रथ सप्तमी | free | - | - |
+| narmada_FEST | 2027-02-13T15:23Z | नर्मदा जयंती | free | - | - |
+| bhishma_FEST | 2027-02-14T07:13Z | भीष्म अष्टमी | free | - | - |
+| hirkani_FEST | 2027-02-19T07:11Z | शिवाजी जयंती | free | - | - |
+| raman_FEST | 2027-02-28T07:13Z | विज्ञान दिवस | free | - | - |
+| gir_FEST | 2027-03-03T07:11Z | वन्यजीव दिवस | free | - | - |
+| kedar_FEST | 2027-03-05T07:13Z | महाशिवरात्रि (पहले दिन) | free | - | - |
+| mahakal_FEST | 2027-03-06T07:11Z | महाशिवरात्रि | free | - | - |
+| phalen_FEST | 2027-03-21T07:13Z | होलिका दहन | free | - | - |
