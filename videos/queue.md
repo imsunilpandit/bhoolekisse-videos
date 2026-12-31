@@ -292,3 +292,4 @@ Before uploading check this list and the channel uploads. Write the YT id / IG i
 | 2027-03-21T07:13Z | phalen_FEST | - | - |
 
 30 Dec 17:16Z: 10_saanp_katna (F182ycxJOlI) moved on YouTube to 2027-02-07T07:11Z. lohri_FEST upload tried: Zapier throttled (5 used at 10:58Z), nothing uploaded. Next try 31 Dec 11:04Z from the top of EXACT SLOTS.
+31 Dec 03:50Z: lohri_FEST upload tried: Zapier throttled again (5 used 30 Dec 10:58Z, window not reset). Windsor YT daily quota used up. Buffer 10/10 full. Analytics skipped (Windsor quota). No new video made: ~60 approved films already queued. Next try from top of EXACT SLOTS after 11:04Z.
