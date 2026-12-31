@@ -62,7 +62,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 23_hanuman-dhara (YT E3mZHNCSnPo ✔ 23 Dec, synthetic, publishAt 2027-01-02T14:17Z; IG ✅ Buffer 6b347f13929979eff796010a 30 Dec) | videos/2026-12-15_23_hanuman-dhara_YT.mp4 | videos/2026-12-15_23_hanuman-dhara_IG.mp4 |
 | 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG ✅ Buffer 6b34e42defeef029cafe3319 30 Dec) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG ✅ Buffer 6b353b7a1ce30ac4b7023c44 30 Dec) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
-| 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG pending) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
+| 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG ✅ Buffer 6b36373b066df54c82056c03 31 Dec) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
 | 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG pending) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
 | 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG pending) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
 | 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
@@ -162,7 +162,7 @@ Files: videos/2026-12-29_<name>_LEMO_YT.mp4 and _IG.mp4 (name = kailash, tirupat
 |---|---|---|---|
 | kailash_LEMO | 2027-01-13T15:27Z | VVvnkgUr9Kg (synthetic set, thumb OK) | PENDING |
 | tirupati_LEMO | 2027-02-07T15:23Z | PENDING | PENDING |
-| kamrunag_LEMO | 2027-01-14T15:23Z | PENDING | PENDING |
+| kamrunag_LEMO | 2027-01-14T15:23Z | 0HCNWU3EBHY (synthetic set, thumb OK) | PENDING |
 Looks used: kailash low-poly 3D dawn; tirupati 80s cel anime; kamrunag paper lantern teal/gold.
 
 
@@ -201,10 +201,10 @@ Files: videos/2026-12-30_<slug>_FEST_YT.mp4 and _IG.mp4 (watermarked). Metadata:
 After approval: the festival film takes the slot below. The film that had that slot moves to the first free slot after the old queue ends (10_saanp_katna = F182ycxJOlI is already scheduled on YouTube for 2027-01-13T07:11Z: move it with videos.update publishAt; its reel moves too). Old-queue films skip every slot listed here.
 | slug | slot UTC (YT; IG same slot or later that day) | day | slot was | YT id | IG id |
 |---|---|---|---|---|---|
-| lohri_FEST | 2027-01-13T07:11Z | लोहड़ी | 10_saanp_katna | - | - |
-| til_FEST | 2027-01-14T07:11Z | मकर संक्रांति (सूर्य-शनि) | tirupati | - | - |
-| ganga_FEST | 2027-01-15T07:11Z | मकर संक्रांति स्नान | jakhu | - | - |
-| baba_FEST | 2027-01-15T15:23Z | Army Day | plane | - | - |
+| lohri_FEST | 2027-01-13T07:11Z | लोहड़ी | 10_saanp_katna | avbSXC4Qe-Y (synthetic set, thumb OK) | - |
+| til_FEST | 2027-01-14T07:11Z | मकर संक्रांति (सूर्य-शनि) | tirupati | Tmk8xhDVj7I (synthetic set, thumb OK) | - |
+| ganga_FEST | 2027-01-15T07:11Z | मकर संक्रांति स्नान | jakhu | 71eoCXRW0jY (synthetic set, thumb OK) | - |
+| baba_FEST | 2027-01-15T15:23Z | Army Day | plane | CqTP9qYSDFw (synthetic set, thumb OK) | - |
 | palani_FEST | 2027-01-22T07:13Z | Thaipusam | mumbai | - | - |
 | netaji_FEST | 2027-01-23T07:11Z | नेताजी जयंती | old queue | - | - |
 | sakat_FEST | 2027-01-25T07:13Z | सकट चौथ | old queue | - | - |
@@ -226,11 +226,11 @@ After approval: the festival film takes the slot below. The film that had that s
 Before uploading check this list and the channel uploads. Write the YT id / IG id here when done. Festival thumbnails: videos/thumbs/<slug without _FEST>.jpg. Synthetic flag and thumbnail after every upload. Instagram same slot via Buffer (nearest date first).
 | slot UTC (YT = IG) | slug | YT id | IG id |
 |---|---|---|---|
-| 2027-01-13T07:11Z | lohri_FEST | - | - |
-| 2027-01-14T07:11Z | til_FEST | - | - |
-| 2027-01-14T15:23Z | kamrunag_LEMO | - | - |
-| 2027-01-15T07:11Z | ganga_FEST | - | - |
-| 2027-01-15T15:23Z | baba_FEST | - | - |
+| 2027-01-13T07:11Z | lohri_FEST | avbSXC4Qe-Y (synthetic set, thumb OK) | - |
+| 2027-01-14T07:11Z | til_FEST | Tmk8xhDVj7I (synthetic set, thumb OK) | - |
+| 2027-01-14T15:23Z | kamrunag_LEMO | 0HCNWU3EBHY (synthetic set, thumb OK) | - |
+| 2027-01-15T07:11Z | ganga_FEST | 71eoCXRW0jY (synthetic set, thumb OK) | - |
+| 2027-01-15T15:23Z | baba_FEST | CqTP9qYSDFw (synthetic set, thumb OK) | - |
 | 2027-01-16T07:13Z | gharial_LEMO | - | - |
 | 2027-01-16T15:27Z | omkar_LEMO | - | - |
 | 2027-01-17T07:11Z | metro_LEMO | - | - |
@@ -293,3 +293,4 @@ Before uploading check this list and the channel uploads. Write the YT id / IG i
 
 30 Dec 17:16Z: 10_saanp_katna (F182ycxJOlI) moved on YouTube to 2027-02-07T07:11Z. lohri_FEST upload tried: Zapier throttled (5 used at 10:58Z), nothing uploaded. Next try 31 Dec 11:04Z from the top of EXACT SLOTS.
 31 Dec 03:50Z: lohri_FEST upload tried: Zapier throttled again (5 used 30 Dec 10:58Z, window not reset). Windsor YT daily quota used up. Buffer 10/10 full. Analytics skipped (Windsor quota). No new video made: ~60 approved films already queued. Next try from top of EXACT SLOTS after 11:04Z.
+31 Dec 11:06Z: uploaded lohri, til, kamrunag, ganga, baba (Zapier, 5 = cap), synthetic flag + thumbnails set. IG 26_vivah scheduled (Buffer 10/10 full). Next YT try after 1 Jan 11:07Z: gharial_LEMO. Next IG: 27_bodhi-tree 01-04T15:27Z.
