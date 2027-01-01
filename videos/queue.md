@@ -63,7 +63,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 24_bar-headed-goose (YT G22G0VIIz_4 ✔ 23 Dec, synthetic, publishAt 2027-01-03T07:11Z; IG ✅ Buffer 6b34e42defeef029cafe3319 30 Dec) | videos/2026-12-15_24_bar-headed-goose_YT.mp4 | videos/2026-12-15_24_bar-headed-goose_IG.mp4 |
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG ✅ Buffer 6b353b7a1ce30ac4b7023c44 30 Dec) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG ✅ Buffer 6b36373b066df54c82056c03 31 Dec) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
-| 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG pending) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
+| 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG ✅ Buffer 6b3721e357624d7ef78a92ab 1 Jan) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
 | 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG pending) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
 | 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
 | 30_orangutan (YT oIGr0bAtqMs ✔ 24 Dec, synthetic set, publishAt 2027-01-06T07:11Z; IG pending) | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
@@ -294,3 +294,5 @@ Before uploading check this list and the channel uploads. Write the YT id / IG i
 30 Dec 17:16Z: 10_saanp_katna (F182ycxJOlI) moved on YouTube to 2027-02-07T07:11Z. lohri_FEST upload tried: Zapier throttled (5 used at 10:58Z), nothing uploaded. Next try 31 Dec 11:04Z from the top of EXACT SLOTS.
 31 Dec 03:50Z: lohri_FEST upload tried: Zapier throttled again (5 used 30 Dec 10:58Z, window not reset). Windsor YT daily quota used up. Buffer 10/10 full. Analytics skipped (Windsor quota). No new video made: ~60 approved films already queued. Next try from top of EXACT SLOTS after 11:04Z.
 31 Dec 11:06Z: uploaded lohri, til, kamrunag, ganga, baba (Zapier, 5 = cap), synthetic flag + thumbnails set. IG 26_vivah scheduled (Buffer 10/10 full). Next YT try after 1 Jan 11:07Z: gharial_LEMO. Next IG: 27_bodhi-tree 01-04T15:27Z.
+
+1 Jan 03:47Z run: Zapier youtube_upload_video (gharial_LEMO) throttled again (window from 31 Dec 11:06Z). Windsor YT quota used up (resets 08:00Z) and Windsor analytics blocked by the same quota. IG 27_bodhi-tree scheduled in Buffer (10/10 full). No new video: ~60 approved films already queued. Next YT try after 1 Jan 11:07Z: gharial_LEMO (2027-01-16T07:13Z). Next IG: 28_bhakra-train 01-05T07:13Z.
