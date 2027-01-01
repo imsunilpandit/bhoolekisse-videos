@@ -64,7 +64,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 25_frog (YT mIUknMd7H0M ✔ 23 Dec, synthetic, publishAt 2027-01-03T14:19Z; IG ✅ Buffer 6b353b7a1ce30ac4b7023c44 30 Dec) | videos/2026-12-15_25_frog_YT.mp4 | videos/2026-12-15_25_frog_IG.mp4 |
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG ✅ Buffer 6b36373b066df54c82056c03 31 Dec) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
 | 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG ✅ Buffer 6b3721e357624d7ef78a92ab 1 Jan) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
-| 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG pending) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
+| 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG ✅ Buffer 6b37890057624d7ef7b102bc 1 Jan) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
 | 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
 | 30_orangutan (YT oIGr0bAtqMs ✔ 24 Dec, synthetic set, publishAt 2027-01-06T07:11Z; IG pending) | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
 | 31_saanp_seedhi (YT GdZjarWeGXc ✔ 25 Dec via Windsor, synthetic set, publishAt 2027-01-06T15:27Z; IG pending) | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
@@ -173,11 +173,11 @@ WATERMARK RULE: before ANY upload of a *_LEMO or *_LEMO_SHORT file, look at one 
 |---|---|---|---|
 | jakhu_LEMO | 2027-02-08T07:13Z | PENDING | PENDING |
 | plane_LEMO | 2027-02-08T15:27Z | PENDING | PENDING |
-| gharial_LEMO | 2027-01-16T07:13Z | PENDING | PENDING |
-| omkar_LEMO | 2027-01-16T15:27Z | PENDING | PENDING |
-| metro_LEMO | 2027-01-17T07:11Z | PENDING | PENDING |
-| frog_LEMO | 2027-01-17T15:23Z | PENDING | PENDING |
-| kotil_LEMO | 2027-01-18T07:13Z | PENDING | PENDING |
+| gharial_LEMO | 2027-01-16T07:13Z | wo1M1uR31_0 (synthetic set, thumb OK) | PENDING |
+| omkar_LEMO | 2027-01-16T15:27Z | UTU8tnyDOwQ (synthetic set, thumb OK) | PENDING |
+| metro_LEMO | 2027-01-17T07:11Z | jyK9JMBCPCY (synthetic set, thumb OK) | PENDING |
+| frog_LEMO | 2027-01-17T15:23Z | k8NHxj3zYJU (synthetic set, thumb OK) | PENDING |
+| kotil_LEMO | 2027-01-18T07:13Z | SEXVEebDk04 (synthetic set, thumb OK) | PENDING |
 | atal_LEMO | 2027-01-18T15:27Z | PENDING | PENDING |
 | cat_LEMO | 2027-01-19T07:11Z | PENDING | PENDING |
 | ekamb_LEMO | 2027-01-19T15:23Z | PENDING | PENDING |
@@ -234,11 +234,11 @@ _FEB films (22, user asked on 1 Jan 2027 to make and schedule them; approved wit
 | 2027-01-14T15:23Z | kamrunag_LEMO | 0HCNWU3EBHY (synthetic set, thumb OK) | - |
 | 2027-01-15T07:11Z | ganga_FEST | 71eoCXRW0jY (synthetic set, thumb OK) | - |
 | 2027-01-15T15:23Z | baba_FEST | CqTP9qYSDFw (synthetic set, thumb OK) | - |
-| 2027-01-16T07:13Z | gharial_LEMO | - | - |
-| 2027-01-16T15:27Z | omkar_LEMO | - | - |
-| 2027-01-17T07:11Z | metro_LEMO | - | - |
-| 2027-01-17T15:23Z | frog_LEMO | - | - |
-| 2027-01-18T07:13Z | kotil_LEMO | - | - |
+| 2027-01-16T07:13Z | gharial_LEMO | wo1M1uR31_0 (synthetic set, thumb OK) | - |
+| 2027-01-16T15:27Z | omkar_LEMO | UTU8tnyDOwQ (synthetic set, thumb OK) | - |
+| 2027-01-17T07:11Z | metro_LEMO | jyK9JMBCPCY (synthetic set, thumb OK) | - |
+| 2027-01-17T15:23Z | frog_LEMO | k8NHxj3zYJU (synthetic set, thumb OK) | - |
+| 2027-01-18T07:13Z | kotil_LEMO | SEXVEebDk04 (synthetic set, thumb OK) | - |
 | 2027-01-18T15:27Z | atal_LEMO | - | - |
 | 2027-01-19T07:11Z | cat_LEMO | - | - |
 | 2027-01-19T15:23Z | ekamb_LEMO | - | - |
@@ -341,3 +341,5 @@ _FEB films (22, user asked on 1 Jan 2027 to make and schedule them; approved wit
 31 Dec 11:06Z: uploaded lohri, til, kamrunag, ganga, baba (Zapier, 5 = cap), synthetic flag + thumbnails set. IG 26_vivah scheduled (Buffer 10/10 full). Next YT try after 1 Jan 11:07Z: gharial_LEMO. Next IG: 27_bodhi-tree 01-04T15:27Z.
 
 1 Jan 03:47Z run: Zapier youtube_upload_video (gharial_LEMO) throttled again (window from 31 Dec 11:06Z). Windsor YT quota used up (resets 08:00Z) and Windsor analytics blocked by the same quota. IG 27_bodhi-tree scheduled in Buffer (10/10 full). No new video: ~60 approved films already queued. Next YT try after 1 Jan 11:07Z: gharial_LEMO (2027-01-16T07:13Z). Next IG: 28_bhakra-train 01-05T07:13Z.
+
+1 Jan 11:08Z (daily upload run): uploaded gharial, omkar, metro, frog, kotil _LEMO (Zapier, 5 = cap), synthetic flag + thumbnails set. IG 28_bhakra-train scheduled for 01-05T07:13Z (Buffer 10/10 full). Next YT try after 2 Jan 11:10Z: atal_LEMO (2027-01-18T15:27Z). Next IG: 29_mangalajodi 01-05T15:27Z.
