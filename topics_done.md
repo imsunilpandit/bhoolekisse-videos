@@ -408,3 +408,5 @@ Buffer now 10/10 scheduled (full). ElevenLabs: 152,361 credits left (none used t
 30 Dec 2026 - 20 festival films (own look each, common/looks.js): lohri, til, ganga, baba, palani, netaji, sakat, samvidhan, vat, morgaon, saraswati, arasa, narmada, bhishma, hirkani, raman, gir, kedar, mahakal, phalen. Waiting for approval; dates in videos/queue.md.
 
 31 Dec: lohri, til, kamrunag, ganga, baba scheduled on YouTube for 13-15 Jan with thumbnails; IG 26_vivah scheduled.
+
+1 Jan 2027 - 20 films (_JAN, own look each, common/looks2.js): kakan (Kakanmath), badri (Badrinath no conch), nidhi (Nidhivan), baan (Baan Stambh), unakoti, mitaoli (64 Yogini), bullet (Om Banna), bhangarh, chirbatti (Banni lights), mawph (Mawphlang grove), kodinhi (twins), kolar (KGF neutrino), jal (Jal Mahal), shetti (Shettihalli church), kurinji (Neelakurinji), metro0 (driverless metro), lathmar (Lathmar Holi), sparrow (World Sparrow Day), devi (Dhari Devi), tilak (Surya Tilak). Dates in videos/queue.md.
