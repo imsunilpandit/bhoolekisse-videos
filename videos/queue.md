@@ -1,5 +1,5 @@
 # Upload queue (drain this first every run)
-> **30 Dec 17:15Z: the upload order and slots are ONLY those in the "EXACT SLOTS" table at the end of this file (20 approved festival films and 20 approved _JAN films included). Top to bottom, 5 a day. This beats every older order, "next slot" note and the automation prompt.**
+> **30 Dec 17:15Z: the upload order and slots are ONLY those in the "EXACT SLOTS" table at the end of this file (20 approved festival films and 20 approved _JAN and 22 approved _FEB films included). Top to bottom, 5 a day. This beats every older order, "next slot" note and the automation prompt.**
 ## SAME-DAY RULE (user, 30 Dec 2026) - beats older notes
 - Every video goes out on YouTube and Instagram on the SAME DAY: same slot, or YouTube first and Instagram later that day. Instagram never before YouTube, never on a later day.
 - Buffer holds only 10 reels, so ALWAYS fill free Buffer slots with the reel whose YouTube publish date is NEAREST and has no reel yet (also reels of the old queue). Never fill a slot with a later date while an earlier date has no reel. Next in line: 08_sohra 2027-01-01T07:19Z, 23_hanuman-dhara 01-02T14:17Z, 24 01-03T07:11Z, 25 01-03T14:19Z, 26 01-04T07:13Z, 27 01-04T15:27Z, 28 01-05T07:13Z, 29 01-05T15:27Z, 30 01-06T07:11Z, 31 01-06T15:27Z, 32 01-07T07:13Z, 33 01-07T15:27Z, 34 01-08T07:13Z, then the LEMO tables.
@@ -225,6 +225,7 @@ After approval: the festival film takes the slot below. The film that had that s
 ### EXACT SLOTS (30 Dec 17:15Z) - UPLOAD ORDER = THIS LIST, top to bottom, on every run (replaces all older orders and start dates)
 Before uploading check this list and the channel uploads. Write the YT id / IG id here when done. Festival thumbnails: videos/thumbs/<slug without _FEST>.jpg. Synthetic flag and thumbnail after every upload. Instagram same slot via Buffer (nearest date first).
 _JAN films (20, user said yes on 1 Jan 2027 to schedule them without viewing first): video videos/2027-01-01_<slug without _JAN>_JAN_YT.mp4 (Instagram: _IG.mp4), text projects/daily/2027-01-01_batch/<slug without _JAN>/meta.json (yt_title, yt_desc, tags, ig), thumbnail videos/thumbs/<slug without _JAN>.jpg. lathmar, sparrow, devi, tilak are for their special day: do not move them.
+_FEB films (22, user asked on 1 Jan 2027 to make and schedule them; approved without viewing first): video videos/2027-01-01_<slug without _FEB>_FEB_YT.mp4 (Instagram: _IG.mp4), text projects/daily/2027-01-01_batch2/<slug without _FEB>/meta.json (yt_title, yt_desc, tags, ig), thumbnail videos/thumbs/<slug without _FEB>.jpg. khejri (Women's Day), barbarik (Khatu Phalgun mela), gangajal (World Water Day), anjana (Hanuman Jayanti) are for their special day: do not move them.
 
 | slot UTC (YT = IG) | slug | YT id | IG id |
 |---|---|---|---|
@@ -303,15 +304,37 @@ _JAN films (20, user said yes on 1 Jan 2027 to schedule them without viewing fir
 | 2027-02-19T07:11Z | hirkani_FEST | - | - |
 | 2027-02-19T15:23Z | kurinji_JAN | - | - |
 | 2027-02-20T07:13Z | mitaoli_JAN | - | - |
+| 2027-02-20T15:27Z | oont_FEB | - | - |
+| 2027-02-21T07:11Z | kokkare_FEB | - | - |
+| 2027-02-21T15:23Z | visa_FEB | - | - |
+| 2027-02-22T07:13Z | kedarg_FEB | - | - |
+| 2027-02-22T15:27Z | lakh_FEB | - | - |
+| 2027-02-23T07:11Z | ulte_FEB | - | - |
+| 2027-02-23T15:23Z | xmark_FEB | - | - |
+| 2027-02-24T07:13Z | hargila_FEB | - | - |
+| 2027-02-24T15:27Z | hawamahal_FEB | - | - |
+| 2027-02-25T07:11Z | jawai_FEB | - | - |
+| 2027-02-25T15:23Z | thimma_FEB | - | - |
+| 2027-02-26T07:13Z | rasoi_FEB | - | - |
+| 2027-02-26T15:27Z | cobra_FEB | - | - |
+| 2027-02-27T07:11Z | namak_FEB | - | - |
+| 2027-02-27T15:23Z | chandan_FEB | - | - |
 | 2027-02-28T07:13Z | raman_FEST | - | - |
+| 2027-02-28T15:27Z | saras_FEB | - | - |
+| 2027-03-01T07:11Z | yaganti_FEB | - | - |
+| 2027-03-02T07:13Z | stri_FEB | - | - |
 | 2027-03-03T07:11Z | gir_FEST | - | - |
 | 2027-03-05T07:13Z | kedar_FEST | - | - |
 | 2027-03-06T07:11Z | mahakal_FEST | - | - |
+| 2027-03-08T07:13Z | khejri_FEB | - | - |
 | 2027-03-17T07:11Z | lathmar_JAN | - | - |
+| 2027-03-18T07:13Z | barbarik_FEB | - | - |
 | 2027-03-20T07:13Z | sparrow_JAN | - | - |
 | 2027-03-21T07:13Z | phalen_FEST | - | - |
+| 2027-03-22T07:13Z | gangajal_FEB | - | - |
 | 2027-04-07T07:11Z | devi_JAN | - | - |
 | 2027-04-15T07:11Z | tilak_JAN | - | - |
+| 2027-04-20T07:13Z | anjana_FEB | - | - |
 
 30 Dec 17:16Z: 10_saanp_katna (F182ycxJOlI) moved on YouTube to 2027-02-07T07:11Z. lohri_FEST upload tried: Zapier throttled (5 used at 10:58Z), nothing uploaded. Next try 31 Dec 11:04Z from the top of EXACT SLOTS.
 31 Dec 03:50Z: lohri_FEST upload tried: Zapier throttled again (5 used 30 Dec 10:58Z, window not reset). Windsor YT daily quota used up. Buffer 10/10 full. Analytics skipped (Windsor quota). No new video made: ~60 approved films already queued. Next try from top of EXACT SLOTS after 11:04Z.
