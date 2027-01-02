@@ -65,7 +65,7 @@ batch20b (21-40) not re-reviewed yet in this run.
 | 26_vivah (YT dAVAegeST5s ✔ 24 Dec via Windsor, synthetic set, publishAt 2027-01-04T07:13Z; IG ✅ Buffer 6b36373b066df54c82056c03 31 Dec) | videos/2026-12-15_26_vivah_YT.mp4 | videos/2026-12-15_26_vivah_IG.mp4 |
 | 27_bodhi-tree (YT kyD-WXJ-fyQ ✔ 24 Dec, synthetic set, publishAt 2027-01-04T15:27Z; IG ✅ Buffer 6b3721e357624d7ef78a92ab 1 Jan) | videos/2026-12-15_27_bodhi-tree_YT.mp4 | videos/2026-12-15_27_bodhi-tree_IG.mp4 |
 | 28_bhakra-train (YT aaskEoEiJ7w ✔ 24 Dec, synthetic set, publishAt 2027-01-05T07:13Z; IG ✅ Buffer 6b37890057624d7ef7b102bc 1 Jan) | videos/2026-12-15_28_bhakra-train_YT.mp4 | videos/2026-12-15_28_bhakra-train_IG.mp4 |
-| 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG pending) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
+| 29_mangalajodi (YT rLqvG-lLc48 ✔ 24 Dec, synthetic set, publishAt 2027-01-05T15:27Z; IG ✅ Buffer 6b38718c85d68a419c913c2e 2 Jan) | videos/2026-12-15_29_mangalajodi_YT.mp4 | videos/2026-12-15_29_mangalajodi_IG.mp4 |
 | 30_orangutan (YT oIGr0bAtqMs ✔ 24 Dec, synthetic set, publishAt 2027-01-06T07:11Z; IG pending) | videos/2026-12-15_30_orangutan_YT.mp4 | videos/2026-12-15_30_orangutan_IG.mp4 |
 | 31_saanp_seedhi (YT GdZjarWeGXc ✔ 25 Dec via Windsor, synthetic set, publishAt 2027-01-06T15:27Z; IG pending) | videos/2026-12-15_31_saanp_seedhi_YT.mp4 | videos/2026-12-15_31_saanp_seedhi_IG.mp4 |
 | 32_dhanu (YT tZdHExaBo0g ✔ 26 Dec via Windsor, synthetic set, publishAt 2027-01-07T07:13Z; IG pending) | videos/2026-12-15_32_dhanu_YT.mp4 | videos/2026-12-15_32_dhanu_IG.mp4 |
@@ -343,3 +343,5 @@ _FEB films (22, user asked on 1 Jan 2027 to make and schedule them; approved wit
 1 Jan 03:47Z run: Zapier youtube_upload_video (gharial_LEMO) throttled again (window from 31 Dec 11:06Z). Windsor YT quota used up (resets 08:00Z) and Windsor analytics blocked by the same quota. IG 27_bodhi-tree scheduled in Buffer (10/10 full). No new video: ~60 approved films already queued. Next YT try after 1 Jan 11:07Z: gharial_LEMO (2027-01-16T07:13Z). Next IG: 28_bhakra-train 01-05T07:13Z.
 
 1 Jan 11:08Z (daily upload run): uploaded gharial, omkar, metro, frog, kotil _LEMO (Zapier, 5 = cap), synthetic flag + thumbnails set. IG 28_bhakra-train scheduled for 01-05T07:13Z (Buffer 10/10 full). Next YT try after 2 Jan 11:10Z: atal_LEMO (2027-01-18T15:27Z). Next IG: 29_mangalajodi 01-05T15:27Z.
+
+2 Jan 03:40Z (daily run): Zapier youtube_upload_video (atal_LEMO) throttled again (window from 1 Jan 11:08Z). Windsor YT quota used up, analytics skipped. IG 29_mangalajodi scheduled in Buffer for 01-05T15:27Z (Buffer now 10/10 full). No new video: nothing awaiting approval but ~80 approved films are already queued through April. Next YT try after 2 Jan 11:10Z: atal_LEMO (2027-01-18T15:27Z). Next IG: 30_orangutan 01-06T07:11Z.
